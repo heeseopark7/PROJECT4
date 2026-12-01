@@ -17,7 +17,7 @@
 | `V1` | 패드 포함 완성본 | 완료 | `v1-pad` |
 | `V2` | 패드 없는 코어 단독 기준선 | 완료 | `v2-core` |
 | `V3` | 가산기 구조 교체(Kogge-Stone) + 4 ns PnR closure | 완료 | `v3` (사용자 로컬) |
-| **`V4`** | **주소 디코드 레지스터화 (V3 기반)** | **진행 중 (RTL, 기능 시뮬, 합성 10 ns + sweep, EC, pre-layout 완료)** | `v4` |
+| **`V4`** | **주소 디코드 레지스터화 (V3 기반)** | **10 ns 플로우 완료 (RTL ~ post-layout). 남은 것: 태그, 선택 실험** | `v4` |
 | `V5`, `V6` | 전력/면적 축(이용률 sweep 등), SPI FIFO | 선택/후순위 | |
 
 ## 3. V4 범위, 가설, 기준
@@ -92,16 +92,16 @@ APB 접근을 **2클럭 → 3클럭**으로 늘리고 첫 클럭에 디코드 �
 
 ## 9. 작업 순서와 체크리스트
 - [x] 0. 루트 `CLAUDE.md`의 "현재 작업"을 V4로 변경
-- [ ] 1. `V4/TOP` 폴더 세팅 (8장 기준, 사용자): `1_RTL`, `2_SIM`, `3_SYN`, `4_EC` 완료. `5_PNR`, `4_EC/POST`는 저장소에 아직 없음
+- [x] 1. `V4/TOP` 폴더 세팅 (사용자). `4_EC/POST`는 서버에만 있고 저장소에는 없음
 - [x] 2. RTL 수정: `apb_bridge.v`, `mcu_top.v`
 - [x] 3. 테스트벤치 체크 조정 (6장)
 - [x] 4. iverilog 회귀: PASS, RAM/pc/UART/SPI 값 동일, APB 166, 총 클럭 856
 - [x] 5. xrun 기능 시뮬 PASS, 캡처 6장 (전체, APB 3클럭, 폴링 루프, UART, SPI, 콘솔)
 - [x] 6. 합성 10 ns, EC(RTL ↔ 합성), 짧은 sweep: 10 ns, EC 2단계 PASS, sweep 4.0/4.2/4.25/4.3/4.5 ns → 최소 4.25 ns
 - [x] 7. pre-layout 시뮬 PASS (10 ns 넷리스트, `10ns/mapped`에서 직접 읽도록 경로 변경, 13장)
-- [ ] 8. PnR 10 ns (0~5), Tempus, EC(합성 ↔ PnR), post-layout 시뮬 worst/best
+- [x] 8. PnR 10 ns (0~5), Tempus, EC(합성 ↔ PnR), post-layout 시뮬 worst/best: 모두 PASS (13장)
 - [ ] 9. (선택) 빠른 주기 PnR
-- [ ] 10. 비교표(V3 vs V4), 버전 페이지 5칸, 실행 시간 비교, README 기록
+- [x] 10. 비교표(V3 vs V4, 14장), 실행 시간 비교, README 기록. 정리 문서 `V4_정리.docx`는 사용자 로컬(저장소에 올리지 않음)
 - [ ] 11. 태그 `v4` (사용자 로컬)
 
 ## 10. 실행 방법 (V3와 같음, 경로 기준 `V4/TOP/`)
@@ -192,6 +192,24 @@ APB 접근을 **2클럭 → 3클럭**으로 늘리고 첫 클럭에 디코드 �
   - 결론: 표준 플로우 기준으로 V4는 V3보다 최소 주기가 7.1% 길고 실행 시간이 8.8% 길다. 다만 상수 FF 최적화는 ROM 고정 프로그램의 부작용이므로(실제 MCU라면 레지스터 파일은 상수가 아님) 이 차이에는 툴 동작 차이가 섞여 있다. 이 최적화를 V3, V4 모두 끄고 비교하는 통제 실험은 선택 사항으로 남긴다 (합성 스크립트 변경이므로 하려면 사용자 결정, V3 RTL은 저장소 밖 폴더에서 실행).
   - 4.5 ns 이상은 상수 FF 최적화가 되어 면적이 V3 4 ns(30,989)보다도 작다(25,645). 합성 결과는 주기에 단조롭지 않다(함정 9).
   - 캡처: 주기별 QoR, 경로 리포트 등은 백업 폴더에서 나중에 찍는다(사용자 결정).
+- [x] **PnR 10 ns** (`5_PNR/innovus.log`, `reports/clock`, `run1/mcu_core_top.rpt`, `mcu_core_top.checkPlace`와 대조). 스크립트 9개는 V3와 동일. 합성 SDC(`3_SYN/mapped/mcu_core_top_syn_final.sdc`) 61, 62번 줄 `set_ideal_network` clk/clrn 주석 처리(V3와 같은 처리, `10ns/mapped` 원본은 그대로).
+  - Init: die 252.4 × 251.56 µm, 코어 (30.0, 30.02)~(222.4, 221.54) = 192.4 × 191.52 µm, **36,848 µm²**(V3 36,734, +0.31%, 셀 면적 +0.35%와 비슷). 핀 15개 V3와 같은 위치. prePlace setup +3.531 ns, 밀도 59.969%.
+  - PowerPlan: verify_drc 0, verifyConnectivity 0/0.
+  - PlaceOpt: place_design 후 checkPlace 위반 없음, 5,245개, 밀도 59.95%. 혼잡도 2.3% H / 3.7% V, Overflow 0(V3 2.2 / 3.9). place_opt 후 5,661개, 밀도 60.67%, **preCTS setup +0.443 ns**(V3 −0.016 ns 1개), DRV 0.
+  - **BUFX2 TechSite (IMPSP-365):** place_opt가 RAM(`uut3`)에 넣은 BUFX2 89개가 checkDesign에서 TechSite 위반 + 에러 IMPSP-365로 보고됨(배선 후 최적화에서 98개로 증가, 로그에 IMPSP-365 52회). LEF 확인 결과 BUFX2는 `SIZE 1 BY 1.71`(1줄 높이)인데 `SITE CoreSiteDouble`(0.2 × 3.42 µm)로 적혀 있음. 사이트 이름만 보고 판정된 것으로, 저장된 DRC 마커 중 geometry/antenna 0, 배선 후와 필러 후 verify_drc 0이라 물리 위반 아님. V3 최종 넷리스트에도 BUFX2 78개가 있었지만 V3 로그에는 IMPSP-365가 없다(차이 원인 미확인). 스크립트는 바꾸지 않고 진행(사용자 결정).
+  - CTS: **버퍼 129, 인버터 1**(V3 141/1), sink 1,845(posedge 1,828, negedge 17), 최대 non-leaf/leaf 팬아웃 19/22, 최대 길이 265.26 µm, 클럭 셀 면적 301.644 µm². **skew setup 0.051 / hold 0.029 ns**(V3 0.084 / 0.029), 삽입 지연 평균 0.481 ns(목표 0.400). postCTS setup 0.351 → 최적화 후 0.336 ns. postCTS hold는 최적화 전 −0.209 ns(입출력 포트 경로)였고 `optDesign -postCTS -hold` 후 +0.001 ns(reg2reg +0.058). 밀도 61.794%.
+  - Route: **postRoute setup +0.439 / hold +0.011 ns**(V3 +0.341 / +0.009), DRV 0, Density 61.794%(V3 61.753%), verify_drc 0, verifyConnectivity 0/0.
+  - 전력(정적, FUNC_SS_WORST, 입력 활동 0.2, 8 ns 기준, 단위 mW): **0.712 mW**(V3 0.694, +2.7%), 내부 73.71%, 스위칭 26.23%, 누설 0.065%.
+  - ChipFinish: **필러 6,837**(FILL64 231, 32 160, 16 308, 8 607, 4 1,300, 2 2,046, 1 2,185, V3 7,411). 필러 후 verify_drc 0, verifyConnectivity 0/0. streamOut 인스턴스 12,673(필러 제외 5,836, V3 13,366/5,955), 핀 15. 산출물 GDS 7.7 MB(V3 7.9), 넷리스트 585 KB, SDF 3.6 MB, SDC 5.1 KB.
+- [x] **Tempus** (`5_PNR/tempus.log`와 대조): check_timing no_drive 14(V3 같음), real net 5,957 100% annotated, Setup/Hold 3,173/3,173 Met(V3 3,144, +29), Recovery/Removal 517/534 Met(17 untested, V3 같은 개수), PulseWidth 87%.
+  - **setup +0.438 ns**(V3 +0.341): `uut1/r_pc_reg_4` → ROM(1.575 ns) → CPU 디코드 → `u_add`(4.120 ns) → `mcu_top` 주소 비교/`w_req`(OR4X1 `g1076`, OR4X6, AOI2BB1X1, BUFX2 `FE_OFC569_w_req`, 0.983 ns) → `uut4` stall(0.252 ns) → 레지스터 파일 쓰기 허용 mux → **`uut1/r_regs_reg_13_4`**. V3 끝점은 UART TX FIFO `r_mem_reg_2_4`. 합성 10 ns 최악(`memout` 경유)과 같은 `w_in_apb` 계열.
+  - **hold +0.011 ns**(V3 +0.009): 입력 `SLVMOSI` → hold 버퍼 8개(`FE_PHC…`) → `uut7/uut2/r_mosi_s_reg_0`. V3도 입력 포트(`SPIMISO`) 경로.
+  - SDF 출력: `mcu_core_top_post_wst.sdf`(FUNC_SS_WORST), `_post_bst.sdf`(FUNC_FF_BEST). SDF-808 경고는 V3에도 있음.
+- [x] **EC (합성 ↔ PnR) PASS** (사용자 캡처 기준, `4_EC/POST` 로그는 저장소에 없음): 비교점 1,853(PO 8 + DFF 1,845) Equivalent, Unmapped 0, Incomplete 0, User modification 0, black box 0. 스크립트는 V3와 같음(Golden이 합성 넷리스트라 순차 상수 문제 없음).
+- [x] **post-layout 시뮬 worst/best PASS 8,735 ns** (`2_SIM/3_POST/max`, `min` 로그와 대조)
+  - SDF: 두 코너 모두 에러 0, 경고 534(모두 `SDFNET` RECREM, RECREM 외 0), 경로 지연 91.66%(14,672/16,007), 체크 82.18%(10,587/12,883). MTM worst MAXIMUM, best MINIMUM 확인. (V3 91.64%, 82.30%)
+  - 지연 (RTL 대비): 첫 UARTTXD 하강 worst +0.998 / best +0.267 ns(V3 +1.042 / +0.262), 첫 SCLK 상승 worst +0.791 / best +0.22 ns(V3 +0.861 / +0.221). UART 프레임 길이 5,759.96 / 5,759.99 ns, SCLK 1~8번째 1.12 µs.
+  - 넷리스트 APB 3클럭 파형: Baseline 375 ns → `o_penable` 하강 worst 405.69 / best 405.17 ns(pre-layout 405.6).
 
 ## 14. 비교표 (V3 vs V4)
 | 지표 | V3 | V4 | 차이 |
@@ -202,13 +220,16 @@ APB 접근을 **2클럭 → 3클럭**으로 늘리고 첫 클럭에 디코드 �
 | 합성 통과 최소 주기 | 3.97 ns | **4.25 ns** | +7.1% (4.3 ns 이하 상수 FF 최적화 미수행, 13장) |
 | 실행 시간 (클럭 × 최소 주기) | 약 3,343 ns | 약 3,638 ns | +8.8% |
 | 최소 주기에서 셀 면적 / FF | 31,531.032 / 1,794 (3.97 ns) | 40,219.542 / 2,103 (4.25 ns) | +27.6% |
-| 10 ns postRoute setup / hold | +0.341 / +0.009 ns | | |
-| 10 ns 코어 / Density | 36,734 µm² / 61.753% | | |
-| 클럭 버퍼 / sink / skew | 141 / 1,816 / 0.084, 0.029 ns | | |
-| 정적 전력 (10 ns, 8 ns 기준) | 0.694 mW | | |
-| DRC / 연결성 | 0 / 0 | | |
-| EC (RTL↔합성, 합성↔PnR) | PASS / PASS | PASS (2단계) / - | 방식 변경 (13장) |
-| RTL / pre / post 시뮬 | PASS | PASS / PASS / - | pre 종료 8,735 ns (종료 조건 차이) |
+| 10 ns postRoute setup / hold | +0.341 / +0.009 ns | +0.439 / +0.011 ns | 10 ns는 여유가 커서 속도 지표 아님 |
+| Tempus 최악 setup 끝점 | UART TX FIFO | 레지스터 파일 (`w_req` → stall) | |
+| 10 ns 코어 / Density | 36,734 µm² / 61.753% | 36,848 µm² / 61.794% | +0.31% |
+| 클럭 버퍼 / sink / skew | 141 / 1,816 / 0.084, 0.029 ns | 129 / 1,845 / 0.051, 0.029 ns | |
+| 정적 전력 (10 ns, 8 ns 기준) | 0.694 mW | 0.712 mW | +2.7% |
+| DRC / 연결성 | 0 / 0 | 0 / 0 | V4는 BUFX2 TechSite 98(LEF 표기, 물리 위반 아님) |
+| 필러 / GDS | 7,411 / 7.9 MB | 6,837 / 7.7 MB | |
+| EC (RTL↔합성, 합성↔PnR) | PASS / PASS | PASS (2단계) / PASS | RTL↔합성 방식 변경 (13장) |
+| RTL / pre / post 시뮬 | PASS | PASS / PASS / PASS | 넷리스트 종료 8,735 ns (종료 조건 차이) |
+| post-sim 첫 UARTTXD 지연 worst / best | +1.042 / +0.262 ns | +0.998 / +0.267 ns | |
 
 ## 15. 사용자 선호 / 작업 방식
 - **가이드 우선, 시킨 것만 한다.** 사용자가 직접 수정/실행하고, Claude는 지시 전에 파일을 수정하지 않는다. 요청 범위 밖에서 고칠 곳을 발견하면 위치와 이유만 알린다.
