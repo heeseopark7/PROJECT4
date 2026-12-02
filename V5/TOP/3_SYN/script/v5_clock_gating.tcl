@@ -7,11 +7,12 @@
 #==============================================================================
 
 # (a) Allow ICG cells
-#     dont_use_45nm.tcl blocks "*/TLA*", which also blocks the ICG cells
-#     (TLATNTSCA*). Re-enable only the ICG cells; plain latches stay blocked.
-#     Check the cell name in the library first:
-#       grep -n "clock_gating_integrated_cell" slow_vdd1v0_basicCells.lib
-set_dont_use [get_lib_cells */TLATNTSCA*] false
+#     dont_use_45nm.tcl blocks "*/TLA*", which also blocks the ICG cells.
+#     Library (slow_vdd1v0_basicCells.lib) has two ICG types:
+#       TLATNCAX*   : latch_posedge            (E, CK)          <- used
+#       TLATNTSCAX* : latch_posedge_precontrol (E, SE, CK)      <- not used (no scan)
+#     Re-enable only TLATNCA*; TLATNTSCA* and plain latches stay blocked.
+set_dont_use [get_lib_cells */TLATNCA*] false
 
 # (b) Turn on automatic clock gating insertion
 set_db lp_insert_clock_gating true
