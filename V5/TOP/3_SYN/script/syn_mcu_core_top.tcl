@@ -83,6 +83,12 @@ set_db / .uniquify_naming_style ${TOP_DESIGN}_%s_%d
 
 #read_hdl -f $RTL_SOURCES -define Func_mode -define cadence_045nm
 # -f option is for the case that all files are defined in a specific file
+# [V5] RAM clock gating. Set V5_CG to 0 for the baseline run (V4 RTL, V5 flow).
+set V5_CG 1
+if {$V5_CG} {
+  set_db lp_insert_clock_gating true   ;# [V5] must be set before elaboration (POPT-104)
+}
+
 read_hdl $RTL_SOURCES 
 
 elaborate ${TOP_DESIGN}
@@ -106,8 +112,7 @@ check_design -unresolved >> ${RPT_DIR}/00_check_design.rpt
 source -verbose  ./cons/mcu_core_top.sdc   ; #This command can't write report by using the mark '>'
 source -verbose  ./cons/dont_use_45nm.tcl ; #This command can't write report by using the mark '>'
 
-# [V5] RAM clock gating. Set V5_CG to 0 for the baseline run (V4 RTL, V5 flow).
-set V5_CG 1
+# [V5] RAM clock gating settings that need the elaborated design (V5_CG is set above read_hdl)
 if {$V5_CG} {
   source -verbose  ./script/v5_clock_gating.tcl ; # [V5]
 }
