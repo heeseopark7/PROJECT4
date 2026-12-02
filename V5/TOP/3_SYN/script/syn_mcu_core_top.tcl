@@ -105,6 +105,12 @@ check_design -unresolved >> ${RPT_DIR}/00_check_design.rpt
 #read_sdc  ./cons/mcu_core_top.sdc
 source -verbose  ./cons/mcu_core_top.sdc   ; #This command can't write report by using the mark '>'
 source -verbose  ./cons/dont_use_45nm.tcl ; #This command can't write report by using the mark '>'
+
+# [V5] RAM clock gating. Set V5_CG to 0 for the baseline run (V4 RTL, V5 flow).
+set V5_CG 1
+if {$V5_CG} {
+  source -verbose  ./script/v5_clock_gating.tcl ; # [V5]
+}
 puts "The number of exceptions is [llength [vfind "design:$TOP_DESIGN" -exception *]]"
 #set_db "design:$DESIGN" .force_wireload <wireload name> 
 
@@ -200,6 +206,9 @@ report_nets -hierarchical                 > ${RPT_DIR}/17_${TOP_DESIGN}_SYN_net.
 report_power                              > ${RPT_DIR}/18_${TOP_DESIGN}_SYN_pwr.rpt
 report_qor                                > ${RPT_DIR}/19_${TOP_DESIGN}_SYN_qor.rpt 
 report_timing -nworst 100 -net            > ${RPT_DIR}/20_${TOP_DESIGN}_SYN_timing.rpt 
+report_clock_gating                       > ${RPT_DIR}/21_${TOP_DESIGN}_SYN_cg.rpt ;# [V5]
+report_clock_gating -gated_ff            >> ${RPT_DIR}/21_${TOP_DESIGN}_SYN_cg.rpt ;# [V5]
+report_clock_gating -ungated_ff          >> ${RPT_DIR}/21_${TOP_DESIGN}_SYN_cg.rpt ;# [V5]
 report_summary 			          
 
 
