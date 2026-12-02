@@ -22,9 +22,16 @@ set_dont_use [get_lib_cells */TLATNCA*] false
 set_db [get_db designs] .lp_clock_gating_control_point none
 
 # (c) Limit gating to the data RAM (one change per version)
-#     Without this, UART/SPI/FIFO enable flops are gated too.
-#     mcu_core_top (design) has no flops; mcu_top is a module and is excluded here.
-set_db [get_db modules -if {.name != scdatamem}] .lp_clock_gating_exclude true
+#     Without this, UART/SPI/FIFO/CPU enable flops are gated too.
+#     Module-level exclude is inherited by the sub-hierarchy: excluding module
+#     mcu_top also excluded scdatamem (1st run: 0 gated, 2103 excluded).
+#     So exclude per flop instance instead (inst-level exclude is not inherited).
+#     Path must be */u_mcu_top/uut3/* : rx_fifo is also named uut3 (u_mcu_top/uut5/uut3).
+#     Checked in Genus shell: all flops 2103, RAM flops (*/u_mcu_top/uut3/*) 1024.
+set v5_all_flops  [get_db insts -if {.is_flop}]
+set v5_excl_flops [lsearch -all -inline -not -glob $v5_all_flops */u_mcu_top/uut3/*]
+puts "\[V5\] flops total: [llength $v5_all_flops], excluded (non-RAM): [llength $v5_excl_flops]"
+set_db $v5_excl_flops .lp_clock_gating_exclude true
 
 # Note: lp_clock_gating_min_flops is a design/module attribute (not root) in
 #       Genus 22.17; left at its default (TUI-182 when set on root).
