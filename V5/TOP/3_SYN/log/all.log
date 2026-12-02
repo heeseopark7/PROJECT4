@@ -1,0 +1,632 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[01:15:36.163201] Configured Lic search path (22.01-s003): 5280@172.31.52.241
+
+Version: 22.17-s071_1, built Wed Sep 11 20:37:05 PDT 2024
+Options: -files ./script/syn_mcu_core_top.tcl -log ./log/all.log 
+Date:    Thu Dec 03 01:15:36 2026
+Host:    kopo-seongnam (x86_64 w/Linux 3.10.0-1160.el7.x86_64) (20cores*80cpus*2physical cpus*Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz 28160KB) (394624392KB)
+PID:     263599
+OS:      CentOS Linux release 7.9.2009 (Core)
+
+Checking out license: Genus_Synthesis
+[01:15:36.255571] Periodic Lic check successful
+[01:15:36.255600] Feature usage summary:
+[01:15:36.255601] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (1 second elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (14 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source ./script/syn_mcu_core_top.tcl
+#@ Begin verbose source ./script/syn_mcu_core_top.tcl
+@file(syn_mcu_core_top.tcl) 2: if {[file exists /proc/cpuinfo]} {
+  sh grep "model name" /proc/cpuinfo
+  sh grep "cpu MHz"    /proc/cpuinfo
+}
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+cpu MHz		: 2325.201
+cpu MHz		: 3699.993
+cpu MHz		: 804.290
+cpu MHz		: 799.932
+cpu MHz		: 799.932
+cpu MHz		: 815.441
+cpu MHz		: 799.932
+cpu MHz		: 799.932
+cpu MHz		: 800.061
+cpu MHz		: 800.189
+cpu MHz		: 799.932
+cpu MHz		: 799.932
+cpu MHz		: 800.061
+cpu MHz		: 875.427
+cpu MHz		: 1371.075
+cpu MHz		: 800.189
+cpu MHz		: 799.932
+cpu MHz		: 2572.192
+cpu MHz		: 887.091
+cpu MHz		: 800.061
+cpu MHz		: 806.341
+cpu MHz		: 3751.519
+cpu MHz		: 799.932
+cpu MHz		: 800.061
+cpu MHz		: 1797.253
+cpu MHz		: 1735.345
+cpu MHz		: 2335.198
+cpu MHz		: 800.189
+cpu MHz		: 799.932
+cpu MHz		: 3699.865
+cpu MHz		: 800.061
+cpu MHz		: 800.061
+cpu MHz		: 802.752
+cpu MHz		: 1997.460
+cpu MHz		: 800.061
+cpu MHz		: 2196.899
+cpu MHz		: 2953.125
+cpu MHz		: 803.265
+cpu MHz		: 829.156
+cpu MHz		: 800.061
+cpu MHz		: 3402.630
+cpu MHz		: 3739.086
+cpu MHz		: 1030.004
+cpu MHz		: 801.855
+cpu MHz		: 2297.772
+cpu MHz		: 799.932
+cpu MHz		: 801.855
+cpu MHz		: 799.932
+cpu MHz		: 800.445
+cpu MHz		: 799.932
+cpu MHz		: 881.964
+cpu MHz		: 799.932
+cpu MHz		: 822.106
+cpu MHz		: 801.342
+cpu MHz		: 2993.243
+cpu MHz		: 800.573
+cpu MHz		: 849.151
+cpu MHz		: 799.932
+cpu MHz		: 876.068
+cpu MHz		: 800.958
+cpu MHz		: 1919.018
+cpu MHz		: 2168.316
+cpu MHz		: 899.139
+cpu MHz		: 800.958
+cpu MHz		: 3345.849
+cpu MHz		: 800.317
+cpu MHz		: 3336.364
+cpu MHz		: 801.470
+cpu MHz		: 2005.023
+cpu MHz		: 800.701
+cpu MHz		: 799.932
+cpu MHz		: 800.830
+cpu MHz		: 812.109
+cpu MHz		: 2267.523
+cpu MHz		: 903.753
+cpu MHz		: 809.289
+cpu MHz		: 3913.403
+cpu MHz		: 817.492
+cpu MHz		: 880.041
+cpu MHz		: 800.573
+@file(syn_mcu_core_top.tcl) 7: puts "Hostname : [info hostname]"
+Hostname : localhost
+@file(syn_mcu_core_top.tcl) 13: set TOP_DESIGN  mcu_core_top
+@file(syn_mcu_core_top.tcl) 15: set LOG_DIR     "./log"
+@file(syn_mcu_core_top.tcl) 16: set RPT_DIR     "./report"
+@file(syn_mcu_core_top.tcl) 17: set UNMAPPED_DIR   "./unmapped"
+@file(syn_mcu_core_top.tcl) 18: set MAPPED_DIR     "./mapped"
+@file(syn_mcu_core_top.tcl) 21: foreach d [list $LOG_DIR $RPT_DIR $UNMAPPED_DIR $MAPPED_DIR] {
+  file mkdir $d
+}
+@file(syn_mcu_core_top.tcl) 26: set STD_LIB_PATH "/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing"
+@file(syn_mcu_core_top.tcl) 27: set IO_LIB_PATH ""
+@file(syn_mcu_core_top.tcl) 28: set LEF_LIB_PATH "/GPDK045/digital/gsclib045_all_v4.4/gsclib045/lef"
+@file(syn_mcu_core_top.tcl) 29: set RTL_PATH     "../1_RTL"
+@file(syn_mcu_core_top.tcl) 30: set QRC_FILE_PATH "/GPDK045/digital/gsclib045_all_v4.4/gsclib045_tech/qrc/qx"
+@file(syn_mcu_core_top.tcl) 34: set LIB_LIST {slow_vdd1v0_basicCells.lib slow_vdd1v0_multibitsDFF.lib}
+@file(syn_mcu_core_top.tcl) 35: set LEF_LIST {gsclib045_tech.lef gsclib045_macro.lef}
+@file(syn_mcu_core_top.tcl) 36: set QRC_LIST {gpdk045.tch}
+@file(syn_mcu_core_top.tcl) 38: set RTL_SOURCES "../1_RTL/mcu_core_top.v \
+		../1_RTL/mcu_top.v \
+		../1_RTL/sccpu.v \
+		../1_RTL/scinstmem.v \
+		../1_RTL/scdatamem.v \
+		../1_RTL/apb_bridge.v \
+		../1_RTL/uart_ex_top.v \
+		../1_RTL/baud_gen.v \
+		../1_RTL/tx_fifo.v \
+		../1_RTL/rx_fifo.v \
+		../1_RTL/tx_logic.v \
+		../1_RTL/rx_logic.v \
+		../1_RTL/reg_block.v \
+		../1_RTL/interrupt_logic.v \
+		../1_RTL/spi_apb_top.v \
+		../1_RTL/spi_regs.v \
+		../1_RTL/sclk_gen.v \
+		../1_RTL/spi_master.v \
+		../1_RTL/spi_slave_apb_top.v \
+		../1_RTL/spis_regs.v \
+		../1_RTL/spi_slave.v \
+		../1_RTL/add32_ks.v \
+"
+@file(syn_mcu_core_top.tcl) 61: set_db auto_ungroup none
+  Setting attribute of root '/': 'auto_ungroup' = none
+@file(syn_mcu_core_top.tcl) 62: set_db max_cpus_per_server 2
+  Setting attribute of root '/': 'max_cpus_per_server' = 2
+@file(syn_mcu_core_top.tcl) 65: set_db syn_generic_effort high; # Default medium
+  Setting attribute of root '/': 'syn_generic_effort' = high
+@file(syn_mcu_core_top.tcl) 66: set_db syn_map_effort high;     # Default medium
+  Setting attribute of root '/': 'syn_map_effort' = high
+@file(syn_mcu_core_top.tcl) 67: set_db syn_opt_effort high;     # Default medium
+  Setting attribute of root '/': 'syn_opt_effort' = high
+@file(syn_mcu_core_top.tcl) 69: set_db init_lib_search_path [concat $STD_LIB_PATH $IO_LIB_PATH $LEF_LIB_PATH $QRC_FILE_PATH]
+  Setting attribute of root '/': 'init_lib_search_path' = /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing /GPDK045/digital/gsclib045_all_v4.4/gsclib045/lef /GPDK045/digital/gsclib045_all_v4.4/gsclib045_tech/qrc/qx
+@file(syn_mcu_core_top.tcl) 70: set_db init_hdl_search_path [concat $RTL_PATH]
+  Setting attribute of root '/': 'init_hdl_search_path' = ../1_RTL
+@file(syn_mcu_core_top.tcl) 72: read_libs ${LIB_LIST}
+
+Reading library /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib
+  Message Summary for Library both libraries:
+  *******************************************
+  Missing a function attribute in the output pin definition. [LBR-518]: 49
+  Appending library. [LBR-3]: 1
+  *******************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 0.900000, 125.000000) in library 'slow_vdd1v0_multibitsDFF.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+        : Add the missing output pin(s), then reload the library. Else the library cell will be marked as timing model i.e. unusable. Timing_model means that the cell does not have any defined function. If there is no output pin, Genus will mark library cell as unusable i.e. the attribute 'usable' will be marked to 'false' on the libcell. Therefore, the cell is not used for mapping and it will not be picked up from the library for synthesis. If you query the attribute 'unusable_reason' on the libcell; result will be: 'Library cell has no output pins.'Note: The message LBR-9 is only for the logical pins and not for the power_ground pins. Genus will depend upon the output function defined in the pin group (output pin) of the cell, to use it for mapping. The pg_pin will not have any function defined.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP10' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP10' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP3' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP3' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP5' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP5' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP6' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP6' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP7' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP7' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP9' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP9' must have an output pin.
+@file(syn_mcu_core_top.tcl) 73: read_physical -lef ${LEF_LIST}
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_HV' has no resistance value.
+        : If this is the expected behavior, this message can be ignored.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_VV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_VH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_HH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_2x1_HV_E' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_2x1_HV_W' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_1x2_HV_N' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_1x2_HV_S' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_VH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_HH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_HV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_VV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_M_NH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_M_SH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_2x1_VH_E' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_2x1_VH_W' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_1x2_VH_N' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_1x2_VH_S' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M4_M3_HV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M4_M3_VV' has no resistance value.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'PHYS-129'.
+
+  According to lef_library, there are total 11 routing layers [ V(5) / H(6) ]
+
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL1 cannot be found in library.
+        : Ensure that the proper library files are available and have been imported.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL16 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL32 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL4 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL64 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL8 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FSWNX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FSWX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell HSWDNX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell HSWDX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell HSWNX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell HSWX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ISOHLDX1_OFF cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ISOHLDX1_ON cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ISOHX1_OFF cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ISOHX1_ON cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ISOLX1_OFF cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ISOLX1_ON cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ISONLX1_OFF cannot be found in library.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'PHYS-279'.
+@file(syn_mcu_core_top.tcl) 74: read_qrc ${QRC_LIST}
+
+  According to qrc_tech_file, there are total 11 routing layers [ V(5) / H(6) ]
+
+Done reading qrc_tech_file
+@file(syn_mcu_core_top.tcl) 77: set_db hdl_array_naming_style %s_%d
+  Setting attribute of root '/': 'hdl_array_naming_style' = %s_%d
+@file(syn_mcu_core_top.tcl) 78: set_db / .uniquify_naming_style ${TOP_DESIGN}_%s_%d
+  Setting attribute of root '/': 'uniquify_naming_style' = mcu_core_top_%s_%d
+@file(syn_mcu_core_top.tcl) 86: read_hdl $RTL_SOURCES 
+initial begin
+      |
+Warning : Ignoring unsynthesizable construct. [VLOGPT-37]
+        : Initial in file '../1_RTL/../1_RTL/scdatamem.v' on line 37, column 7.
+        : For example, the following constructs will be ignored:
+    - initial block
+    - final block
+    - program block
+    - property block
+    - sequence block
+    - covergroup
+    - checker block
+    - gate drive strength
+    - system task enable
+    - reg declaration with initial value
+    - specify block.
+@file(syn_mcu_core_top.tcl) 88: elaborate ${TOP_DESIGN}
+  Libraries have 324 usable logic and 128 usable sequential lib-cells.
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'mcu_core_top' from file '../1_RTL/../1_RTL/mcu_core_top.v'.
+Warning : Unreachable statements for case item. [CDFG-472]
+        : Case item 'default' in module 'spi_master' in file '../1_RTL/../1_RTL/spi_master.v' on line 128.
+Warning : Removing unused register. [CDFG-508]
+        : Removing unused flip-flop register 'r_cpol' in module 'spi_master' in file '../1_RTL/../1_RTL/spi_master.v' on line 134.
+        : Genus removes the flip-flop or latch inferred for an unused signal or variable. To preserve the flip-flop or latch, set the hdl_preserve_unused_registers attribute to true or use a pragma in the RTL.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'mcu_core_top'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_elab
+-------------------------------------------------------
+| Trick             | Accepts | Rejects | Runtime (s) | 
+-------------------------------------------------------
+| ume_constant_bmux |       0 |       0 |        0.00 | 
+| ume_merge         |       0 |       0 |        0.00 | 
+| ume_ssm           |       0 |       0 |        0.00 | 
+| ume_cse           |       1 |       0 |        0.01 | 
+| ume_shrink        |       0 |       0 |        0.00 | 
+| ume_sweep         |       0 |       0 |        0.00 | 
+| ume_constant_bmux |       0 |       0 |        0.00 | 
+| ume_merge         |       0 |       0 |        0.00 | 
+| ume_ssm           |       0 |       0 |        0.00 | 
+| ume_cse           |       0 |       0 |        0.01 | 
+| ume_shrink        |       0 |       0 |        0.00 | 
+| ume_sweep         |       0 |       0 |        0.00 | 
+-------------------------------------------------------
+Starting optimize datapath shifters [v1.0] (stage: post_elab, startdef: mcu_core_top, recur: true)
+Completed optimize datapath shifters (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: mcu_core_top, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: mcu_core_top, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting basic netlist cleanup [v1.0] (stage: post_elab, startdef: mcu_core_top, recur: true)
+Completed basic netlist cleanup (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: post_elab
+--------------------------------------------------------------------
+| Transform                      | Accepts | Rejects | Runtime (s) | 
+--------------------------------------------------------------------
+| hlo_optimize_datapath_shifters |       0 |       0 |        0.00 | 
+| hlo_clip_mux_input             |       0 |       0 |        0.00 | 
+| hlo_clip                       |       0 |       0 |        0.00 | 
+| hlo_cleanup                    |       0 |       0 |        0.00 | 
+--------------------------------------------------------------------
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+@file(syn_mcu_core_top.tcl) 89: puts "Runtime & Memory after 'read_hdl'"
+Runtime & Memory after 'read_hdl'
+@file(syn_mcu_core_top.tcl) 90: time_info Elaboration
+stamp 'Elaboration' being created for table 'default'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:08(00:00:00) |  00:00:00(00:00:00) |   0.0(  0.0) |    1:15:44 (Dec03) |  211.0 MB | init
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:18(00:00:11) |  00:00:10(00:00:11) | 100.0(100.0) |    1:15:55 (Dec03) |  416.7 MB | Elaboration
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 2 * 1   (id: default, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+@file(syn_mcu_core_top.tcl) 92: set_db optimize_merge_flops false
+  Setting attribute of root '/': 'optimize_merge_flops' = false
+@file(syn_mcu_core_top.tcl) 93: set_db optimize_merge_latches false
+  Setting attribute of root '/': 'optimize_merge_latches' = false
+@file(syn_mcu_core_top.tcl) 95: uniquify -verbose ${TOP_DESIGN}
+  Uniquified instance: u_mcu_top/mux_258_18, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_45
+  Uniquified instance: u_mcu_top/mux_258_30, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_44
+  Uniquified instance: u_mcu_top/mux_258_55, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_43
+  Uniquified instance: u_mcu_top/mux_258_83, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_42
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_r_miso_135_15, and its subdesign name is: mcu_core_top_mcu_core_top_mux_663_1
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_r_rx_valid_135_15, and its subdesign name is: mcu_core_top_mcu_core_top_mux_795_4
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_93_37, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_51
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_r_tx_sr_139_21, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_660_14
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_92_37, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_50
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_91_27, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_49
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_r_ecnt_151_17, and its subdesign name is: mcu_core_top_bmux_7
+  Uniquified instance: u_mcu_top/uut7/uut2/mux_r_state_151_17, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_47
+  Uniquified instance: u_mcu_top/uut7/uut2/add_156_40, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_602_2
+  Uniquified instance: u_mcu_top/uut7/uut1/mux_r_rdata_154_11, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_774_1
+  Uniquified instance: u_mcu_top/uut6/uut3/mux_r_busy_128_15, and its subdesign name is: mcu_core_top_mcu_core_top_mux_795_3
+  Uniquified instance: u_mcu_top/uut6/uut3/mux_r_done_128_15, and its subdesign name is: mcu_core_top_mcu_core_top_mux_795_2
+  Uniquified instance: u_mcu_top/uut6/uut3/mux_r_done_176_17, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_39
+  Uniquified instance: u_mcu_top/uut6/uut3/mux_r_sclk_128_15, and its subdesign name is: mcu_core_top_mcu_core_top_mux_795_1
+  Uniquified instance: u_mcu_top/uut6/uut3/mux_85_23, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_35
+  Uniquified instance: u_mcu_top/uut6/uut3/mux_r_tx_sr_137_21, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_660_7
+  Uniquified instance: u_mcu_top/uut6/uut3/add_156_40, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_606_6
+  Uniquified instance: u_mcu_top/uut6/uut1/mux_124_32, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_660_4
+  Uniquified instance: u_mcu_top/uut5/mux_129_21, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_26
+  Uniquified instance: u_mcu_top/uut5/uut6/mux_254_34, and its subdesign name is: mcu_core_top_bmux_6
+  Uniquified instance: u_mcu_top/uut5/uut6/eq_141_32, and its subdesign name is: mcu_core_top_mcu_core_top_equal_unsigned_715_1
+  Uniquified instance: u_mcu_top/uut5/uut6/eq_139_32, and its subdesign name is: mcu_core_top_mcu_core_top_equal_unsigned_701_4
+  Uniquified instance: u_mcu_top/uut5/uut6/eq_138_33, and its subdesign name is: mcu_core_top_mcu_core_top_equal_unsigned_701_3
+  Uniquified instance: u_mcu_top/uut5/uut6/eq_137_31, and its subdesign name is: mcu_core_top_mcu_core_top_equal_unsigned_701_2
+  Uniquified instance: u_mcu_top/uut5/uut6/eq_136_34, and its subdesign name is: mcu_core_top_mcu_core_top_equal_unsigned_701_1
+  Uniquified instance: u_mcu_top/uut5/uut5/mux_91_27, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_6
+  Uniquified instance: u_mcu_top/uut5/uut5/mux_r_state_134_43, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_652_5
+  Uniquified instance: u_mcu_top/uut5/uut5/mux_r_state_128_35, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_4
+  Uniquified instance: u_mcu_top/uut5/uut5/add_155_35, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_648_1
+  Uniquified instance: u_mcu_top/uut5/uut5/add_111_35, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_606_5
+  Uniquified instance: u_mcu_top/uut5/uut4/mux_219_19, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_649_1
+  Uniquified instance: u_mcu_top/uut5/uut4/mux_r_state_132_15, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_585_2
+  Uniquified instance: u_mcu_top/uut5/uut4/add_162_28, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_606_4
+  Uniquified instance: u_mcu_top/uut5/uut3/dut/mux_r_count_86_20, and its subdesign name is: mcu_core_top_bmux_4
+  Uniquified instance: u_mcu_top/uut5/uut3/dut/add_122_20, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_606_3
+  Uniquified instance: u_mcu_top/uut5/uut3/dut/add_110_20, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_606_2
+  Uniquified instance: u_mcu_top/uut5/uut3/dut/sub_89_22, and its subdesign name is: mcu_core_top_mcu_core_top_sub_unsigned_604_1
+  Uniquified instance: u_mcu_top/uut5/uut3/dut/add_87_22, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_602_1
+  Uniquified instance: u_mcu_top/uut5/uut2/mux_r_count_86_20, and its subdesign name is: mcu_core_top_bmux_2
+  Uniquified instance: u_mcu_top/uut5/uut2/add_122_20, and its subdesign name is: mcu_core_top_mcu_core_top_add_unsigned_606_1
+  Uniquified instance: u_mcu_top/uut5/uut1/mux_r_count_22_19, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_538_1
+  Uniquified instance: u_mcu_top/uut3/mux_r_ram_i_addr_43_19, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_529_2
+  Uniquified instance: u_mcu_top/uut1/mux_194_16, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_10
+  Uniquified instance: u_mcu_top/uut1/mux_194_33, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_9
+  Uniquified instance: u_mcu_top/uut1/mux_160_21, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_8
+  Uniquified instance: u_mcu_top/uut1/mux_157_21, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_7
+  Uniquified instance: u_mcu_top/uut1/mux_156_21, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_6
+  Uniquified instance: u_mcu_top/uut1/mux_184_23, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_4
+  Uniquified instance: u_mcu_top/uut1/mux_185_28, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_3
+  Uniquified instance: u_mcu_top/uut1/mux_186_23, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_2
+  Uniquified instance: u_mcu_top/uut1/mux_148_25, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_530_1
+  Uniquified instance: u_mcu_top/uut1/mux_r_regs_w_rt_148_44, and its subdesign name is: mcu_core_top_mcu_core_top_bmux_529_1
+  Uniquified instance: u_mcu_top/uut1/mux_193_16, and its subdesign name is: mcu_core_top_bmux_1
+@file(syn_mcu_core_top.tcl) 97: check_design > ${RPT_DIR}/00_check_design.rpt
+
+@file(syn_mcu_core_top.tcl) 98: check_design -unresolved >> ${RPT_DIR}/00_check_design.rpt
+
+
+ 	 Check Design Report (c)
+	 ------------------- 
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'mcu_core_top'
+
+No empty modules in design 'mcu_core_top'
+
+  Done Checking the design.
+@file(syn_mcu_core_top.tcl) 106: source -verbose  ./cons/mcu_core_top.sdc   ; #This command can't write report by using the mark '>'
+Sourcing './cons/mcu_core_top.sdc' (Thu Dec 03 01:15:55 KST 2026)...
+#@ Begin verbose source ./cons/mcu_core_top.sdc
+@file(mcu_core_top.sdc) 8: set STD_LIB_slow  slow_vdd1v0_basicCells.lib:slow_vdd1v0
+@file(mcu_core_top.sdc) 9: set STD_LIB_fast  fast_vdd1v0_basicCells.lib:fast_vdd1v0
+@file(mcu_core_top.sdc) 11: set_units -capacitance 1000.0fF
+@file(mcu_core_top.sdc) 12: set_units -time 1000.0ps
+@file(mcu_core_top.sdc) 15: reset_design
+@file(mcu_core_top.sdc) 17: create_clock -period 10 -name MAIN_CLOCK [get_ports clk]
+@file(mcu_core_top.sdc) 21: set_clock_latency -source -max 0.2 [get_clocks MAIN_CLOCK]
+@file(mcu_core_top.sdc) 22: set_clock_latency -max 0.2 [get_clocks MAIN_CLOCK]
+@file(mcu_core_top.sdc) 23: set_clock_uncertainty -setup 0.1 [get_clocks MAIN_CLOCK]
+@file(mcu_core_top.sdc) 24: set_clock_transition 0.1 [get_clocks MAIN_CLOCK]
+@file(mcu_core_top.sdc) 30: set_input_delay -max 0.1 -clock MAIN_CLOCK [all_inputs]
+Warning : Unsupported SDC command option. [SDC-201] [set_input_delay]
+        : The set_input_delay command is not supported on ports which have a clock already defined 'port:mcu_core_top/clk'.
+        : The current version does not support this SDC command option.  However, future versions may be enhanced to support this option.
+@file(mcu_core_top.sdc) 31: set_input_delay -min 0.01 -clock MAIN_CLOCK [all_inputs]
+Warning : Unsupported SDC command option. [SDC-201] [set_input_delay]
+        : The set_input_delay command is not supported on ports which have a clock already defined 'port:mcu_core_top/clk'.
+@file(mcu_core_top.sdc) 33: remove_input_delay [get_ports "clk"]
+@file(mcu_core_top.sdc) 35: set_output_delay -max 0.1 -clock MAIN_CLOCK [all_outputs]
+@file(mcu_core_top.sdc) 36: set_output_delay -min -0.01 -clock MAIN_CLOCK [all_outputs]
+@file(mcu_core_top.sdc) 50: set_input_transition 0.1 [remove_from_collection [all_inputs] [get_ports clk]]
+@file(mcu_core_top.sdc) 51: set_load 0.003 [all_outputs]
+@file(mcu_core_top.sdc) 56: set_operating_conditions  -max_library [get_libs slow_vdd1v0_basicCells.lib:slow_vdd1v0] -max PVT_0P9V_125C -min_library [get_libs fast_vdd1v0_basicCells.lib:fast_vdd1v0] -min PVT_1P1V_0C
+Warning : Could not find requested search value. [SDC-208] [get_libs]
+        : The 'get_libs' command cannot find any libraries named 'fast_vdd1v0'.
+        : Use get_* commands to find the objects along with a wild card entry in the name of the object to check if the object is existing with different naming style.
+@file(mcu_core_top.sdc) 58: set_ideal_network [get_ports "clk clrn"]
+#@ End verbose source ./cons/mcu_core_top.sdc
+@file(syn_mcu_core_top.tcl) 107: source -verbose  ./cons/dont_use_45nm.tcl ; #This command can't write report by using the mark '>'
+Sourcing './cons/dont_use_45nm.tcl' (Thu Dec 03 01:15:55 KST 2026)...
+#@ Begin verbose source ./cons/dont_use_45nm.tcl
+@file(dont_use_45nm.tcl) 1: set_dont_use [get_lib_cells */ANTENNA*]
+@file(dont_use_45nm.tcl) 2: set_dont_use [get_lib_cells */DLY*]
+@file(dont_use_45nm.tcl) 4: set_dont_use [get_lib_cells */HOLD*]
+@file(dont_use_45nm.tcl) 5: set_dont_use [get_lib_cells */TIE*]
+@file(dont_use_45nm.tcl) 6: set_dont_use [get_lib_cells */TLA*]
+@file(dont_use_45nm.tcl) 7: set_dont_use [get_lib_cells */DFFS*]
+@file(dont_use_45nm.tcl) 9: set_dont_use [get_lib_cells */SDFF*]
+#@ End verbose source ./cons/dont_use_45nm.tcl
+@file(syn_mcu_core_top.tcl) 110: set V5_CG 1
+@file(syn_mcu_core_top.tcl) 111: if {$V5_CG} {
+  source -verbose  ./script/v5_clock_gating.tcl ; # [V5]
+}
+Sourcing './script/v5_clock_gating.tcl' (Thu Dec 03 01:15:55 KST 2026)...
+#@ Begin verbose source ./script/v5_clock_gating.tcl
+@file(v5_clock_gating.tcl) 15: set_dont_use [get_lib_cells */TLATNCA*] false
+@file(v5_clock_gating.tcl) 18: set_db lp_insert_clock_gating true
+Warning : The 'lp_insert_clock_gating' attribute should be set before elaboration. [POPT-104]
+        : The design 'design:mcu_core_top' is already read. The attribute will not be set.
+        : Setting the 'lp_insert_clock_gating' attribute before elaboration will result in an optimal clock-gated design.
+  Setting attribute of root '/': 'lp_insert_clock_gating' = true
+@file(v5_clock_gating.tcl) 19: set_db lp_clock_gating_min_flops 3      ;# default value, written explicitly (32 FF per word)
+Error   : <Start> word is not recognized. [TUI-182] [set_db]
+        : 'lp_clock_gating_min_flops' is not a recognized object/attribute. Type 'help root:' to get a list of all supported objects and attributes.
+        : Check if the given <Start> word is a valid object_type, object or attribute.
+#@ End verbose source ./script/v5_clock_gating.tcl
+#@ End verbose source ./script/syn_mcu_core_top.tcl
+1
+Encountered problems processing file: ./script/syn_mcu_core_top.tcl
+WARNING: This version of the tool is 811 days old.
+@genus:root: 2> gui_raise
