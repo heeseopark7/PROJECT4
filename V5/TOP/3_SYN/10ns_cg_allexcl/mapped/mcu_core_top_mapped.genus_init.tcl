@@ -1,7 +1,7 @@
 ################################################################################
 #
 # Init setup file
-# Created by Genus(TM) Synthesis Solution on 12/04/2026 00:06:42
+# Created by Genus(TM) Synthesis Solution on 12/04/2026 00:20:51
 #
 ################################################################################
 if { ![is_common_ui_mode] } { error "ERROR: This script requires common_ui to be active."}
