@@ -1,5 +1,5 @@
 xrun(64): 22.03-s012: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
-TOOL:	xrun(64)	22.03-s012: Started on Dec 04, 2026 at 00:38:13 KST
+TOOL:	xrun(64)	22.03-s012: Started on Dec 04, 2026 at 01:18:29 KST
 xrun
 	-64bit
 	+max_err_count+50
@@ -1217,6 +1217,10 @@ xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mod
 Relinquished control to SimVision...
 xcelium> 
 xcelium> source /tools/cadence/XCELIUM2203/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_mcu_top.clrn tb_mcu_top.uarttxd tb_mcu_top.pc tb_mcu_top.spisclk tb_mcu_top.spicsn tb_mcu_top.spimosi tb_mcu_top.spimiso tb_mcu_top.u_mcu_top.uut3.r_ram[0] tb_mcu_top.u_mcu_top.uut3.r_ram[1] tb_mcu_top.u_mcu_top.uut3.r_ram[2] tb_mcu_top.u_mcu_top.uut3.r_ram[3] tb_mcu_top.u_mcu_top.uut3.g_word[0].w_gclk tb_mcu_top.u_mcu_top.uut3.g_word[1].w_gclk tb_mcu_top.u_mcu_top.uut3.g_word[2].w_gclk tb_mcu_top.u_mcu_top.uut3.g_word[3].w_gclk tb_mcu_top.u_mcu_top.uut3.g_word[4].w_gclk
+Created probe 1
 xcelium> run
 INFO : RTL simulation (mcu_top)
 ok   : RAM[0] (sum) = 00000037
@@ -1237,4 +1241,4 @@ Simulation complete via $finish(1) at time 8785 NS + 0
 ../4_TESTBENCH/tb_mcu_top.v:238     $finish;
 xcelium> ^C
 xcelium> exit
-TOOL:	xrun(64)	22.03-s012: Exiting on Dec 04, 2026 at 00:39:22 KST  (total: 00:01:09)
+TOOL:	xrun(64)	22.03-s012: Exiting on Dec 04, 2026 at 01:54:06 KST  (total: 00:35:37)
