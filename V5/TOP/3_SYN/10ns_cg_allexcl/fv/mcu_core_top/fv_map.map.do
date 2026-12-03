@@ -25,10 +25,9 @@ add mapped point SLVINTR SLVINTR -type PO PO
 
 //Sequential Pins
 add mapped point u_mcu_top/uut1/r_pc[3]/q u_mcu_top/uut1/r_pc_reg_3/Q -type DFF DFF
+add mapped point u_mcu_top/uut1/r_pc[4]/q u_mcu_top/uut1/r_pc_reg_4/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_pc[5]/q u_mcu_top/uut1/r_pc_reg_5/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_pc[6]/q u_mcu_top/uut1/r_pc_reg_6/Q -type DFF DFF
-add mapped point u_mcu_top/uut1/r_pc[8]/q u_mcu_top/uut1/r_pc_reg_8/Q -type DFF DFF
-add mapped point u_mcu_top/uut1/r_pc[9]/q u_mcu_top/uut1/r_pc_reg_9/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_regs[1][0]/q u_mcu_top/uut1/r_regs_reg_1_0/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_regs[1][1]/q u_mcu_top/uut1/r_regs_reg_1_1/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_regs[1][2]/q u_mcu_top/uut1/r_regs_reg_1_2/Q -type DFF DFF
@@ -510,8 +509,9 @@ add mapped point u_mcu_top/uut1/r_regs[15][29]/q u_mcu_top/uut1/r_regs_reg_15_29
 add mapped point u_mcu_top/uut1/r_regs[15][30]/q u_mcu_top/uut1/r_regs_reg_15_30/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_regs[15][31]/q u_mcu_top/uut1/r_regs_reg_15_31/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_pc[2]/q u_mcu_top/uut1/r_pc_reg_2/Q -type DFF DFF
-add mapped point u_mcu_top/uut1/r_pc[4]/q u_mcu_top/uut1/r_pc_reg_4/Q -type DFF DFF
 add mapped point u_mcu_top/uut1/r_pc[7]/q u_mcu_top/uut1/r_pc_reg_7/Q -type DFF DFF
+add mapped point u_mcu_top/uut1/r_pc[8]/q u_mcu_top/uut1/r_pc_reg_8/Q -type DFF DFF
+add mapped point u_mcu_top/uut1/r_pc[9]/q u_mcu_top/uut1/r_pc_reg_9/Q -type DFF DFF
 add mapped point u_mcu_top/uut3/r_ram[0][0]/q u_mcu_top/uut3/r_ram_reg_0_0/Q -type DFF DFF
 add mapped point u_mcu_top/uut3/r_ram[0][1]/q u_mcu_top/uut3/r_ram_reg_0_1/Q -type DFF DFF
 add mapped point u_mcu_top/uut3/r_ram[0][2]/q u_mcu_top/uut3/r_ram_reg_0_2/Q -type DFF DFF

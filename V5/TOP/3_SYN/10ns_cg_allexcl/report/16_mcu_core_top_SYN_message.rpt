@@ -53,13 +53,6 @@
 |PHYS-279  |Warning|   20|Physical cell not defined in library.                                                                        |
 |          |       |     |Ensure that the proper library files are available and have been imported.                                   |
 |PHYS-752  |Info   |    2|Partition Based Synthesis execution skipped.                                                                 |
-|POPT-701  |Warning|    1|Automatic CG test connection in generic has been forced on.                                                  |
-|          |       |     |This feature has been deprecated. It will fully uniquify the design which may impact runtime. This feature   |
-|          |       |     | will be removed in the next release.                                                                        |
-|POPT-702  |Warning|    1|CG test connection is running on a generic netlist.                                                          |
-|          |       |     |This will fully uniquify the design which may impact runtime. Consider moving test connection to post-map.   |
-|POPT-703  |Info   |    4|Attribute 'lp_clock_gating_test_signal' is not set.                                                          |
-|          |       |     |Indicate which test signal to use by setting the attribute 'lp_clock_gating_test_signal'.                    |
 |RPT-16    |Info   |    1|Joules engine is used.                                                                                       |
 |RPT_DP-100|Warning|    3|The filename, column and line number information will not be available in the report.                        |
 |          |       |     |You must set the 'hdl_track_filename_row_col' attribute to 'true' (before elaborate)                         |
