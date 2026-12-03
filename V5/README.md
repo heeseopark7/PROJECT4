@@ -152,6 +152,10 @@ endgenerate
 - 전력은 Genus 기본 활동률 추정치다. H1 판단에는 쓰지 않고, 계획한 정적/활동 기반 측정으로 다시 본다.
 - `21_cg.rpt`의 Toggle Saving 0.00은 수동 ICG라 Genus가 절감률을 추정하지 않았기 때문이다.
 - clock gating check 경로는 10 ns에서 최악 100 경로(`20_timing.rpt`) 밖이다.
+- 최악 경로(`20_timing.rpt` Path 1): `r_pc_reg_5` → ROM 1,276 → CPU 디코드 1,176 → 가산기 `u_add` 4,630 (41셀) → 주소 비교 872 → 읽기 mux 746 → 레지스터 파일 쓰기 선택 560 ps → `r_regs_reg_13_7`. 데이터 경로 9,790 ps(V4 9,788), slack 0 ps. 끝점과 가산기 뒤 구간은 V4와 같고 시작 FF만 `r_pc_reg_3` → `r_pc_reg_5`. 구간 경계는 V4 문서와 같다(가산기 뒤 CPU 안 OAI2BB1X1 174 ps는 구간에서 제외).
+- 합성 시간 3분 0초 (init 8 s, Elaboration 9 s, GENERIC 1:21, MAPPED 50 s, OPT 19 s, FINAL 13 s). V4 문서 값은 3분 31초.
+- `00_check_design`: V4와 같고 Assigns만 98 → 97 (원인 미확인).
+- 셀별 내부 전력(`13_gate`, nW, 참고용): V4 `EDFFHQX1` 282,374.694 → V5 `DFFHQX1` 27,731.486 + `EDFFHQX1` 58,026.639 + `TLATNCAX2` 6,514.330.
 - 모든 숫자는 `3_SYN/10ns_base`, `3_SYN/10ns_cg_manual`의 `09_area`, `13_gate`, `18_pwr`, `19_qor`, `21_cg` 리포트와 `log/all.log`(GLO-12 개수)에서 확인했다.
 
 ### 검증
@@ -174,6 +178,13 @@ endgenerate
 | 5 | PnR과 타이밍 (V4와 같은 조건), 최소 주기 sweep | 미착수 |
 | 6 | 비교표 V5 열 추가 (V4 대비 %) | 미착수 |
 | 7 | 버전 페이지 5칸, `V5/V5_정리.md`, 태그 `v5`, 계획서 갱신 | 미착수 |
+
+### 포트폴리오 문서 (사용자 로컬 docx, 저장소에 없음)
+| 문서 | 기준 | 상태 |
+|---|---|---|
+| 시행착오 캡처 (자동 gating 실행, 대조군) | 6장 | 캡처 완료 |
+| `2_FUNCTION_SIM_V5.docx` | V4 `2_FUNCTION_SIM_V4.docx` 형식 | 캡처, 캡션 완료. 그림 3 라벨 오타(`\g_wrod[3]`) 재캡처 필요 |
+| `3_SYN_V5.docx` | V4 `3_SYN_V4.docx` 형식 | 그림 18장, 캡션 완료. V4의 최악 경로 확대 2장은 생략(설명은 경로 전체 그림과 경로 리포트 캡션에 포함). V5 추가 그림: 스크립트 변경분, EDFF → DFF + ICG 비교, clock gating 리포트 |
 
 ### 남은 단계에서 볼 점
 - 게이트 sim: `2_PRE/run_pre.tcl`이 넷리스트를 가져오는 경로 확인. SDF가 붙으면 ICG 지연만큼 RAM FF 클럭이 늦어 hold 여유가 줄어든다. xrun 로그의 timing violation 확인.
@@ -211,3 +222,4 @@ endgenerate
 - 2026-12-02: V5 폴더 생성(사용자, `21c936c`). 자동 gating 스크립트 추가(`4583ce7`), ICG를 `TLATNCA*`로(`30d78d1`). README 작성, `CLAUDE.md`를 V5 기준으로 갱신(`9b69611`).
 - 2026-12-03: 자동 gating 실행 1(POPT-104/TUI-182 중단) → 스크립트 수정(`c60ba3e`) → 실행 2(module exclude 상속으로 gating 0) → inst 단위 exclude(`dc2941a`) → 실행 3(gating 32, FF +258) → A(baseline, V4 일치), B(진단, 원인은 옵션 자체).
 - 2026-12-04: 재실행(재현 오차 0), 대조군(`10ns_cg_allexcl`)으로 부작용 분리. 수동 ICG로 전환 결정. `scdatamem.v` 수정(`4fb7c0c`), iverilog/xrun function sim PASS (856 clk). 합성 스크립트를 수동 ICG용으로 정리(사용자 수정), 합성 `10ns_cg_manual`(`698fe15`): GLO-12 258, ICG 32, 셀 면적 19,026.144 (−13.9%). README 갱신.
+- 2026-12-04: 포트폴리오 문서 작업. 시행착오 캡처, function sim 문서(V4 형식) 캡션, 합성 문서 `3_SYN_V5.docx` 캡션 18개(리포트 원본과 대조). README에 최악 경로 구간, 합성 시간, check_design, 문서 상태 추가.
