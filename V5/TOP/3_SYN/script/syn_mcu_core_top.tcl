@@ -84,7 +84,7 @@ set_db / .uniquify_naming_style ${TOP_DESIGN}_%s_%d
 #read_hdl -f $RTL_SOURCES -define Func_mode -define cadence_045nm
 # -f option is for the case that all files are defined in a specific file
 # [V5] RAM clock gating. Set V5_CG to 0 for the baseline run (V4 RTL, V5 flow).
-set V5_CG 1
+set V5_CG 0
 if {$V5_CG} {
   set_db lp_insert_clock_gating true   ;# [V5] must be set before elaboration (POPT-104)
 }

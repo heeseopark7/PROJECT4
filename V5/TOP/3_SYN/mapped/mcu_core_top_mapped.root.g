@@ -1,6 +1,6 @@
 ######################################################################
 
-# Created by Genus(TM) Synthesis Solution 22.17-s071_1 on Thu Dec 03 01:36:04 KST 2026
+# Created by Genus(TM) Synthesis Solution 22.17-s071_1 on Thu Dec 03 23:28:57 KST 2026
 
 # This file contains the Genus script for design:mcu_core_top
 
@@ -17,8 +17,7 @@ set_db -quiet phys_route_time_out 120.0
 set_db -quiet db_units 2000
 set_db -quiet capacitance_per_unit_length_mmmc {}
 set_db -quiet resistance_per_unit_length_mmmc {}
-set_db -quiet lp_insert_clock_gating true
-set_db -quiet runtime_by_stage {{PBS_Generic-Start 0 33 0.0 32.876988} {to_generic 29 62 29 63} {first_condense 24 109 29 115} {PBS_Generic_Opt-Post 78 111 77.867188 110.744176} {{PBS_Generic-Postgen HBO Optimizations} 0 111 1.0 111.744176} {PBS_TechMap-Start 0 117 0.0 115.556779} {{PBS_TechMap-Premap HBO Optimizations} 0 117 0.0 115.556779} {second_condense 15 132 19 141} {reify 38 170 53 195} {global_incr_map 7 177 8 203} {{PBS_Techmap-Global Mapping} 61 178 62.67886899999999 178.235648} {{PBS_TechMap-Datapath Postmap Operations} 4 182 3.9144380000000183 182.15008600000002} {{PBS_TechMap-Postmap HBO Optimizations} 0 182 -0.09247799999999984 182.05760800000002} {{PBS_TechMap-Postmap Clock Gating} 1 183 1.0 183.05760800000002} {{PBS_TechMap-Postmap Cleanup} 0 183 0.9167400000000043 183.97434800000002} {PBS_Techmap-Post_MBCI 0 183 0.0 183.97434800000002} {incr_opt 20 209 22 236} }
+set_db -quiet runtime_by_stage {{PBS_Generic-Start 0 28 0.0 26.903733} {to_generic 31 59 31 59} {first_condense 36 127 41 134} {PBS_Generic_Opt-Post 101 129 103.069824 129.973557} {{PBS_Generic-Postgen HBO Optimizations} 0 129 0.0 129.973557} {PBS_TechMap-Start 0 134 0.0 133.82682} {{PBS_TechMap-Premap HBO Optimizations} 1 135 0.0 133.82682} {second_condense 14 149 19 160} {reify 25 174 36 197} {global_incr_map 5 180 5 203} {{PBS_Techmap-Global Mapping} 45 180 46.23921100000001 180.066031} {{PBS_TechMap-Datapath Postmap Operations} 4 184 3.940528999999998 184.00656} {{PBS_TechMap-Postmap HBO Optimizations} 0 184 -0.061383000000006405 183.945177} {{PBS_TechMap-Postmap Clock Gating} 0 184 1.0 184.945177} {{PBS_TechMap-Postmap Cleanup} 1 185 -0.05185900000000743 184.893318} {PBS_Techmap-Post_MBCI 0 185 0.0 184.893318} {incr_opt 19 208 20 231} }
 set_db -quiet timing_adjust_tns_of_complex_flops false
 set_db -quiet hdl_array_naming_style %s_%d
 set_db -quiet tinfo_tstamp_file .rs_hah013.tstamp
@@ -36,7 +35,7 @@ set_db -quiet source_verbose true
 ##
 ## Written by Genus(TM) Synthesis Solution version 22.17-s071_1
 ## flowkit v22.15-s003_1
-## Written on 01:36:05 03-Dec 2026
+## Written on 23:28:57 03-Dec 2026
 #############################################################
 #####   Flow Definitions   ##################################
 
