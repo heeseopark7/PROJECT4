@@ -5,23 +5,23 @@ QoS Summary for mcu_core_top
 ================================================================================
 Metric                          syn_generic     syn_map         syn_opt        
 ================================================================================
-Slack (ps):                     2,770             626               1
-  R2R (ps):                     2,770             626               1
+Slack (ps):                     3,296             691               2
+  R2R (ps):                     3,296             691               2
   I2R (ps):                     9,541           9,470           9,470
-  R2O (ps):                     8,898           8,397           8,351
+  R2O (ps):                     8,898           8,391           8,379
   I2O (ps):                  no_value        no_value        no_value
-  CG  (ps):                     3,236           1,558             928
+  CG  (ps):                  no_value        no_value        no_value
 TNS (ps):                           0               0               0
   R2R (ps):                         0               0               0
   I2R (ps):                         0               0               0
   R2O (ps):                         0               0               0
   I2O (ps):                  no_value        no_value        no_value
-  CG  (ps):                         0               0               0
+  CG  (ps):                  no_value        no_value        no_value
 Failing Paths:                      0               0               0
-Cell Area:                        175          23,327          22,850
-Total Cell Area:                  175          23,327          22,850
-Leaf Instances:                10,517           6,669           6,477
-Total Instances:               10,517           6,669           6,477
+Cell Area:                     35,378          22,474          22,098
+Total Cell Area:               35,378          22,474          22,098
+Leaf Instances:                 8,888           5,348           5,252
+Total Instances:                8,888           5,348           5,252
 Utilization (%):                 0.00            0.00            0.00
 Tot. Net Length (um):        no_value        no_value        no_value
 Avg. Net Length (um):        no_value        no_value        no_value
@@ -32,17 +32,17 @@ Norm Cong Hotspot Area:
   Max Cong:                  no_value        no_value        no_value
   Tot Cong:                  no_value        no_value        no_value
 ================================================================================
-CPU  Runtime (h:m:s):        00:01:51        00:01:32        00:00:26
-Real Runtime (h:m:s):        00:01:44        00:01:13        00:00:25
-CPU  Elapsed (h:m:s):        00:02:00        00:03:32        00:03:57
-Real Elapsed (h:m:s):        00:01:48        00:03:00        00:03:25
-Memory (MB):                  1888.84         1890.20         1892.02
+CPU  Runtime (h:m:s):        00:02:11        00:01:11        00:00:23
+Real Runtime (h:m:s):        00:02:03        00:00:56        00:00:23
+CPU  Elapsed (h:m:s):        00:02:19        00:03:29        00:03:52
+Real Elapsed (h:m:s):        00:02:07        00:03:02        00:03:25
+Memory (MB):                  1891.04         1891.11         1891.94
 ================================================================================
 ================================================================================
 Flow Settings:
 ================================================================================
 Total Runtime (h:m:s): 00:03:34
-Total Memory (MB):     1925.85
+Total Memory (MB):     1923.77
 Executable Version:    22.17-s071_1
 ================================================================================
 Total Cell Area =  Cell Area + Physical Cell Area
