@@ -5,3 +5,4 @@
 # OS:   CentOS Linux release 7.9.2009 (Core)
 
 source ./script/syn_mcu_core_top.tcl
+exit

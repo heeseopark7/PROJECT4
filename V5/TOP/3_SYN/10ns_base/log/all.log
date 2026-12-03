@@ -8045,3 +8045,11 @@ Synthesis Finished .........
 ============================
 #@ End verbose source ./script/syn_mcu_core_top.tcl
 WARNING: This version of the tool is 812 days old.
+@genus:root: 2> exit
+
+Lic Summary:
+[23:39:57.449481] Cdslmd servers: kopo-seongnam
+[23:39:57.449505] Feature usage summary:
+[23:39:57.449506] Genus_Synthesis
+
+Normal exit.
