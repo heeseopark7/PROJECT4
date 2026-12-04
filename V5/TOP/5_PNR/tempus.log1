@@ -1,0 +1,584 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.17-s087_1, built Tue Oct 1 11:02:53 PDT 2024
+Options:	
+Date:		Fri Dec  4 05:39:39 2026
+Host:		kopo-seongnam (x86_64 w/Linux 3.10.0-1160.el7.x86_64) (20cores*80cpus*Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz 28160KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[05:39:39.158697] Configured Lic search path (22.01-s003): 5280@localhost
+
+		tpsxl	Tempus Timing Signoff Solution XL	22.1	Denied
+		tpsl	Tempus Timing Signoff Solution L	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (770 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_89199_ZWK5Z1'.
+<CMD> ::stop_gui -keepDgui
+<CMD> read_design RouteDesign.dat mcu_core_top
+# Tempus Timing Solution 22.17-s087_1
+# read_design
+#  dir RouteDesign.dat mcu_core_top
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'mcu_core_top' saved by 'Innovus' '22.17-s086_1' on 'Fri Dec 4 05:12:28 2026'.
+#% Begin Load MMMC data ... (date=12/04 05:40:29, mem=1221.1M)
+**WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+**WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=12/04 05:40:29, total cpu=0:00:00.1, real=0:00:00.0, peak res=1221.1M, current mem=1220.6M)
+BEST WORST
+Reading pin direction from '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/libs/lef/gsclib045_tech.lef' ...
+Reading pin direction from '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/libs/lef/gsclib045_macro.lef' ...
+Reading pin direction from '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/libs/lef/gsclib045_multibitsDFF.lef' ...
+Loading view definition file from /home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/viewDefinition.tcl
+Reading SS_Max_0p90v_125c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+Read 489 cells in library 'slow_vdd1v0' 
+Reading SS_Max_0p90v_125c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib' ...
+Read 16 cells in library 'slow_vdd1v0' 
+Reading FF_Min_1p10v_0c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+Read 489 cells in library 'fast_vdd1v0' 
+Reading FF_Min_1p10v_0c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_multibitsDFF.lib' ...
+Read 16 cells in library 'fast_vdd1v0' 
+*** End library_loading (cpu=0.02min, real=0.02min, mem=13.5M, fe_cpu=0.45min, fe_real=0.85min, fe_mem=1567.4M) ***
+#% Begin Load netlist data ... (date=12/04 05:40:30, mem=1228.8M)
+*** Begin netlist parsing (mem=1567.4M) ***
+Reading verilogBinary netlist '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mcu_core_top.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1915.426M, initial mem = 642.340M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=1915.4M) ***
+#% End Load netlist data ... (date=12/04 05:40:30, total cpu=0:00:00.6, real=0:00:01.0, peak res=1338.5M, current mem=1330.3M)
+Reading pin dir info from /tmp/ssv_tmpdir_89199_ZWK5Z1/.bbx_89199_187adc69-2f25-4c6b-83ac-2b53d0a00c24.
+Set top cell to mcu_core_top.
+Building hierarchical netlist for Cell mcu_core_top ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 1036 modules.
+** info: there are 5923 stdCell insts.
+** info: there are 5923 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#1 (Current mem = 2283.383M, initial mem = 642.340M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Set Shrink Factor to 0.90000
+Loading preference file /home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayBusGuideAsLine' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPSYC-6134):	Setting analysis mode to hold does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-early' option to report hold timing reports.
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+#WARNING (NRIF-90) Option setNanoRouteMode -route_bottom_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+#WARNING (NRIF-91) Option setNanoRouteMode -route_top_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+**WARN: (IMPSP-504):	"set_place_mode" cannot be used in timer mode.
+addRing command will ignore shorts while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+**WARN: (IMPSP-5121):	Failed to run 'read_design' because cell 'TIELO' is not a standard cell. Cannot use as a filler. Check the filler cell type in the LEF. Filler cells need to be CLASS CORE.
+**WARN: (IMPSP-5121):	Failed to run 'read_design' because cell 'TIEHI' is not a standard cell. Cannot use as a filler. Check the filler cell type in the LEF. Filler cells need to be CLASS CORE.
+**ERROR: (IMPSP-5234):	No valid tie-cell name given in this string 'TIELO TIEHI'.
+
+Usage: set_tie_hi_lo_mode [-help] [-reset] [-cell {{tieCellList1} {tieCellList2} ...}] [-createHierPort {true|false}]
+                          [-honorDontTouch {true|false}] [-honorDontUse {true|false}] [-maxDistance <dist-in-microns>]
+                          [-maxFanout <nr-pins>] [-modulePrevention {true|false}] [-prefix <tie-prefix>]
+                          [-reportHierPort {true|false}]
+
+**ERROR: (IMPTCM-10):	Failed to set value for option "-cell".
+addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will not extend to closest target.
+When breaking rings, the power planner will consider the existence of blocks.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+Stripes will not be created over regions without power planning wires.
+Offset for stripe breaking is set to 0.
+Stripes will stop at the boundary of the specified area.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMaxRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -topRoutingLayer' instead.
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMinRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -bottomRoutingLayer' instead.
+**ERROR: (IMPFP-10172):	Cannot find topCell's floorplan data.
+/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mmmc/modes/FUNC/FUNC.sdc
+Total number of combinational cells: 314
+Total number of sequential cells: 168
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX12 BUFX16 BUFX2 BUFX20 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX2 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX12 CLKINVX16 CLKINVX2 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX12 INVX16 INVX2 INVX20 INVX3 INVX4 INVX6 INVXL INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X4 DLY4X1
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% Begin Load MMMC data post ... (date=12/04 05:40:32, mem=1606.4M)
+#% End Load MMMC data post ... (date=12/04 05:40:32, total cpu=0:00:00.0, real=0:00:00.0, peak res=1606.4M, current mem=1606.4M)
+#% Begin Load SymbolTable ... (date=12/04 05:40:32, mem=1606.4M)
+#% End Load SymbolTable ... (date=12/04 05:40:32, total cpu=0:00:00.0, real=0:00:00.0, peak res=1607.3M, current mem=1607.3M)
+Reading property file /home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mcu_core_top.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2231.5M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: FUNC_SS_WORST
+    RC-Corner Name        : WORST
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/libs/mmmc/BEST/gpdk045.tch'
+ 
+ Analysis View: FUNC_FF_BEST
+    RC-Corner Name        : BEST
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/libs/mmmc/BEST/gpdk045.tch'
+Restoring parasitic data from file '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d' ...
+**WARN: (IMPEXT-3298):	Parasitic database '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d' was created in 'postRoute' mode. The current mode of the tool is 'Quantus QRC'. Changing mode to make it similar to parasitic database.
+**WARN: (IMPEXT-7000):	The option '-effortLevel low' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Solution. To avoid this message, remove this option from your scripts.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 2231.523M)
+Following multi-corner parasitics specified:
+	/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d (rcdb)
+		Cell mcu_core_top has rcdb /home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d specified
+Cell mcu_core_top, hinst 
+Done read_parasitics... (cpu: 0:00:00.2 real: 0:00:00.0 mem: 2239.523M)
+#% Begin Loading timing constraints ... (date=12/04 05:40:33, mem=1622.8M)
+Reading timing constraints file '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mmmc/modes/FUNC/FUNC.sdc' ...
+Current (total cpu=0:00:30.3, real=0:00:54.0, peak res=1986.2M, current mem=1986.2M)
+mcu_core_top
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1998.0M, current mem=1998.0M)
+Current (total cpu=0:00:30.4, real=0:00:54.0, peak res=1998.0M, current mem=1998.0M)
+Reading latency file '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mmmc/views/FUNC_SS_WORST/latency.sdc' ...
+Reading latency file '/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mmmc/views/FUNC_FF_BEST/latency.sdc' ...
+#% End Loading timing constraints ... (date=12/04 05:40:33, total cpu=0:00:00.7, real=0:00:00.0, peak res=2015.3M, current mem=2015.3M)
+FUNC_SS_WORST FUNC_FF_BEST
+FF_BEST SS_WORST
+#% Begin Load power constraints ... (date=12/04 05:40:33, mem=2015.3M)
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=12/04 05:40:33, total cpu=0:00:00.0, real=0:00:01.0, peak res=2016.1M, current mem=2016.1M)
+#% Begin load AAE data ... (date=12/04 05:40:34, mem=2016.1M)
+AAE DB initialization (MEM=2709.62 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=12/04 05:40:34, total cpu=0:00:00.5, real=0:00:00.0, peak res=2022.4M, current mem=2022.4M)
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:07.2, real=0:00:07.0, peak res=2023.8M, current mem=1867.9M)
+Loading  (mcu_core_top)
+Traverse HInst (mcu_core_top)
+<CMD> check_timing 
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Name: mcu_core_top
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2341.69)
+*** Calculating scaling factor for FF_Min_1p10v_0c libraries using the default operating condition of each library.
+/home/hah013/PROJ4/V5/TOP/5_PNR/RouteDesign.dat/mmmc/modes/FUNC/FUNC.sdc
+End delay calculation. (MEM=2881.34 CPU=0:00:02.0 REAL=0:00:02.0)
+End delay calculation (fullDC). (MEM=2873.34 CPU=0:00:02.4 REAL=0:00:02.0)
+    -------------------------------------------------------------------------------  
+                                 TIMING CHECK SUMMARY                                
+    -------------------------------------------------------------------------------  
+     Warning                            Warning Description              Number of   
+                                                                         Warnings    
+    -------------------------------------------------------------------------------  
+    no_drive                 No drive assertion                         14
+    -------------------------------------------------------------------------------
+<CMD> selectObject Net UARTRXD
+<CMD> report_annotated_parasitics
+####################################################################
+# report_annotated_parasitics: Fri Dec  4 05:41:29 2026
+#   view: FUNC_FF_BEST
+#   -list_not_annotated
+####################################################################
+#
+# list syntax: type: net_name [nrCap Cap nrXCap XCap nrRes Res]
+# unit: pF, Ohm
+
+# Summary of Annotated Parasitics:
++------------------------------------------------------------------------------+
+|    Net Type         |    Count   |   Annotated (%)     | Not Annotated (%)   |
++---------------------+------------+---------------------+---------------------+
+| total               |       6699 |       6044 90.22%   |        655  9.78%   |
++---------------------+------------+---------------------+---------------------+
+| 0-term:floating (*) |        634 |          0  0.00%   |        634 100.00%   |
+| 1-term:no load      |         21 |          0  0.00%   |         21 100.00%   |
+| real net (complete) |       6044 |       6044 100.00%   |          0  0.00%   |
+| real net (broken)   |          0 |          0  0.00%   |          0  0.00%   |
+| zero capacitance net|          0 |          0  0.00%   |          0  0.00%   |
++------------------------------------------------------------------------------+
+Note for Net Types marked "(*)":  Such nets are never timed, but reported here for informational purpose.
+
++-----------------------------------------------------------------+
+| Annotated |    Res (KOhm)   |    Cap (pF)     |    XCap (pF)    |
++-----------+-----------------+-----------------+-----------------+
+| Count     |        108509   |        109420   |             0   |
+| Value     |      621.0652   |        9.9771   |        0.0000   |
++-----------------------------------------------------------------+
+<CMD> report_analysis_coverage 
+    -------------------------------------------------------------------------------------------  
+                                   TIMING CHECK COVERAGE SUMMARY                                  
+    -------------------------------------------------------------------------------------------  
+     Check Type                      No. of   Met              Violated         Untested         
+                                     Checks                                                      
+    -------------------------------------------------------------------------------------------  
+    DataCheckHold                  17        0 (0%)           0 (0%)           17 (100%)
+    DataCheckSetup                 17        0 (0%)           0 (0%)           17 (100%)
+    ExternalDelay (Early)          8         8 (100%)         0 (0%)           0 (0%)
+    ExternalDelay (Late)           8         8 (100%)         0 (0%)           0 (0%)
+    Hold                           2149      2149 (100%)      0 (0%)           0 (0%)
+    Library Clock Gating Hold      32        32 (100%)        0 (0%)           0 (0%)
+    Library Clock Gating Setup     32        32 (100%)        0 (0%)           0 (0%)
+    PulseWidth                     4288      3754 (87%)       0 (0%)           534 (12%)
+    Recovery                       534       517 (96%)        0 (0%)           17 (3%)
+    Removal                        534       517 (96%)        0 (0%)           17 (3%)
+    Setup                          2149      2149 (100%)      0 (0%)           0 (0%)
+    -------------------------------------------------------------------------------------------
+<CMD> report_timing -late -max_paths 1
+Path 1: MET Setup Check with Pin u_mcu_top/uut1/r_regs_reg_13_13/CK 
+Endpoint:   u_mcu_top/uut1/r_regs_reg_13_13/D (^) checked with  leading edge of 'MAIN_CLOCK'
+Beginpoint: u_mcu_top/uut1/r_pc_reg_2/Q       (^) triggered by  leading edge of 'MAIN_CLOCK'
+Path Groups: {MAIN_CLOCK}
+Analysis View: FUNC_SS_WORST
+Other End Arrival Time          0.338
+- Setup                         0.106
++ Phase Shift                  10.000
+- Uncertainty                   0.100
+= Required Time                10.132
+- Arrival Time                  9.507
+= Slack Time                    0.625
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  0.360
+     = Beginpoint Arrival Time       0.360
+      -----------------------------------------------------------------------------------
+      Instance                          Arc           Cell       Delay  Arrival  Required  
+                                                                        Time     Time  
+      -----------------------------------------------------------------------------------
+      u_mcu_top/uut1/r_pc_reg_2         CK ^          -          -      0.360    0.986  
+      u_mcu_top/uut1/r_pc_reg_2         CK ^ -> Q ^   DFFRX1     0.340  0.700    1.325  
+      u_mcu_top/uut2/g3091              A ^ -> Y v    NOR2X1     0.096  0.796    1.421  
+      u_mcu_top/uut2/g3084              A v -> Y ^    INVX1      0.070  0.866    1.491  
+      u_mcu_top/uut2/g3064              A ^ -> Y v    NOR2X1     0.099  0.965    1.590  
+      u_mcu_top/uut2/g3057              A v -> Y ^    INVX1      0.103  1.069    1.694  
+      u_mcu_top/uut2/g3018              A0N ^ -> Y ^  AOI2BB1X1  0.176  1.244    1.869  
+      u_mcu_top/uut2/g3124              A ^ -> Y v    NAND3X1    0.193  1.438    2.063  
+      u_mcu_top/uut2/g2953              C0 v -> Y ^   AOI211X1   0.230  1.668    2.293  
+      u_mcu_top/uut2/g2928              A ^ -> Y v    NAND2X2    0.230  1.898    2.523  
+      u_mcu_top/uut1/FE_OFC626_n_188    A v -> Y ^    INVX1      0.132  2.030    2.655  
+      u_mcu_top/uut1/FE_OFC627_n_188    A ^ -> Y v    INVX1      0.159  2.189    2.814  
+      u_mcu_top/uut1/g2                 A v -> Y ^    MXI2X1     0.197  2.386    3.011  
+      u_mcu_top/uut1/g19027__6783       A ^ -> Y v    NAND2X1    0.158  2.544    3.169  
+      u_mcu_top/uut1/g18977__8246       B v -> Y ^    NAND2X1    0.096  2.640    3.265  
+      u_mcu_top/uut1/g18960__1666       A ^ -> Y ^    AND2X4     0.258  2.898    3.523  
+      u_mcu_top/uut1/g18944             A ^ -> Y v    INVX2      0.172  3.070    3.695  
+      u_mcu_top/uut1/g18919__1705       S0 v -> Y v   MX2X1      0.194  3.265    3.890  
+      u_mcu_top/uut1/u_add/g4250__5526  B v -> Y ^    XNOR2X1    0.186  3.450    4.075  
+      u_mcu_top/uut1/u_add/g4202__2346  B ^ -> Y v    NOR2BX1    0.045  3.496    4.121  
+      u_mcu_top/uut1/u_add/g4254        B0 v -> Y v   AO21X1     0.131  3.626    4.252  
+      u_mcu_top/uut1/u_add/g4179__5107  A1 v -> Y ^   AOI21X1    0.107  3.734    4.359  
+      u_mcu_top/uut1/u_add/g4178__2398  B ^ -> Y v    NOR2BX1    0.085  3.819    4.444  
+      u_mcu_top/uut1/u_add/g4176__6417  B v -> Y ^    NOR2X1     0.102  3.920    4.546  
+      u_mcu_top/uut1/u_add/g4175__7410  B ^ -> Y v    NOR2BX1    0.096  4.016    4.641  
+      u_mcu_top/uut1/u_add/g4173__2346  B0 v -> Y ^   AOI21X1    0.087  4.103    4.728  
+      u_mcu_top/uut1/u_add/g4172__2883  B ^ -> Y v    NOR2BX1    0.074  4.177    4.802  
+      u_mcu_top/uut1/u_add/g4170__9315  B v -> Y ^    NOR2X1     0.074  4.251    4.877  
+      u_mcu_top/uut1/u_add/g4168__4733  A1 ^ -> Y v   OAI21X1    0.136  4.388    5.013  
+      u_mcu_top/uut1/u_add/g4166__5115  A1 v -> Y ^   AOI21X1    0.160  4.547    5.173  
+      u_mcu_top/uut1/u_add/g4165__1881  B ^ -> Y v    NOR2BX1    0.091  4.639    5.264  
+      u_mcu_top/uut1/u_add/g4163__7098  B v -> Y ^    NOR2X1     0.077  4.716    5.341  
+      u_mcu_top/uut1/u_add/g4162__8246  B ^ -> Y v    NOR2BX1    0.075  4.791    5.416  
+      u_mcu_top/uut1/u_add/g4160__1705  B0 v -> Y ^   AOI21X1    0.096  4.887    5.512  
+      u_mcu_top/uut1/u_add/g4159__2802  B ^ -> Y v    NOR2BX1    0.085  4.972    5.597  
+      u_mcu_top/uut1/u_add/g4157__3680  B v -> Y ^    NOR2X1     0.083  5.055    5.680  
+      u_mcu_top/uut1/u_add/g4156__6783  B ^ -> Y v    NOR2BX1    0.083  5.138    5.763  
+      u_mcu_top/uut1/u_add/g4154__8428  B v -> Y ^    NOR2X1     0.098  5.236    5.861  
+      u_mcu_top/uut1/u_add/g4153__4319  B ^ -> Y v    NOR2BX1    0.098  5.334    5.959  
+      u_mcu_top/uut1/u_add/g4151__5107  B v -> Y ^    NOR2X1     0.104  5.438    6.063  
+      u_mcu_top/uut1/u_add/g4150__2398  B ^ -> Y v    NOR2BX1    0.089  5.527    6.152  
+      u_mcu_top/uut1/u_add/g4148__6417  B v -> Y ^    NOR2X1     0.089  5.616    6.241  
+      u_mcu_top/uut1/u_add/g4249__8428  B ^ -> Y v    NOR2BX1    0.092  5.708    6.333  
+      u_mcu_top/uut1/u_add/g4145__1666  B v -> Y ^    NOR2X1     0.089  5.797    6.422  
+      u_mcu_top/uut1/u_add/g2__6260     B ^ -> Y v    NOR2BX1    0.073  5.870    6.495  
+      u_mcu_top/uut1/u_add/g4253        A1 v -> Y v   OA21X1     0.129  5.999    6.624  
+      u_mcu_top/uut1/u_add/g4136__5115  B v -> Y ^    NOR2X1     0.075  6.074    6.699  
+      u_mcu_top/uut1/u_add/g4135        A ^ -> Y v    INVX1      0.072  6.146    6.771  
+      u_mcu_top/uut1/u_add/g4259        A1 v -> Y v   AO21X1     0.130  6.277    6.902  
+      u_mcu_top/uut1/u_add/g4258        A1 v -> Y ^   AOI21X2    0.111  6.388    7.013  
+      u_mcu_top/uut1/u_add/g4251        C ^ -> Y v    NOR3BX1    0.101  6.489    7.114  
+      u_mcu_top/uut1/u_add/g2           A1 v -> Y v   OA21X1     0.136  6.625    7.251  
+      u_mcu_top/uut1/u_add/g4114__1666  B v -> Y ^    NOR2X1     0.117  6.743    7.368  
+      u_mcu_top/uut1/u_add/g3           C ^ -> Y v    NOR3X1     0.120  6.863    7.488  
+      u_mcu_top/uut1/u_add/g4255        A0 v -> Y v   OA21X1     0.152  7.014    7.639  
+      u_mcu_top/uut1/u_add/g4106__5115  B v -> Y ^    NOR2X1     0.073  7.087    7.712  
+      u_mcu_top/uut1/u_add/g4101__8246  B ^ -> Y v    NOR2BX1    0.070  7.157    7.782  
+      u_mcu_top/uut1/u_add/g4094__5526  B v -> Y ^    NOR2X1     0.059  7.216    7.842  
+      u_mcu_top/uut1/u_add/g4092__4319  B ^ -> Y v    XNOR2X1    0.141  7.358    7.983  
+      u_mcu_top/uut1/g18105__5122       A1N v -> Y v  OAI2BB1X1  0.117  7.475    8.100  
+      u_mcu_top/g1076                   D v -> Y v    OR4X1      0.254  7.729    8.354  
+      u_mcu_top/g1071                   C v -> Y v    OR4X6      0.353  8.082    8.707  
+      u_mcu_top/g1070                   B0 v -> Y ^   AOI2BB1X2  0.196  8.278    8.903  
+      u_mcu_top/uut4/g119               B ^ -> Y ^    AND2X2     0.285  8.563    9.188  
+      u_mcu_top/uut1/g20594             B0 ^ -> Y v   AOI21X1    0.112  8.675    9.300  
+      u_mcu_top/uut1/g20541__5115       A v -> Y v    AND2X1     0.143  8.818    9.443  
+      u_mcu_top/uut1/g20511__1666       C v -> Y v    AND3X4     0.213  9.030    9.655  
+      u_mcu_top/uut1/FE_OFC39_n_104     A v -> Y v    CLKBUFX4   0.242  9.273    9.898  
+      u_mcu_top/uut1/g20361__6131       S0 v -> Y ^   MX2X1      0.235  9.507    10.132  
+      u_mcu_top/uut1/r_regs_reg_13_13   D ^           DFFRHQX1   0.000  9.507    10.132  
+      -----------------------------------------------------------------------------------
+
+<CMD> report_timing -late -max_paths 1 -to [get_pins -hier *u_icg/E]
+Path 1: MET Clock Gating Setup Check with Pin u_mcu_top/uut3/g_word[13].u_icg/CK 
+Endpoint:   u_mcu_top/uut3/g_word[13].u_icg/E (v) checked with  leading edge of 'MAIN_CLOCK'
+Beginpoint: u_mcu_top/uut1/r_pc_reg_2/Q       (^) triggered by  leading edge of 'MAIN_CLOCK'
+Path Groups: {clock_gating_default}
+Analysis View: FUNC_SS_WORST
+Other End Arrival Time          0.112
+- Clock Gating Setup            0.079
++ Phase Shift                  10.000
+- Uncertainty                   0.100
+= Required Time                 9.933
+- Arrival Time                  8.702
+= Slack Time                    1.231
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  0.360
+     = Beginpoint Arrival Time       0.360
+      ------------------------------------------------------------------------------------
+      Instance                          Arc           Cell        Delay  Arrival  Required  
+                                                                         Time     Time  
+      ------------------------------------------------------------------------------------
+      u_mcu_top/uut1/r_pc_reg_2         CK ^          -           -      0.360    1.591  
+      u_mcu_top/uut1/r_pc_reg_2         CK ^ -> Q ^   DFFRX1      0.340  0.700    1.931  
+      u_mcu_top/uut2/g3091              A ^ -> Y v    NOR2X1      0.096  0.796    2.027  
+      u_mcu_top/uut2/g3084              A v -> Y ^    INVX1       0.070  0.866    2.097  
+      u_mcu_top/uut2/g3064              A ^ -> Y v    NOR2X1      0.099  0.965    2.196  
+      u_mcu_top/uut2/g3057              A v -> Y ^    INVX1       0.103  1.069    2.299  
+      u_mcu_top/uut2/g3018              A0N ^ -> Y ^  AOI2BB1X1   0.176  1.244    2.475  
+      u_mcu_top/uut2/g3124              A ^ -> Y v    NAND3X1     0.193  1.438    2.669  
+      u_mcu_top/uut2/g2953              C0 v -> Y ^   AOI211X1    0.230  1.668    2.899  
+      u_mcu_top/uut2/g2928              A ^ -> Y v    NAND2X2     0.230  1.898    3.129  
+      u_mcu_top/uut1/FE_OFC626_n_188    A v -> Y ^    INVX1       0.132  2.030    3.261  
+      u_mcu_top/uut1/FE_OFC627_n_188    A ^ -> Y v    INVX1       0.159  2.189    3.420  
+      u_mcu_top/uut1/g2                 A v -> Y ^    MXI2X1      0.197  2.386    3.617  
+      u_mcu_top/uut1/g19027__6783       A ^ -> Y v    NAND2X1     0.158  2.544    3.775  
+      u_mcu_top/uut1/g18977__8246       B v -> Y ^    NAND2X1     0.096  2.640    3.871  
+      u_mcu_top/uut1/g18960__1666       A ^ -> Y ^    AND2X4      0.258  2.898    4.129  
+      u_mcu_top/uut1/g18944             A ^ -> Y v    INVX2       0.172  3.070    4.301  
+      u_mcu_top/uut1/g18919__1705       S0 v -> Y v   MX2X1       0.194  3.265    4.496  
+      u_mcu_top/uut1/u_add/g4250__5526  B v -> Y ^    XNOR2X1     0.186  3.450    4.681  
+      u_mcu_top/uut1/u_add/g4202__2346  B ^ -> Y v    NOR2BX1     0.045  3.496    4.726  
+      u_mcu_top/uut1/u_add/g4254        B0 v -> Y v   AO21X1      0.131  3.626    4.857  
+      u_mcu_top/uut1/u_add/g4179__5107  A1 v -> Y ^   AOI21X1     0.107  3.734    4.965  
+      u_mcu_top/uut1/u_add/g4178__2398  B ^ -> Y v    NOR2BX1     0.085  3.819    5.050  
+      u_mcu_top/uut1/u_add/g4176__6417  B v -> Y ^    NOR2X1      0.102  3.920    5.151  
+      u_mcu_top/uut1/u_add/g4175__7410  B ^ -> Y v    NOR2BX1     0.096  4.016    5.247  
+      u_mcu_top/uut1/u_add/g4173__2346  B0 v -> Y ^   AOI21X1     0.087  4.103    5.334  
+      u_mcu_top/uut1/u_add/g4172__2883  B ^ -> Y v    NOR2BX1     0.074  4.177    5.408  
+      u_mcu_top/uut1/u_add/g4170__9315  B v -> Y ^    NOR2X1      0.074  4.251    5.482  
+      u_mcu_top/uut1/u_add/g4168__4733  A1 ^ -> Y v   OAI21X1     0.136  4.388    5.619  
+      u_mcu_top/uut1/u_add/g4166__5115  A1 v -> Y ^   AOI21X1     0.160  4.547    5.778  
+      u_mcu_top/uut1/u_add/g4165__1881  B ^ -> Y v    NOR2BX1     0.091  4.639    5.870  
+      u_mcu_top/uut1/u_add/g4163__7098  B v -> Y ^    NOR2X1      0.077  4.716    5.947  
+      u_mcu_top/uut1/u_add/g4162__8246  B ^ -> Y v    NOR2BX1     0.075  4.791    6.021  
+      u_mcu_top/uut1/u_add/g4160__1705  B0 v -> Y ^   AOI21X1     0.096  4.887    6.118  
+      u_mcu_top/uut1/u_add/g4159__2802  B ^ -> Y v    NOR2BX1     0.085  4.972    6.203  
+      u_mcu_top/uut1/u_add/g4157__3680  B v -> Y ^    NOR2X1      0.083  5.055    6.286  
+      u_mcu_top/uut1/u_add/g4156__6783  B ^ -> Y v    NOR2BX1     0.083  5.138    6.369  
+      u_mcu_top/uut1/u_add/g4154__8428  B v -> Y ^    NOR2X1      0.098  5.236    6.467  
+      u_mcu_top/uut1/u_add/g4153__4319  B ^ -> Y v    NOR2BX1     0.098  5.334    6.565  
+      u_mcu_top/uut1/u_add/g4151__5107  B v -> Y ^    NOR2X1      0.104  5.438    6.669  
+      u_mcu_top/uut1/u_add/g4150__2398  B ^ -> Y v    NOR2BX1     0.089  5.527    6.758  
+      u_mcu_top/uut1/u_add/g4148__6417  B v -> Y ^    NOR2X1      0.089  5.616    6.847  
+      u_mcu_top/uut1/u_add/g4249__8428  B ^ -> Y v    NOR2BX1     0.092  5.708    6.939  
+      u_mcu_top/uut1/u_add/g4145__1666  B v -> Y ^    NOR2X1      0.089  5.797    7.028  
+      u_mcu_top/uut1/u_add/g2__6260     B ^ -> Y v    NOR2BX1     0.073  5.870    7.101  
+      u_mcu_top/uut1/u_add/g4253        A1 v -> Y v   OA21X1      0.129  5.999    7.230  
+      u_mcu_top/uut1/u_add/g4136__5115  B v -> Y ^    NOR2X1      0.075  6.074    7.305  
+      u_mcu_top/uut1/u_add/g4135        A ^ -> Y v    INVX1       0.072  6.146    7.377  
+      u_mcu_top/uut1/u_add/g4259        A1 v -> Y v   AO21X1      0.130  6.277    7.507  
+      u_mcu_top/uut1/u_add/g4258        A1 v -> Y ^   AOI21X2     0.111  6.388    7.619  
+      u_mcu_top/uut1/u_add/g4251        C ^ -> Y v    NOR3BX1     0.101  6.489    7.720  
+      u_mcu_top/uut1/u_add/g2           A1 v -> Y v   OA21X1      0.136  6.625    7.856  
+      u_mcu_top/uut1/u_add/g4114__1666  B v -> Y ^    NOR2X1      0.117  6.743    7.973  
+      u_mcu_top/uut1/u_add/g3           C ^ -> Y v    NOR3X1      0.120  6.863    8.094  
+      u_mcu_top/uut1/u_add/g4255        A0 v -> Y v   OA21X1      0.152  7.014    8.245  
+      u_mcu_top/uut1/u_add/g4106__5115  B v -> Y ^    NOR2X1      0.073  7.087    8.318  
+      u_mcu_top/uut1/u_add/g4101__8246  B ^ -> Y v    NOR2BX1     0.070  7.157    8.388  
+      u_mcu_top/uut1/u_add/g4094__5526  B v -> Y ^    NOR2X1      0.059  7.216    8.447  
+      u_mcu_top/uut1/u_add/g4092__4319  B ^ -> Y v    XNOR2X1     0.141  7.358    8.588  
+      u_mcu_top/uut1/g18105__5122       A1N v -> Y v  OAI2BB1X1   0.117  7.475    8.705  
+      u_mcu_top/g1076                   D v -> Y v    OR4X1       0.254  7.729    8.960  
+      u_mcu_top/g1071                   C v -> Y v    OR4X6       0.353  8.082    9.313  
+      u_mcu_top/g1421                   A v -> Y v    AND2X1      0.182  8.264    9.494  
+      u_mcu_top/uut3/g868               A v -> Y v    AND2X1      0.170  8.434    9.665  
+      u_mcu_top/uut3/g862               A v -> Y ^    INVX2       0.146  8.580    9.811  
+      u_mcu_top/uut3/g852               B ^ -> Y v    NOR2X1      0.122  8.702    9.933  
+      u_mcu_top/uut3/g_word[13].u_icg   E v           TLATNCAX12  0.000  8.702    9.933  
+      ------------------------------------------------------------------------------------
+
+<CMD> report_timing -early -max_paths 1
+Path 1: MET Hold Check with Pin u_mcu_top/uut7/uut1/r_cs_s_reg_0/CKN 
+Endpoint:   u_mcu_top/uut7/uut1/r_cs_s_reg_0/D (^) checked with  leading edge of 'MAIN_CLOCK'
+Beginpoint: SLVCSN                             (^) triggered by  leading edge of 'MAIN_CLOCK'
+Path Groups: {MAIN_CLOCK}
+Analysis View: FUNC_FF_BEST
+Other End Arrival Time          0.186
++ Hold                          0.003
++ Phase Shift                   0.000
+= Required Time                 0.190
+  Arrival Time                  0.192
+  Slack Time                    0.002
+     Clock Rise Edge                      0.000
+     + Input Delay                        0.010
+     = Beginpoint Arrival Time            0.010
+      ------------------------------------------------------------------------------------
+      Instance                              Arc         Cell      Delay  Arrival  Required  
+                                                                         Time     Time  
+      ------------------------------------------------------------------------------------
+      -                                     SLVCSN ^    -         -      0.010    0.008  
+      FE_PHC736_SLVCSN                      A ^ -> Y ^  CLKBUFX2  0.038  0.048    0.046  
+      FE_PHC748_SLVCSN                      A ^ -> Y ^  CLKBUFX2  0.021  0.070    0.068  
+      FE_PHC755_SLVCSN                      A ^ -> Y ^  CLKBUFX2  0.020  0.090    0.088  
+      FE_PHC766_SLVCSN                      A ^ -> Y ^  CLKBUFX2  0.019  0.109    0.107  
+      FE_PHC761_SLVCSN                      A ^ -> Y ^  CLKBUFX2  0.021  0.130    0.128  
+      FE_PHC743_SLVCSN                      A ^ -> Y ^  CLKBUFX2  0.036  0.166    0.164  
+      u_mcu_top/uut7/uut1/FE_PHC771_SLVCSN  A ^ -> Y ^  CLKBUFX2  0.026  0.192    0.190  
+      u_mcu_top/uut7/uut1/r_cs_s_reg_0      D ^         DFFNSRX1  0.000  0.192    0.190  
+      ------------------------------------------------------------------------------------
+
+<CMD> report_timing -early -max_paths 1 -to [get_pins -hier *r_ram_reg_0_0/D] -path_type
+**ERROR: (TCLCMD-166):	No value provided for option '-path_type'. The option '-path_type' requires a value to be specified for it. Run 'report_timing -help' to see the basic syntax for this command. Run 'man report_timing' to see a complete description of the command and its options. Review the syntax and specify a legal value for option '-path_type'.
+
+<CMD> report_timing -early -max_paths 1 -to [get_pins -hier *r_ram_reg_0_0/D] -path_type full_clock
+Path 1: MET Hold Check with Pin u_mcu_top/uut3/r_ram_reg_0_0/CK 
+Endpoint:   u_mcu_top/uut3/r_ram_reg_0_0/D   (^) checked with  leading edge of 'MAIN_CLOCK'
+Beginpoint: u_mcu_top/uut1/r_regs_reg_13_0/Q (^) triggered by  leading edge of 'MAIN_CLOCK'
+Path Groups: {MAIN_CLOCK}
+Analysis View: FUNC_FF_BEST
+Other End Arrival Time          0.194
++ Hold                         -0.020
++ Phase Shift                   0.000
+= Required Time                 0.174
+  Arrival Time                  0.328
+  Slack Time                    0.153
+     Clock Rise Edge                      0.000
+     + Source Insertion Delay             0.101
+     = Beginpoint Arrival Time            0.101
+     Timing Path:
+      -----------------------------------------------------------------------------------
+      Instance                            Arc          Cell      Delay  Arrival  Required  
+                                                                        Time     Time  
+      -----------------------------------------------------------------------------------
+      -                                   clk ^        -         -      0.101    -0.052  
+      u_mcu_top/CTS_ccl_a_buf_00060       A ^ -> Y ^   CLKBUFX3  0.047  0.148    -0.005  
+      u_mcu_top/uut1/CTS_ccl_a_buf_00043  A ^ -> Y ^   CLKBUFX4  0.034  0.183    0.029  
+      u_mcu_top/uut1/r_regs_reg_13_0      CK ^ -> Q ^  DFFRHQX1  0.063  0.246    0.092  
+      u_mcu_top/uut1/g18796__6783         B0 ^ -> Y v  AOI22X1   0.020  0.265    0.112  
+      u_mcu_top/uut1/g18772__1705         A v -> Y ^   NAND2X1   0.017  0.282    0.129  
+      u_mcu_top/uut1/g2__1705             B ^ -> Y ^   OR2X6     0.039  0.320    0.167  
+      u_mcu_top/uut3/r_ram_reg_0_0        D ^          DFFHQX1   0.007  0.328    0.174  
+      -----------------------------------------------------------------------------------
+     Clock Rise Edge                      0.000
+     + Source Insertion Delay             0.101
+     = Beginpoint Arrival Time            0.101
+     Other End Path:
+      ----------------------------------------------------------------------------------
+      Instance                        Arc            Cell       Delay  Arrival  Required  
+                                                                       Time     Time  
+      ----------------------------------------------------------------------------------
+      -                               clk ^          -          -      0.101    0.255  
+      u_mcu_top/uut3/g_word[0].u_icg  CK ^ -> ECK ^  TLATNCAX8  0.091  0.193    0.346  
+      u_mcu_top/uut3/r_ram_reg_0_0    CK ^           DFFHQX1    0.002  0.194    0.347  
+      ----------------------------------------------------------------------------------
+
+<CMD> write_sdf -view FUNC_SS_WORST mcu_core_top_post_wst.sdf
+*Info: outputing delay to SDF file "mcu_core_top_post_wst.sdf".
+**WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_delay_calc'. This setting is recommended for generating SDF for functional  simulation applications.
+<CMD> write_sdf -view FUNC_FF_BEST mcu_core_top_post_bst.sdf
+*Info: outputing delay to SDF file "mcu_core_top_post_bst.sdf".
+**WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_delay_calc'. This setting is recommended for generating SDF for functional  simulation applications.
+<CMD> exit
+
+*** Memory Usage v#1 (Current mem = 2807.730M, initial mem = 642.340M) ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPFP-10172          1  Cannot find topCell's floorplan data.    
+WARNING   IMPEXT-3298          1  Parasitic database '%s' was created in '...
+WARNING   IMPEXT-7000          1  The option '%s %s' for setExtractRCMode ...
+WARNING   UI-638               2  The %s to the command '%s' %s ignored si...
+WARNING   UI-156             122  preference name '%s' is not supported in...
+WARNING   IMPSYC-6134          1  Setting analysis mode to %s does not hav...
+WARNING   IMPSP-5121           2  Failed to run '%s' because cell '%s' is ...
+ERROR     IMPSP-5234           1  No valid tie-cell name given in this str...
+WARNING   IMPSP-504            1  "%s" cannot be used in timer mode.       
+WARNING   NRIF-90              1  Option setNanoRouteMode -route_bottom_ro...
+WARNING   NRIF-91              1  Option setNanoRouteMode -route_top_routi...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+ERROR     IMPTCM-10            1  Failed to set value for option "%s".     
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+WARNING   IMPPSP-1003          2  Found use of '%s'. This will continue to...
+WARNING   SDF-808              2  The software is currently operating in a...
+ERROR     TCLCMD-166           1  No value provided for option '%s'. The o...
+WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+*** Message Summary: 158 warning(s), 4 error(s)
+
+--- Ending "Tempus Timing Solution" (totcpu=0:01:18, real=0:15:38, mem=2807.7M) ---
