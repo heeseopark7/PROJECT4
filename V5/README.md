@@ -29,10 +29,10 @@
 ### 가설과 판정 기준 (결과 보기 전에 고정)
 | 가설 | 지지 조건 | 기각/부분 지지 조건 | 현재 상태 |
 |---|---|---|---|
-| H1. 전력이 줄어든다 | 활동 기반 전력에서 V4 대비 유의미한 감소. 감소분이 clock network, sequential에서 나옴 | 감소 없음/증가 | 미측정 (Genus 기본 추정치만 있음, 판단에 안 씀) |
+| H1. 전력이 줄어든다 | 활동 기반 전력에서 V4 대비 유의미한 감소. 감소분이 clock network, sequential에서 나옴 | 감소 없음/증가 | **정적 분석에서 지지** (Innovus 정적, 활동 0.2, 8 ns: 0.712 → 0.4355 mW, −38.8%, 7.4). 활동 기반은 미측정 |
 | H2. RAM 면적이 줄어든다 (enable mux 제거) | 합성 면적 감소 | ICG 오버헤드로 면적 증가 | **합성 단계 지지** (`scdatamem` −29.2%, 전체 −13.9%, 7장) |
-| H3. 타이밍은 크게 변하지 않는다 | 합성 최소 주기(V4 4.25 ns), WNS가 V4와 비슷 | gating check 경로가 새 critical path가 되면 부분 지지 | 미측정 (10 ns에서는 gating check가 최악 100 경로 밖) |
-| H4. 클럭 트리가 달라진다 | sink/skew/latency 변화를 수치로 설명 가능 | 변화 없음도 결과로 기록 | 미측정 (PnR 전) |
+| H3. 타이밍은 크게 변하지 않는다 | 합성 최소 주기(V4 4.25 ns), WNS가 V4와 비슷 | gating check 경로가 새 critical path가 되면 부분 지지 | **10 ns에서 지지** (Tempus setup WNS 0.625 ns, gating check slack 1.231 ns로 최악 경로 아님, 7.5). 최소 주기 sweep은 미측정 |
+| H4. 클럭 트리가 달라진다 | sink/skew/latency 변화를 수치로 설명 가능 | 변화 없음도 결과로 기록 | **지지** (clock gate 32, 버퍼 129 → 67, setup skew 0.051 → 0.085 ns, ICG는 CTS가 X2 → X12/X8로 upsize, 7.3) |
 - "유의미"의 기준은 재현 오차를 먼저 보고 정한다. 합성은 같은 설정 재실행 시 면적/FF/전력/slack이 소수점까지 같았다 (6.4).
 - 정적 분석(입력 활동 0.2)에서는 gating 효과가 안 보일 수 있다. 그 자체가 해석 거리다.
 
@@ -163,19 +163,85 @@ endgenerate
 |---|---|
 | RTL function sim (iverilog, ICG 대체 모델, 이 환경) | PASS, 856 clk, 8,785 ns (V4와 동일) |
 | **RTL function sim (xrun, 서버 셀 모델)** | **PASS, 856 clk, APB 166, 8,785 ns** (`2_SIM/1_FUNCTION/func_sim.log`, 2026-12-04 00:38) |
-| 게이트 sim (`2_PRE`) | 미착수 |
-| EC | 미착수 (`V5/TOP/4_EC` 없음) |
-| post-layout sim | 미착수 |
+| 합성 EC (Conformal) | **PASS**, 1,885 points (7.1) |
+| 게이트 sim (`2_PRE`, 합성 SDF) | **PASS**, 8,735 ns (7.2) |
+| PnR EC (syn_final vs PnR 넷리스트) | **PASS**, 1,885 points (7.3) |
+| STA (Tempus) | setup 0.625 / hold 0.002 ns, 위반 없음 (7.5) |
+| post-layout sim MAX / MIN | **둘 다 PASS**, 8,735 ns (7.6) |
+
+아래 7.1~7.7의 합성 이후 수치는 EC 로그(`4_EC/log/all.log`, 저장소에 있음)를 빼면 **사용자 캡처(포트폴리오 docx 스크린샷)에서 읽은 값**이다. PnR/Tempus/post sim 리포트와 로그 원본은 저장소에 없다.
+
+### 7.1 합성 EC (`4_EC`, 스크립트 V4와 동일)
+- Golden `fv_map.v.gz` vs Revised `syn_final`. **PASS**.
+- Compared points: PO 8 / DFF 1,845 / DLAT 32 = **1,885** (V4 1,853). DLAT 32개가 ICG 래치다. Key points 1,877.
+- V5에서 새로 나온 항목: "Multiple clocks in the design: yes" (게이트 클럭 32개 때문). Duplicate module definition 경고는 V4와 같다.
+
+### 7.2 게이트 sim (`2_SIM/2_PRE`, 합성 넷리스트 + SDF)
+- **PASS**, 8,735 ns 종료. UART 첫 하강 575.83 ns, SPI 첫/마지막 SCLK 상승 7,105.36 / 8,225.36 ns, APB 30.6 ns. 모두 V4와 같다.
+- ICG CK→ECK(word0 게이트 클럭) 0.21 ns, r_ram_0 확정 약 355.48 ns. word3 0xA5 쓰기 8,575.21 ns.
+
+### 7.3 PnR (`5_PNR`, 스크립트 0~5, mmmc, `tempus.tcl` 모두 V4와 동일)
+| 항목 | V4 | V5 |
+|---|---|---|
+| Core 면적 (µm²) | 36,848 | 31,727 (178.4 × 177.84, −13.9%) |
+| Die (µm) | | 238.4 × 237.88 |
+| checkPlace | | 5,281 placed, density 59.95% |
+| Congestion H / V, overflow | | 2.3% / 4.3%, 0 |
+| 최종 density | | 62.318% |
+| Filler | 6,837 | 5,974 |
+| CoreSiteDouble (BUFX2 TechSite) | 98 | 132 |
+| GDS instances | | 11,897 |
+- 단계별 WNS (setup): prePlace 3.547 (reg2cgate 4.198, 32 경로) → preCTS 0.514 (max_tran 위반 1개 −0.004, CTS 뒤 해소) → postCTS 0.479 → postRoute 0.625 ns. reg2cgate: postCTS 0.360, postRoute 1.231 ns.
+- Hold (postCTS/postRoute): all 0.002, reg2reg 0.054, reg2cgate 0.360/0.361 ns.
+- DRC, connectivity: 모든 단계 0.
+- **CTS**: Clock Gates 32, 버퍼 67 (V4 129), 인버터 1. Max leaf fanout 32, 최대 길이 243.985 µm. Skew setup 0.085 (V4 0.051), hold 0.032 ns. 평균 insertion delay 0.513 ns. ICG는 클럭 루트에 바로 붙고(약 0.23 ns), RAM FF 도착은 약 0.53~0.54 ns.
+- **ICG upsizing (CTS가 수행)**: 최종 넷리스트 `TLATNCAX12` 29개(9.576 µm²) + `TLATNCAX8` 3개(7.866 µm²) = 301.302 µm². 합성 때 X2 32개(175.104 µm²) 대비 +126.198 µm² (합성 셀 면적의 약 0.66%). 클럭 셀 면적 455.202 = 버퍼 152.532 + 인버터 1.368 + ICG 301.302.
+- PnR EC (`4_EC/POST`, syn_final vs `5_PNR/mcu_core_top.v`): **PASS**, 1,885 points.
+- IMPSP-365 / TechSite 마커: V4와 같은 LEF(BUFX2 site CoreSiteDouble) 문제. 무해하고, 플로우를 V4와 같게 두기 위해 고치지 않는다.
+
+### 7.4 정적 전력 (Innovus, 입력 활동 0.2, 8 ns)
+- Total **0.4355 mW** (V4 0.712, **−38.8%**). Internal 73.72%, switching 26.17%, leakage 0.10%.
+- 활동 기반(VCD/SAIF) 전력은 아직 측정하지 않았다.
+
+### 7.5 STA (Tempus, `tempus.tcl` V4와 동일)
+- Worst setup **0.625 ns**: `r_pc_reg_2` → `r_regs_reg_13_13`. 구간: ROM 1.198, 디코드 1.367, 가산기 4.093, `w_in_apb`/`w_req` 0.920, uut4 0.285, 쓰기 mux 0.944 ns.
+- Clock gating setup 최악 **1.231 ns** (`g_word[13].u_icg/E`, `TLATNCAX12`).
+- Worst hold **0.002 ns**: `SLVCSN` → uut7 `r_cs_s_reg_0` (FE_PHC 버퍼 7개). RAM FF hold는 0.153 ns(ICG `TLATNCAX8` 지연 0.091 → ECK 0.194, launch FF는 버퍼 2개 거쳐 0.183 ns).
+- Coverage: Setup/Hold 각 2,149 (V4 3,173, 차이 1,024 = RAM FF 수), Library Clock Gating Setup/Hold 각 32, Recovery/Removal 534 (517 tested, 17 untested), DataCheck 17 untested, PulseWidth 4,288 (3,754 tested).
+- Parasitics: real net 6,044개 100% annotate, floating 634 + no-load 21.
+- SDF: ICG가 X12/X8로 바뀌어 `grep TLATNCAX2`는 0, `grep -c TLATNCAX`는 32. clk → ICG CK interconnect 0.021~0.024 ns.
+- `check_timing`, `write_sdf` 화면은 캡처하지 않았다.
+
+### 7.6 post-layout sim (`2_SIM/3_POST`, run 스크립트 V4와 동일)
+| 항목 | pre-layout | MAX (SS) | MIN (FF) | V4 MAX |
+|---|---|---|---|---|
+| 결과 | PASS | PASS, 8,735 ns | PASS, 8,735 ns | PASS |
+| UART 첫 하강 (ns) | 575.83 | 576.033 | 575.252 | 575.998 |
+| UART 프레임 (ns) | | 5,759.99 | 5,759.99 | 5,759.96 |
+| SPI 첫 / 마지막 SCLK 상승 (ns) | 7,105.36 / 8,225.36 | 7,105.661 / 8,225.661 | 7,105.181 / 8,225.181 | 7,105.791 |
+| APB (ns) | 30.6 | 30.68 | 30.17 | 30.69 |
+| word0 게이트 클럭 (clk 대비) | +0.21 | +0.30 | +0.09 | |
+| r_ram_0 0x37 확정 (ns) | 약 355.48 | 약 355.55 | 약 355.12 | |
+| word3 게이트 클럭 (clk 대비) | | +0.31 | +0.10 | |
+- SDF annotation (MAX, MIN 같음): path delay 14,750/16,088 (91.68%, V4 91.66%), timing check 8,667/10,958 (79.09%, V4 10,587/12,883 82.18%). $setuphold 4,379/5,054 (86.64%, V4 7,042개 90.36%), $width 4,288/4,656 (92.10%), $hold/$recovery 각 624개 0% (V4도 0%).
+- word3: `w_we_word`는 clk high 구간(MAX 약 8,577.4, MIN 약 8,575.45 ns)에 내려간다. ICG 래치가 닫힌 구간이라 게이트 클럭에 글리치가 없다.
+- V4 MIN 시간값은 V4 MIN 문서가 없어 비교하지 않았다. 저장소의 `3_POST/max|min/*.log`, `3_POST/max/mcu_core_top.v`는 V4 실행 결과가 그대로 남은 파일이다 (V5 실행 결과 아님).
+
+### 7.7 실험 원칙 대비 변경과 특이 사항 (합성 이후)
+- `2_SIM/2_PRE/run_pre.tcl`과 테스트벤치 261줄(`$sdf_annotate`): 넷리스트/SDF 경로를 `3_SYN/10ns/mapped` → `3_SYN/mapped`로 바꿨다 (사용자, `0374e37`). V5는 `10ns` sweep 폴더가 없어 V4 넷리스트를 읽을 위험이 있었기 때문이다. `2_PRE/clean.tcl`에 `*.X` 추가.
+- `3_SYN/mapped/mcu_core_top_syn_final.sdc` 61~62줄 `set_ideal_network`를 PnR용으로 주석 처리(사용자, 원칙대로). 백업 `10ns_cg_manual`은 원본 유지.
+- `5_PNR/0_InitDesign.tcl`에 `file mkdir snap`이 없어 첫 실행 끝에 EMS-19. 사용자가 snap 폴더를 만들어 해결(스크립트는 V4와 같게 둠). 저장소의 `5_PNR`에 `clean.tcl`이 없다.
+- CTS가 ICG를 X2 → X12/X8로 키웠다 (7.3). RTL과 합성은 X2다.
 
 ## 8. 단계별 실행과 상태
 | 단계 | 내용 | 상태 |
 |---|---|---|
-| 0 | V5 폴더 생성, 스크립트 복사 | 완료 (`1_RTL`, `2_SIM`, `3_SYN`). `4_EC`, `5_PNR` 없음. `v4` 태그 푸시 미완료 |
+| 0 | V5 폴더 생성, 스크립트 복사 | 완료 (`1_RTL`, `2_SIM`, `3_SYN`, `4_EC`, `5_PNR`). `v4` 태그 푸시 미완료 |
 | 1 | 전력 측정 방법 고정 → `V5/power_method.md` | 미착수 |
-| 2 | baseline 재측정, V4 값과 대조 | **합성 완료** (`10ns_base` = V4 리포트와 완전 일치). PnR/전력은 미착수 |
+| 2 | baseline 재측정, V4 값과 대조 | **합성 완료** (`10ns_base` = V4 리포트와 완전 일치). PnR/전력은 V4 문서 값과 비교 |
 | 3 | gating 적용 | **완료** (수동 ICG, 6~7장) |
-| 4 | 검증: RTL sim → 게이트 sim → EC → post-layout sim | RTL sim 완료 |
-| 5 | PnR과 타이밍 (V4와 같은 조건), 최소 주기 sweep | 미착수 |
+| 4 | 검증: RTL sim → 게이트 sim → EC → post-layout sim | **완료** (모두 PASS, 7장) |
+| 5 | PnR과 타이밍 (V4와 같은 조건), 최소 주기 sweep | **10 ns PnR/STA/정적 전력 완료** (7.3~7.5). sweep, 활동 기반 전력 미착수 |
 | 6 | 비교표 V5 열 추가 (V4 대비 %) | 미착수 |
 | 7 | 버전 페이지 5칸, `V5/V5_정리.md`, 태그 `v5`, 계획서 갱신 | 미착수 |
 
@@ -185,6 +251,13 @@ endgenerate
 | 시행착오 캡처 (자동 gating 실행, 대조군) | 6장 | 캡처 완료 |
 | `2_FUNCTION_SIM_V5.docx` | V4 `2_FUNCTION_SIM_V4.docx` 형식 | 캡처, 캡션 완료. 그림 3 라벨 오타(`\g_wrod[3]`) 재캡처 필요 |
 | `3_SYN_V5.docx` | V4 `3_SYN_V4.docx` 형식 | 그림 18장, 캡션 완료. V4의 최악 경로 확대 2장은 생략(설명은 경로 전체 그림과 경로 리포트 캡션에 포함). V5 추가 그림: 스크립트 변경분, EDFF → DFF + ICG 비교, clock gating 리포트 |
+| EC 문서 (합성 EC) | V4 EC 문서 형식 | 캡션 완료 |
+| `5_PRE_SIM_V5.docx` | V4 `5_PRE_SIM_V4.docx` 형식 | 캡션 완료. V5 추가: word0/word3 게이트 클럭 |
+| `6_PNR_V5.docx` | V4 `6_PNR_V4.docx` 형식 | 캡션 완료 (3-3 클럭 셀 면적 수정본, 3-3b 추가). V5 추가: ICG 위치/크기, CoreSiteDouble 132 |
+| PnR EC 문서 | V4 형식 | 캡션 완료 |
+| `8_STA_V5.docx` | V4 `8_STA_V4.docx` 형식 | 캡션 완료. V5 추가: clock gating check, ICG upsizing |
+| `9_POST_SIM_MAX_V5.docx` | V4 `9_1_POST_SIM_MAX_V4.docx` 형식 | 캡션 9개 완료 (그림 3 재캡처, 그림 8/9 문장 정정 반영) |
+| `9_2_POST_SIM_MIN_V5.docx` | V4 MIN 형식 | 캡션 9개 완료 (V4 MIN 수치 비교 없음) |
 
 ### 남은 단계에서 볼 점
 - 게이트 sim: `2_PRE/run_pre.tcl`이 넷리스트를 가져오는 경로 확인. SDF가 붙으면 ICG 지연만큼 RAM FF 클럭이 늦어 hold 여유가 줄어든다. xrun 로그의 timing violation 확인.
@@ -223,3 +296,4 @@ endgenerate
 - 2026-12-03: 자동 gating 실행 1(POPT-104/TUI-182 중단) → 스크립트 수정(`c60ba3e`) → 실행 2(module exclude 상속으로 gating 0) → inst 단위 exclude(`dc2941a`) → 실행 3(gating 32, FF +258) → A(baseline, V4 일치), B(진단, 원인은 옵션 자체).
 - 2026-12-04: 재실행(재현 오차 0), 대조군(`10ns_cg_allexcl`)으로 부작용 분리. 수동 ICG로 전환 결정. `scdatamem.v` 수정(`4fb7c0c`), iverilog/xrun function sim PASS (856 clk). 합성 스크립트를 수동 ICG용으로 정리(사용자 수정), 합성 `10ns_cg_manual`(`698fe15`): GLO-12 258, ICG 32, 셀 면적 19,026.144 (−13.9%). README 갱신.
 - 2026-12-04: 포트폴리오 문서 작업. 시행착오 캡처, function sim 문서(V4 형식) 캡션, 합성 문서 `3_SYN_V5.docx` 캡션 18개(리포트 원본과 대조). README에 최악 경로 구간, 합성 시간, check_design, 문서 상태 추가.
+- 2026-12-04: 합성 EC PASS(`e010431`, 1,885 points, DLAT 32). PRE 경로 수정(`0374e37`) 후 게이트 sim PASS. PnR(`d5777e7` mmmc), CTS ICG upsizing 확인, PnR EC PASS, Tempus(setup 0.625 / hold 0.002 / gating 1.231 ns), 정적 전력 −38.8%, post sim MAX/MIN PASS. 각 문서 캡션 완료. README 7.1~7.7 추가.
