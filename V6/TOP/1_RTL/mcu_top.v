@@ -16,7 +16,7 @@
 //   An APB address that selects no slave (slot 3 ~ 15) reads 0 and ignores writes.
 //
 // Data paths:
-//   (1) fetch  : pc -> scinstmem -> inst -> sccpu
+//   (1) fetch  : pc -> scinstmem -> inst -> sccpu (r_ir, [V6] 2-stage IF / EX)
 //   (2) RAM    : sccpu -> aluout/data/wmem -> scdatamem -> ram_out -> memout
 //   (3) APB    : sccpu -> decoder (req) -> decode registers -> slaves
 //                apb_bridge -> stall / psel / penable (DECODE, SETUP, ACCESS)
@@ -83,7 +83,7 @@ wire                w_stall                             ;   // apb_bridge -> scc
 wire                w_penable                           ;   // apb_bridge -> slaves, ACCESS phase
 wire                w_psel                              ;   // [V4] apb_bridge -> slaves, SETUP / ACCESS phase
 wire                w_capture                           ;   // [V4] apb_bridge -> decode registers, DECODE clock
-wire                w_is_lw                             ;   // current instruction is lw (opcode 0x23)
+wire                w_is_lw                             ;   // [V6] EX instruction is lw (sccpu o_is_lw)
 wire                w_in_apb                            ;   // data address upper 16 bits == 0x4000
 wire                w_req                               ;   // lw/sw to the APB region in progress
 wire                w_psel_uart                         ;   // [UART] slot 0 select
@@ -103,8 +103,9 @@ reg     [15:0]      r_pwdata                            ;   // registered PWDATA
 //------------------------------------------------------------------------------
 // Address decoder
 //   The CPU has no read enable, so a read is recognized by the opcode.
+//   [V6] The opcode is decoded in sccpu from the EX instruction (r_ir) and comes
+//   in as w_is_lw. The ROM output (inst) is now the next instruction (IF).
 //------------------------------------------------------------------------------
-assign  w_is_lw      = (inst[31:26] == 6'h23)               ;
 assign  w_in_apb     = (aluout[31:16] == 16'h4000)          ;
 assign  w_req        = w_in_apb & (w_is_lw | w_wmem)        ;
 assign  w_psel_uart  = w_req & (aluout[15:12] == 4'h0)   ;   // [UART]
@@ -123,7 +124,8 @@ sccpu       uut1    (
                 .o_pc           (pc          )   ,
                 .o_wmem         (w_wmem      )   ,
                 .o_aluout       (aluout      )   ,
-                .o_data         (w_data      )
+                .o_data         (w_data      )   ,
+                .o_is_lw        (w_is_lw     )       // [V6]
 );
 
 //------------------------------------------------------------------------------
