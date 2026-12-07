@@ -31,7 +31,7 @@
 |---|---|---|---|
 | H1. 전력이 줄어든다 | 활동 기반 전력에서 V4 대비 유의미한 감소. 감소분이 clock network, sequential에서 나옴 | 감소 없음/증가 | **정적 분석에서 지지** (Innovus 정적, 활동 0.2, 8 ns: 0.712 → 0.4355 mW, −38.8%, 7.4). 활동 기반은 미측정 |
 | H2. RAM 면적이 줄어든다 (enable mux 제거) | 합성 면적 감소 | ICG 오버헤드로 면적 증가 | **합성 단계 지지** (`scdatamem` −29.2%, 전체 −13.9%, 7장) |
-| H3. 타이밍은 크게 변하지 않는다 | 합성 최소 주기(V4 4.25 ns), WNS가 V4와 비슷 | gating check 경로가 새 critical path가 되면 부분 지지 | **10 ns에서 지지** (Tempus setup WNS 0.625 ns, gating check slack 1.231 ns로 최악 경로 아님, 7.5). 최소 주기 sweep은 미측정 |
+| H3. 타이밍은 크게 변하지 않는다 | 합성 최소 주기(V4 4.25 ns), WNS가 V4와 비슷 | gating check 경로가 새 critical path가 되면 부분 지지 | **10 ns에서 지지** (Tempus setup WNS 0.625 ns, gating check slack 1.231 ns로 최악 경로 아님, 7.5). 합성 sweep에서도 지지: 통과 최소 4.22 ns(0.05 ns 격자로는 V4와 같은 4.25 ns), 4.25 ns 이하 최악 경로는 V4와 같은 PC → 레지스터 파일 경로, gating check는 4.3 ns에서만 Path 2(slack 0)까지 올라오고 4.25 ns 이하에서는 최악 100 경로 밖 (7.8) |
 | H4. 클럭 트리가 달라진다 | sink/skew/latency 변화를 수치로 설명 가능 | 변화 없음도 결과로 기록 | **지지** (clock gate 32, 버퍼 129 → 67, setup skew 0.051 → 0.085 ns, ICG는 CTS가 X2 → X12/X8로 upsize, 7.3) |
 - "유의미"의 기준은 재현 오차를 먼저 보고 정한다. 합성은 같은 설정 재실행 시 면적/FF/전력/slack이 소수점까지 같았다 (6.4).
 - 정적 분석(입력 활동 0.2)에서는 gating 효과가 안 보일 수 있다. 그 자체가 해석 거리다.
@@ -233,6 +233,42 @@ endgenerate
 - `5_PNR/0_InitDesign.tcl`에 `file mkdir snap`이 없어 첫 실행 끝에 EMS-19. 사용자가 snap 폴더를 만들어 해결(스크립트는 V4와 같게 둠). 저장소의 `5_PNR`에 `clean.tcl`이 없다.
 - CTS가 ICG를 X2 → X12/X8로 키웠다 (7.3). RTL과 합성은 X2다.
 
+### 7.8 합성 sweep (기본 설정, `3_SYN/<주기>/`)
+SDC 17번 줄 주기만 바꿨다. SDC 나머지 줄, `syn_mcu_core_top.tcl`, `v5_clock_gating.tcl`은 `10ns_cg_manual`과 같고, 모든 실행이 Normal exit, Error 0이다 (커밋 `7ba4db4`, `1652d1a`). 값은 각 폴더의 `19_qor`, `09_area`, `20_timing`, `log/all.log`에서 확인했다.
+
+| 주기 (ns) | Slack (ps) | TNS / 위반 경로 | GLO-12 / GLO-45 | Sequential | 셀 면적 (µm²) | `sccpu` / `scdatamem` | 런타임 (s) |
+|---|---|---|---|---|---|---|---|
+| 4.5 | 0 | 0 / 0 | 278 / 22 | 1,857 | 22,586.706 | 6,465.168 / 8,120.448 | 252 |
+| 4.3 | 0 | 0 / 0 | 0 / 0 | 2,135 | 33,985.566 | 16,483.716 / 9,025.722 | 467 |
+| 4.25 | 0 | 0 / 0 | 0 / 0 | 2,135 | 37,297.152 | 19,116.432 / 9,495.972 | 915 |
+| **4.22** | **0** | 0 / 0 | 0 / 0 | 2,135 | 38,177.802 | 19,930.734 / 9,728.874 | 917 |
+| 4.21 | **−5.6** | −891.3 / 266 | 0 / 0 | 2,135 | 38,394.972 | 20,086.002 / 9,638.928 | 912 |
+
+- **통과 최소 주기 4.22 ns.** 4.2, 4.0 ns는 4.21 ns에서 이미 실패해 돌리지 않았다.
+- GLO-12는 `[GLO-12]` 태그 개수다 (`grep -c GLO-12`로 세면 요약 줄이 더해져 4.5 ns 279, 10 ns 259).
+- 상수 FF 최적화는 V4와 같게 움직였다: 4.5 ns에서 적용(GLO-12 278, V4도 같음), 4.3 ns 이하에서 빠짐(GLO-12/45 0, FF 2,103 + ICG 32 = Sequential 2,135, V4 2,103). FF 수가 모든 주기에서 V4보다 정확히 ICG 32개만 많다.
+- 런타임은 Genus QoR의 Elapsed 값이다. 4.21 ns의 `cds_syn_runtime`은 05:12 → 06:51로 찍혔는데, 로그 끝에 `exit`이 두 번 있어 합성 종료 뒤 Genus 프롬프트 대기 시간이 포함된 것으로 본다.
+
+**최악 경로 (`20_timing.rpt`, 최악 100 경로)**
+| 주기 | Path 1 | ICG gating check |
+|---|---|---|
+| 4.5 | `r_pc_reg_9` → `u_mcu_top/r_psel_uart_reg/D`, 0 ps | 처음 Path 19 (`g_word[24].u_icg/E`, 1 ps), 100 경로 중 끝점 20개 |
+| 4.3 | `uut5/uut6/r_ibrd_reg_0/CKN` → `uut5/uut7/r_rt_reg/D`, 0 ps (하강 에지 시작, 반주기 경로) | **Path 2 (`g_word[31].u_icg/E`, 0 ps)**, 끝점 32개 (word 32개 전부) |
+| 4.25 | `r_pc_reg_2` → `uut1/r_regs_reg_12_27/D`, 0 ps | 100 경로 밖 |
+| 4.22 | `r_pc_reg_4` → `uut1/r_regs_reg_13_12/D`, 0 ps | 100 경로 밖 |
+| 4.21 | `r_pc_reg_8` → `uut1/r_regs_reg_15_4/D`, −6 ps | 100 경로 밖 (위반 100개 모두 `uut1/r_regs` 끝점) |
+- V4 4.5 ns의 Path 1은 RAM `r_ram_reg_31_31/E`(enable 핀)였다. V5에서는 이 enable이 ICG E 핀으로 옮겨가 gating check로 나타난다.
+- 경계(4.25 ns 이하)에서 주기를 막는 것은 gating check가 아니라 V4와 같은 PC → ROM → 디코드 → 가산기 → 레지스터 파일 경로다 → **H3 지지.** gating check의 정확한 slack은 100 경로 밖이라 리포트에 없다.
+
+**V4와 비교할 때 주의 (측정 간격)**
+| | V4 | V5 |
+|---|---|---|
+| 4.25 ns | 통과, 40,219.542 µm² | 통과, 37,297.152 µm² (−7.3%) |
+| 4.22 / 4.21 ns | 미실행 | 통과 / −5.6 ps |
+| 4.2 ns | −49.7 ps, 위반 1,487 | 미실행 |
+- V4는 0.05 ns 간격, V5는 0.01 ns 간격까지 돌렸다. 같은 격자(0.05 ns)로는 **둘 다 4.25 ns**다. "V5 4.22 vs V4 4.25"의 0.03 ns는 측정 간격 차이일 수 있으므로 이득으로 주장하지 않는다 (주장하려면 V4도 4.22/4.21 ns를 돌려야 함).
+- 최상위 `3_SYN`에는 마지막 실행(4.22 ns) 결과가 남아 있다. 10 ns 결과는 `10ns_cg_manual`에 있다.
+
 ## 8. 단계별 실행과 상태
 | 단계 | 내용 | 상태 |
 |---|---|---|
@@ -241,7 +277,7 @@ endgenerate
 | 2 | baseline 재측정, V4 값과 대조 | **합성 완료** (`10ns_base` = V4 리포트와 완전 일치). PnR/전력은 V4 문서 값과 비교 |
 | 3 | gating 적용 | **완료** (수동 ICG, 6~7장) |
 | 4 | 검증: RTL sim → 게이트 sim → EC → post-layout sim | **완료** (모두 PASS, 7장) |
-| 5 | PnR과 타이밍 (V4와 같은 조건), 최소 주기 sweep | **10 ns PnR/STA/정적 전력 완료** (7.3~7.5). sweep, 활동 기반 전력 미착수 |
+| 5 | PnR과 타이밍 (V4와 같은 조건), 최소 주기 sweep | **10 ns PnR/STA/정적 전력 완료** (7.3~7.5). **합성 sweep 완료, 최소 4.22 ns** (7.8). 활동 기반 전력, 통제 sweep 미착수 |
 | 6 | 비교표 V5 열 추가 (V4 대비 %) | 미착수 |
 | 7 | 버전 페이지 5칸, `V5/V5_정리.md`, 태그 `v5`, 계획서 갱신 | 미착수 |
 
@@ -297,3 +333,4 @@ endgenerate
 - 2026-12-04: 재실행(재현 오차 0), 대조군(`10ns_cg_allexcl`)으로 부작용 분리. 수동 ICG로 전환 결정. `scdatamem.v` 수정(`4fb7c0c`), iverilog/xrun function sim PASS (856 clk). 합성 스크립트를 수동 ICG용으로 정리(사용자 수정), 합성 `10ns_cg_manual`(`698fe15`): GLO-12 258, ICG 32, 셀 면적 19,026.144 (−13.9%). README 갱신.
 - 2026-12-04: 포트폴리오 문서 작업. 시행착오 캡처, function sim 문서(V4 형식) 캡션, 합성 문서 `3_SYN_V5.docx` 캡션 18개(리포트 원본과 대조). README에 최악 경로 구간, 합성 시간, check_design, 문서 상태 추가.
 - 2026-12-04: 합성 EC PASS(`e010431`, 1,885 points, DLAT 32). PRE 경로 수정(`0374e37`) 후 게이트 sim PASS. PnR(`d5777e7` mmmc), CTS ICG upsizing 확인, PnR EC PASS, Tempus(setup 0.625 / hold 0.002 / gating 1.231 ns), 정적 전력 −38.8%, post sim MAX/MIN PASS. 각 문서 캡션 완료. README 7.1~7.7 추가.
+- 2026-12-08: 합성 sweep(사용자 실행, `7ba4db4`, `1652d1a`) 4.5 / 4.3 / 4.25 / 4.22 / 4.21 ns. 통과 최소 4.22 ns (4.21 ns −5.6 ps). 4.3 ns 이하 상수 FF 최적화 빠짐(V4와 같음). gating check는 4.3 ns에서 Path 2, 4.25 ns 이하에서는 최악 100 경로 밖 → H3 지지. README 7.8 추가.
