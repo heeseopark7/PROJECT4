@@ -3,46 +3,46 @@
 Working Directory = /home/hah013/PROJ4/V5/TOP/3_SYN
 QoS Summary for mcu_core_top
 ================================================================================
-Metric                          syn_generic     syn_map        
+Metric                          syn_generic     syn_map         syn_opt        
 ================================================================================
-Slack (ps):                      -377            -289
-  R2R (ps):                      -377            -289
-  I2R (ps):                     3,791           3,720
-  R2O (ps):                     3,270           2,746
-  I2O (ps):                  no_value        no_value
-  CG  (ps):                        20            -154
-TNS (ps):                    -162,851        -137,070
-  R2R (ps):                  -162,851        -132,956
-  I2R (ps):                         0               0
-  R2O (ps):                         0               0
-  I2O (ps):                  no_value        no_value
-  CG  (ps):                         0          -4,114
-Failing Paths:                    518             549
-Cell Area:                        175          34,697
-Total Cell Area:                  175          34,697
-Leaf Instances:                12,746           9,293
-Total Instances:               12,746           9,293
-Utilization (%):                 0.00            0.00
-Tot. Net Length (um):        no_value        no_value
-Avg. Net Length (um):        no_value        no_value
-Route Overflow H (%):        no_value        no_value
-Route Overflow V (%):        no_value        no_value
-MBCI(%) (bits/gate) :            0.00            0.00
+Slack (ps):                      -407            -282               0
+  R2R (ps):                      -407            -282               0
+  I2R (ps):                     3,761           3,690           3,690
+  R2O (ps):                     3,240           2,716           2,716
+  I2O (ps):                  no_value        no_value        no_value
+  CG  (ps):                       -10             -91               8
+TNS (ps):                    -178,704        -133,023               0
+  R2R (ps):                  -178,391        -130,238               0
+  I2R (ps):                         0               0               0
+  R2O (ps):                         0               0               0
+  I2O (ps):                  no_value        no_value        no_value
+  CG  (ps):                      -314          -2,785               0
+Failing Paths:                    550             520               0
+Cell Area:                        175          35,226          38,178
+Total Cell Area:                  175          35,226          38,178
+Leaf Instances:                12,746           9,237           9,523
+Total Instances:               12,746           9,237           9,523
+Utilization (%):                 0.00            0.00            0.00
+Tot. Net Length (um):        no_value        no_value        no_value
+Avg. Net Length (um):        no_value        no_value        no_value
+Route Overflow H (%):        no_value        no_value        no_value
+Route Overflow V (%):        no_value        no_value        no_value
+MBCI(%) (bits/gate) :            0.00            0.00            0.00
 Norm Cong Hotspot Area:
-  Max Cong:                  no_value        no_value
-  Tot Cong:                  no_value        no_value
+  Max Cong:                  no_value        no_value        no_value
+  Tot Cong:                  no_value        no_value        no_value
 ================================================================================
-CPU  Runtime (h:m:s):        00:02:38        00:02:39
-Real Runtime (h:m:s):        00:02:26        00:02:11
-CPU  Elapsed (h:m:s):        00:02:48        00:05:26
-Real Elapsed (h:m:s):        00:02:31        00:04:42
-Memory (MB):                  2017.57         2004.36
+CPU  Runtime (h:m:s):        00:02:32        00:02:45        00:10:53
+Real Runtime (h:m:s):        00:02:19        00:02:15        00:10:28
+CPU  Elapsed (h:m:s):        00:02:41        00:05:25        00:16:18
+Real Elapsed (h:m:s):        00:02:23        00:04:38        00:15:05
+Memory (MB):                  2002.51         1988.78         1980.60
 ================================================================================
 ================================================================================
 Flow Settings:
 ================================================================================
-Total Runtime (h:m:s): 00:04:38
-Total Memory (MB):     2004.36
+Total Runtime (h:m:s): 00:15:02
+Total Memory (MB):     1980.60
 Executable Version:    22.17-s071_1
 ================================================================================
 Total Cell Area =  Cell Area + Physical Cell Area
