@@ -24,6 +24,10 @@
 //             Checks on internal signals (RTL only, "function_sim"):
 //               RAM[0] = 0x37, RAM[1] = 0x41, RAM[2] = 0x3C, RAM[3] = 0xA5
 //               final pc = 0xAC  (program finished)
+//               [V6] 2-stage pipeline: "pc" (mcu_top debug output) is the IF
+//                    PC. The end point and final pc use the EX PC
+//                    (uut1.r_pc_ex) with j 0xAC in the IR, the same point as
+//                    the single-cycle CPU (V5).
 //               [V4] stall clocks = 2 x penable pulses (DECODE + SETUP stall,
 //                    then ACCESS, per APB access)
 //               penable is never high together with stall (DECODE / SETUP / ACCESS)
@@ -191,6 +195,8 @@ endtask
 //------------------------------------------------------------------------------
 // Run until the program is finished, then check
 //   RTL     : the CPU reaches its end loop (pc = 0xAC)
+//             [V6] EX PC (uut1.r_pc_ex) = 0xAC, i.e. j 0xAC is executing. The
+//             IF PC toggles 0xAC / 0xB0 in the end loop (flush on every j).
 //   netlist : the 8th SPI clock edge was seen (the chip has no pc pin)
 //------------------------------------------------------------------------------
 integer             cyc = 0                             ;
@@ -210,12 +216,12 @@ initial begin
     repeat (50) @(posedge clk);                            // let the last bits settle
     if (cyc >= 20000) begin $display("ERROR: timeout, SPI clock edges = %0d", sclk_rise); err = err + 1; end
 `else
-    while (pc !== 32'hAC && cyc < 20000) begin
+    while (u_mcu_top.uut1.r_pc_ex !== 32'hAC && cyc < 20000) begin  // [V6] EX PC
         @(posedge clk);
         cyc = cyc + 1;
     end
     repeat (20) @(posedge clk);                            // let the last store settle
-    if (cyc >= 20000) begin $display("ERROR: timeout, pc = %h", pc); err = err + 1; end
+    if (cyc >= 20000) begin $display("ERROR: timeout, EX pc = %h", u_mcu_top.uut1.r_pc_ex); err = err + 1; end  // [V6]
 `endif
 
 `ifdef function_sim
@@ -223,10 +229,11 @@ initial begin
     check("RAM[1] (UART echo)",  u_mcu_top.uut3.r_ram[1], 32'h41);
     check("RAM[2] (SPI master)", u_mcu_top.uut3.r_ram[2], 32'h3C);
     check("RAM[3] (SPI slave)",  u_mcu_top.uut3.r_ram[3], 32'hA5);
-    check("final pc",            pc,                      32'hAC);
+    while (u_mcu_top.uut1.r_ir !== 32'h0800002B) @(posedge clk);           // [V6] skip the flushed NOP (j 0xAC in EX)
+    check("final pc (EX)",       u_mcu_top.uut1.r_pc_ex,  32'hAC);         // [V6]
     check("stall = 2 x penable", (n_stall == 2*n_pen) && (n_pen != 0), 1);   // [V4] 3-clock APB
     $display("info : APB accesses = %0d", n_pen);
-    $display("info : total clocks = %0d", cyc);                              // [V4] until pc = 0xAC
+    $display("info : total clocks = %0d", cyc);                              // [V6] until the EX stage runs j 0xAC (same point as V5)
 `endif
     check("UARTTXD frames",      tx_frames,         1);
     check("UARTTXD data",        tx_byte,           32'h41);
