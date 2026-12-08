@@ -2380,4 +2380,25 @@ xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mod
 Relinquished control to SimVision...
 xcelium> 
 xcelium> source /tools/cadence/XCELIUM2203/tools/xcelium/files/xmsimrc
-xcelium> 
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_mcu_top.clrn tb_mcu_top.err tb_mcu_top.uarttxd tb_mcu_top.spisclk tb_mcu_top.spicsn tb_mcu_top.spimiso tb_mcu_top.spimosi
+Created probe 1
+xcelium> run
+INFO : netlist simulation (mcu_core_top + SDF)
+xmsim: *W,SHMPOPT: Some objects excluded from $shm_probe due to optimizations.
+            File: ../4_TESTBENCH/tb_mcu_top.v, line = 270, pos = 13
+           Scope: tb_mcu_top
+            Time: 0 FS + 0
+
+ok   : UARTTXD frames = 00000001
+ok   : UARTTXD data = 00000041
+ok   : SCLK rising edges = 00000008
+ok   : MOSI byte (master) = 000000a5
+ok   : MISO byte (slave) = 0000003c
+PASS tb_mcu_top
+Simulation complete via $finish(1) at time 8855 NS + 0
+../4_TESTBENCH/tb_mcu_top.v:245     $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	22.03-s012: Exiting on Dec 09, 2026 at 06:03:17 KST  (total: 01:15:40)
