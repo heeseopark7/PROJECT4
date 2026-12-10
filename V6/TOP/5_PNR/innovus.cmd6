@@ -1,0 +1,38 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Thu Dec 10 19:08:34 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.17-s086_1 (64bit) 09/24/2024 10:51 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.17-s086_1 NR240905-1647/22_17-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.17-s013 (64bit) 09/24/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.17-s017_1 () Sep 12 2024 04:53:54 ( )
+#@(#)CDS: SYNTECH 22.17-s006_1 () Aug 12 2024 03:52:27 ( )
+#@(#)CDS: CPE v22.17-s051
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign ChipFinish.dat
+gui_select -rect {70.55700 150.97000 92.32700 133.30750}
+gui_select -rect {66.03900 153.84500 89.45150 130.02150}
+deselectAll
+undo
+deselectAll
+selectInst u_mcu_top/uut3/r_ram_reg_5_25
+deselectAll
+selectInst u_mcu_top/uut5/uut3/dut/r_mem_reg_7_10
+deselectAll
+selectInst u_mcu_top/uut5/uut6/g1873
+deselectAll
+zoomBox -1.78550 30.05150 227.61600 235.41500
+zoomBox 69.43900 143.41700 86.65150 128.28150
+zoomBox 68.23200 126.79650 88.48250 144.92500
+zoomBox 66.81250 125.21050 90.63700 146.53850
+zoomBox 63.17800 121.14950 96.15350 150.66950
+zoomBox 65.14250 123.34450 93.17150 148.43650
+zoomBox 66.81200 125.21000 90.63700 146.53850

@@ -1,0 +1,30 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Thu Dec 10 18:52:52 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.17-s086_1 (64bit) 09/24/2024 10:51 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.17-s086_1 NR240905-1647/22_17-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.17-s013 (64bit) 09/24/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.17-s017_1 () Sep 12 2024 04:53:54 ( )
+#@(#)CDS: SYNTECH 22.17-s006_1 () Aug 12 2024 03:52:27 ( )
+#@(#)CDS: CPE v22.17-s051
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign RouteDesign.dat
+zoomBox -29.25550 129.20000 288.25550 413.44000
+zoomBox -118.54950 104.27300 320.91250 497.68550
+zoomBox -118.54950 64.93150 320.91250 458.34400
+fit
+zoomBox 101.21700 108.86950 242.09850 234.98850
+zoomBox 150.95950 155.30200 224.50100 221.13750
+zoomBox 181.17900 183.51050 213.81050 212.72250
+zoomBox 196.19300 197.52350 208.50000 208.54100
+fit
+report_power -rail_analysis_format VS -outfile

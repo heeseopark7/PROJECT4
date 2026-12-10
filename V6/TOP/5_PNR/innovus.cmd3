@@ -1,0 +1,60 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Dec  9 06:33:05 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.17-s086_1 (64bit) 09/24/2024 10:51 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.17-s086_1 NR240905-1647/22_17-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.17-s013 (64bit) 09/24/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.17-s017_1 () Sep 12 2024 04:53:54 ( )
+#@(#)CDS: SYNTECH 22.17-s006_1 () Aug 12 2024 03:52:27 ( )
+#@(#)CDS: CPE v22.17-s051
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign PlaceOpt.dat
+highlight 0x7f0e564a6240 -index 4
+highlight 0x7f0e564a67e0 -index 3
+highlight 0x7f0e564a6a20 -index 6
+highlight 0x7f0e564a7560 -index 5
+highlight 0x7f0e564a66c0 -index 7
+highlight 0x7f0e564a79e0 -index 15
+highlight 0x7f0e564a6900 -index 1
+reportCongestion -overflow
+setLayerPreference densityMap -isVisible 1
+zoomBox -149.00950 -100.15500 368.00500 362.68350
+zoomBox -29.25600 -13.17900 288.25550 271.06150
+zoomBox -0.66800 7.58450 269.21700 249.18900
+zoomBox -146.77200 -95.36050 370.24250 367.47800
+fit
+setLayerPreference densityMap -isVisible 0
+setLayerPreference densityMap -isVisible 1
+zoomBox 95.22200 40.28650 260.96500 188.66200
+dehighlight {0x7f0e564a6240 0x7f0e564a67e0 0x7f0e564a6a20 0x7f0e564a7560 0x7f0e564a79e0 0x7f0e564a66c0 0x7f0e564a6900}
+fit
+fit
+fit
+fit
+fit
+setDensityMapMode -gridInRow 10 -threshold 0.75
+setLayerPreference densityMap -color {#000066 #00006d #000074 #00007b #000082 #000089 #000090 #000097 #00009e #0000a5 #0000ac #0000b3 #0000bb #0000c2 #0000c9 #0000d0 #0000d7 #0000de #0000e5 #0000ec #0000f3 #0000fa #0005ff #0011ff #001eff #002aff #0037ff #0043ff #0050ff #005cff #0069ff #0076ff #0082ff #008fff #009bff #00a8ff #00b4ff #00c1ff #00cdff #00daff #00e7ff #00f3ff #00fefd #00f8f2 #00f2e6 #00ecda #00e6ce #00e0c2 #00dbb7 #00d5ab #00cf9f #00c993 #00c387 #00bd7c #00b770 #00b164 #00ab58 #00a54c #009f40 #009a35 #009429 #008e1d #008811 #008205 #058200 #118800 #1d8e00 #299400 #359a00 #409f00 #4ca500 #58ab00 #64b100 #70b700 #7cbd00 #87c300 #93c900 #9fcf00 #abd500 #b7db00 #c2e000 #cee600 #daec00 #e6f200 #f2f800 #fdfe00 #fff300 #ffe700 #ffda00 #ffcd00 #ffc100 #ffb400 #ffa800 #ff9b00 #ff8f00 #ff8200 #ff7600 #ff6900 #ff5c00 #ff5000 #ff4300 #ff3700 #ff2a00 #ff1e00 #ff1100 #ff0500 #ff0606 #ff1212 #ff1e1e #ff2a2a #ff3636 #ff4242 #ff4d4d #ff5959 #ff6565 #ff7171 #ff7d7d #ff8888 #ff9494 #ffa0a0 #ffacac #ffb8b8 #ffc3c3 #ffcfcf #ffdbdb #ffe7e7 #fff3f3}
+reportDensityMap
+fit
+deselectAll
+select_obj {0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28}
+setLayerPreference densityMap -color {#000066 #00006d #000074 #00007b #000082 #000089 #000090 #000097 #00009e #0000a5 #0000ac #0000b3 #0000bb #0000c2 #0000c9 #0000d0 #0000d7 #0000de #0000e5 #0000ec #0000f3 #0000fa #0005ff #0011ff #001eff #002aff #0037ff #0043ff #0050ff #005cff #0069ff #0076ff #0082ff #008fff #009bff #00a8ff #00b4ff #00c1ff #00cdff #00daff #00e7ff #00f3ff #00fefd #00f8f2 #00f2e6 #00ecda #00e6ce #00e0c2 #00dbb7 #00d5ab #00cf9f #00c993 #00c387 #00bd7c #00b770 #00b164 #00ab58 #00a54c #009f40 #009a35 #009429 #008e1d #008811 #008205 #058200 #118800 #1d8e00 #299400 #359a00 #409f00 #4ca500 #58ab00 #64b100 #70b700 #7cbd00 #87c300 #93c900 #9fcf00 #abd500 #b7db00 #c2e000 #cee600 #daec00 #e6f200 #f2f800 #fdfe00 #fff300 #ffe700 #ffda00 #ffcd00 #ffc100 #ffb400 #ffa800 #ff9b00 #ff8f00 #ff8200 #ff7600 #ff6900 #ff5c00 #ff5000 #ff4300 #ff3700 #ff2a00 #ff1e00 #ff1100 #ff0500 #ff0606 #ff1212 #ff1e1e #ff2a2a #ff3636 #ff4242 #ff4d4d #ff5959 #ff6565 #ff7171 #ff7d7d #ff8888 #ff9494 #ffa0a0 #ffacac #ffb8b8 #ffc3c3 #ffcfcf #ffdbdb #ffe7e7 #fff3f3 #ffffff}
+setDensityMapMode -gridInRow 10 -threshold 0.75
+setLayerPreference densityMap -color {#000066 #00006d #000074 #00007b #000082 #000089 #000090 #000097 #00009e #0000a5 #0000ac #0000b3 #0000bb #0000c2 #0000c9 #0000d0 #0000d7 #0000de #0000e5 #0000ec #0000f3 #0000fa #0005ff #0011ff #001eff #002aff #0037ff #0043ff #0050ff #005cff #0069ff #0076ff #0082ff #008fff #009bff #00a8ff #00b4ff #00c1ff #00cdff #00daff #00e7ff #00f3ff #00fefd #00f8f2 #00f2e6 #00ecda #00e6ce #00e0c2 #00dbb7 #00d5ab #00cf9f #00c993 #00c387 #00bd7c #00b770 #00b164 #00ab58 #00a54c #009f40 #009a35 #009429 #008e1d #008811 #008205 #058200 #118800 #1d8e00 #299400 #359a00 #409f00 #4ca500 #58ab00 #64b100 #70b700 #7cbd00 #87c300 #93c900 #9fcf00 #abd500 #b7db00 #c2e000 #cee600 #daec00 #e6f200 #f2f800 #fdfe00 #fff300 #ffe700 #ffda00 #ffcd00 #ffc100 #ffb400 #ffa800 #ff9b00 #ff8f00 #ff8200 #ff7600 #ff6900 #ff5c00 #ff5000 #ff4300 #ff3700 #ff2a00 #ff1e00 #ff1100 #ff0500 #ff0606 #ff1212 #ff1e1e #ff2a2a #ff3636 #ff4242 #ff4d4d #ff5959 #ff6565 #ff7171 #ff7d7d #ff8888 #ff9494 #ffa0a0 #ffacac #ffb8b8 #ffc3c3 #ffcfcf #ffdbdb #ffe7e7 #fff3f3 #ffffff}
+reportDensityMap
+setLayerPreference densityMap -color {#000066 #00006d #000074 #00007b #000082 #000089 #000090 #000097 #00009e #0000a5 #0000ac #0000b3 #0000bb #0000c2 #0000c9 #0000d0 #0000d7 #0000de #0000e5 #0000ec #0000f3 #0000fa #0005ff #0011ff #001eff #002aff #0037ff #0043ff #0050ff #005cff #0069ff #0076ff #0082ff #008fff #009bff #00a8ff #00b4ff #00c1ff #00cdff #00daff #00e7ff #00f3ff #00fefd #00f8f2 #00f2e6 #00ecda #00e6ce #00e0c2 #00dbb7 #00d5ab #00cf9f #00c993 #00c387 #00bd7c #00b770 #00b164 #00ab58 #00a54c #009f40 #009a35 #009429 #008e1d #008811 #008205 #058200 #118800 #1d8e00 #299400 #359a00 #409f00 #4ca500 #58ab00 #64b100 #70b700 #7cbd00 #87c300 #93c900 #9fcf00 #abd500 #b7db00 #c2e000 #cee600 #daec00 #e6f200 #f2f800 #fdfe00 #fff300 #ffe700 #ffda00 #ffcd00 #ffc100 #ffb400 #ffa800 #ff9b00 #ff8f00 #ff8200 #ff7600 #ff6900 #ff5c00 #ff5000 #ff4300 #ff3700 #ff2a00 #ff1e00 #ff1100 #ff0500 #ff0606 #ff1212 #ff1e1e #ff2a2a #ff3636 #ff4242 #ff4d4d #ff5959 #ff6565 #ff7171 #ff7d7d #ff8888 #ff9494 #ffa0a0 #ffacac #ffb8b8 #ffc3c3 #ffcfcf #ffdbdb #ffe7e7 #fff3f3 #ffffff}
+setLayerPreference densityMap -isVisible 0
+deselectAll
+select_obj {0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28 0x7f0e5fc8cf28}
+fit
+zoomBox -9.08300 54.22700 226.42050 228.78600
+zoomBox 24.23700 69.17900 194.38850 195.29800
