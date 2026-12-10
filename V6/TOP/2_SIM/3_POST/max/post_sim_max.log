@@ -960,4 +960,6 @@ ok   : MISO byte (slave) = 0000003c
 PASS tb_mcu_top
 Simulation complete via $finish(1) at time 8855 NS + 0
 /home/hah013/PROJ4/V6/TOP/2_SIM/4_TESTBENCH/tb_mcu_top.v:245     $finish;
-xcelium> 
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	22.03-s012: Exiting on Dec 10, 2026 at 23:03:45 KST  (total: 00:36:46)

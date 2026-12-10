@@ -5,23 +5,23 @@ QoS Summary for mcu_core_top
 ================================================================================
 Metric                          syn_generic     syn_map         syn_opt        
 ================================================================================
-Slack (ps):                     3,613             746               4
-  R2R (ps):                     3,613             746               4
-  I2R (ps):                     9,541           9,470           9,470
-  R2O (ps):                     8,898           8,391           8,379
+Slack (ps):                      -403            -277               0
+  R2R (ps):                      -403            -277               0
+  I2R (ps):                     3,111           3,040           3,040
+  R2O (ps):                     2,590           2,066           1,996
   I2O (ps):                  no_value        no_value        no_value
-  CG  (ps):                     4,159           1,748           1,000
-TNS (ps):                           0               0               0
-  R2R (ps):                         0               0               0
+  CG  (ps):                        90            -149               0
+TNS (ps):                    -191,726        -137,887               0
+  R2R (ps):                  -191,726        -133,158               0
   I2R (ps):                         0               0               0
   R2O (ps):                         0               0               0
   I2O (ps):                  no_value        no_value        no_value
-  CG  (ps):                         0               0               0
-Failing Paths:                      0               0               0
-Cell Area:                        175          24,095          23,682
-Total Cell Area:                  175          24,095          23,682
-Leaf Instances:                12,598           7,040           6,898
-Total Instances:               12,598           7,040           6,898
+  CG  (ps):                         0          -4,729               0
+Failing Paths:                    555             557               0
+Cell Area:                        175          36,090          38,086
+Total Cell Area:                  175          36,090          38,086
+Leaf Instances:                12,982           9,586           9,615
+Total Instances:               12,982           9,586           9,615
 Utilization (%):                 0.00            0.00            0.00
 Tot. Net Length (um):        no_value        no_value        no_value
 Avg. Net Length (um):        no_value        no_value        no_value
@@ -32,17 +32,17 @@ Norm Cong Hotspot Area:
   Max Cong:                  no_value        no_value        no_value
   Tot Cong:                  no_value        no_value        no_value
 ================================================================================
-CPU  Runtime (h:m:s):        00:01:44        00:01:28        00:00:23
-Real Runtime (h:m:s):        00:01:37        00:01:10        00:00:23
-CPU  Elapsed (h:m:s):        00:01:53        00:03:21        00:03:44
-Real Elapsed (h:m:s):        00:01:40        00:02:50        00:03:14
-Memory (MB):                  1888.27         1891.14         1890.96
+CPU  Runtime (h:m:s):        00:02:17        00:02:34        00:08:57
+Real Runtime (h:m:s):        00:02:04        00:02:02        00:08:37
+CPU  Elapsed (h:m:s):        00:02:26        00:04:59        00:13:57
+Real Elapsed (h:m:s):        00:02:08        00:04:10        00:12:46
+Memory (MB):                  1886.70         1951.94         1951.76
 ================================================================================
 ================================================================================
 Flow Settings:
 ================================================================================
-Total Runtime (h:m:s): 00:03:23
-Total Memory (MB):     1925.80
+Total Runtime (h:m:s): 00:12:56
+Total Memory (MB):     1972.59
 Executable Version:    22.17-s071_1
 ================================================================================
 Total Cell Area =  Cell Area + Physical Cell Area
