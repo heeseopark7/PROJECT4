@@ -1,0 +1,425 @@
+[12/10 19:31:14      0s] 
+[12/10 19:31:14      0s] Cadence Tempus(TM) Timing Solution.
+[12/10 19:31:14      0s] Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/10 19:31:14      0s] 
+[12/10 19:31:14      0s] Version:	v22.17-s087_1, built Tue Oct 1 11:02:53 PDT 2024
+[12/10 19:31:14      0s] Options:	
+[12/10 19:31:14      0s] Date:		Thu Dec 10 19:31:14 2026
+[12/10 19:31:14      0s] Host:		kopo-seongnam (x86_64 w/Linux 3.10.0-1160.el7.x86_64) (20cores*80cpus*Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz 28160KB)
+[12/10 19:31:14      0s] OS:		CentOS Linux 7 (Core)
+[12/10 19:31:14      0s] 
+[12/10 19:31:14      0s] License:
+[12/10 19:31:14      0s] 		[19:31:14.158617] Configured Lic search path (22.01-s003): 5280@localhost
+
+[12/10 19:31:14      0s] 		tpsxl	Tempus Timing Signoff Solution XL	22.1	Denied
+[12/10 19:31:14      0s] 		tpsl	Tempus Timing Signoff Solution L	22.1	checkout succeeded
+[12/10 19:31:14      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[12/10 19:31:29     14s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Tempus Timing Solution v22.17-s087_1 (64bit) 10/01/2024 11:02 (Linux 3.10.0-693.el7.x86_64)
+[12/10 19:31:34     19s] @(#)CDS: NanoRoute 22.17-s087_1 NR240905-1647/22_17-UB (database version 18.20.629) {superthreading v2.20}
+[12/10 19:31:34     19s] @(#)CDS: AAE 22.17-s014 (64bit) 10/01/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/10 19:31:34     19s] @(#)CDS: CTE 22.17-s017_1 () Sep 12 2024 04:53:54 ( )
+[12/10 19:31:34     19s] @(#)CDS: SYNTECH 22.17-s006_1 () Aug 12 2024 03:52:27 ( )
+[12/10 19:31:34     19s] @(#)CDS: CPE v22.17-s051
+[12/10 19:31:34     19s] @(#)CDS: OA 22.60-p095 Wed Apr 17 03:30:14 2024
+[12/10 19:31:34     19s] @(#)CDS: SGN 22.20-d001 (02-Jan-2023) (64 bit executable, TkQt5.9.1)
+[12/10 19:31:34     19s] @(#)CDS: RCDB 11.15.0
+[12/10 19:31:34     19s] @(#)CDS: STYLUS 22.15-s003_1 (04/04/2024 05:58 PDT)
+[12/10 19:31:34     19s] Change the soft stacksize limit to 0.2%RAM (770 mbytes). Set global soft_stack_size_limit to change the value.
+[12/10 19:31:34     19s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
+Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_171766_WnTcQl'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_171766_WnTcQl'.
+[12/10 19:31:36     20s] <CMD> ::stop_gui -keepDgui
+[12/10 19:32:19     28s] <CMD> read_design RouteDesign.dat mcu_core_top
+[12/10 19:32:19     28s] # Tempus Timing Solution 22.17-s087_1
+[12/10 19:32:19     28s] # read_design
+[12/10 19:32:19     28s] #  dir RouteDesign.dat mcu_core_top
+[12/10 19:32:20     29s] Set Default Input Pin Transition as 0.1 ps.
+[12/10 19:32:20     29s] Loading design 'mcu_core_top' saved by 'Innovus' '22.17-s086_1' on 'Wed Dec 9 05:59:27 2026'.
+[12/10 19:32:20     29s] #% Begin Load MMMC data ... (date=12/10 19:32:20, mem=1225.1M)
+[12/10 19:32:20     29s] **WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+[12/10 19:32:20     29s] **WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+[12/10 19:32:20     29s] Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+[12/10 19:32:20     29s] #% End Load MMMC data ... (date=12/10 19:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1225.1M, current mem=1224.6M)
+[12/10 19:32:20     29s] Reading pin direction from '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/libs/lef/gsclib045_tech.lef' ...
+[12/10 19:32:20     29s] Reading pin direction from '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/libs/lef/gsclib045_macro.lef' ...
+[12/10 19:32:20     29s] Reading pin direction from '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/libs/lef/gsclib045_multibitsDFF.lef' ...
+[12/10 19:32:20     29s] Loading view definition file from /home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/viewDefinition.tcl
+[12/10 19:32:20     29s] Reading SS_Max_0p90v_125c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] Read 489 cells in library 'slow_vdd1v0' 
+[12/10 19:32:21     30s] Reading SS_Max_0p90v_125c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib' ...
+[12/10 19:32:21     30s] Read 16 cells in library 'slow_vdd1v0' 
+[12/10 19:32:21     30s] Reading FF_Min_1p10v_0c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[12/10 19:32:21     30s] Read 489 cells in library 'fast_vdd1v0' 
+[12/10 19:32:21     30s] Reading FF_Min_1p10v_0c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_multibitsDFF.lib' ...
+[12/10 19:32:21     30s] Read 16 cells in library 'fast_vdd1v0' 
+[12/10 19:32:21     30s] Ending "PreSetAnalysisView" (total cpu=0:00:01.2, real=0:00:01.0, peak res=1286.7M, current mem=1232.7M)
+[12/10 19:32:21     30s] *** End library_loading (cpu=0.02min, real=0.02min, mem=12.5M, fe_cpu=0.52min, fe_real=1.12min, fe_mem=1567.4M) ***
+[12/10 19:32:21     31s] #% Begin Load netlist data ... (date=12/10 19:32:21, mem=1232.7M)
+[12/10 19:32:22     31s] *** Begin netlist parsing (mem=1567.4M) ***
+[12/10 19:32:22     31s] Reading verilogBinary netlist '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.v.bin'
+[12/10 19:32:22     31s] 
+[12/10 19:32:22     31s] *** Memory Usage v#1 (Current mem = 1915.371M, initial mem = 642.340M) ***
+[12/10 19:32:22     31s] *** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=1915.4M) ***
+[12/10 19:32:22     31s] #% End Load netlist data ... (date=12/10 19:32:22, total cpu=0:00:00.5, real=0:00:01.0, peak res=1342.7M, current mem=1334.5M)
+[12/10 19:32:22     31s] Reading pin dir info from /tmp/ssv_tmpdir_171766_WnTcQl/.bbx_171766_c55e3057-77ad-434c-85fd-6bc84758a952.
+[12/10 19:32:22     31s] Set top cell to mcu_core_top.
+[12/10 19:32:22     31s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1378.6M, current mem=1378.6M)
+[12/10 19:32:22     31s] *** Estimate the number of flat objects and h-objects before Flatten ***
+[12/10 19:32:22     31s] 	flat insts : 7790
+[12/10 19:32:22     31s] 	flat terms : 28868
+[12/10 19:32:22     31s] 	HNets : 10246
+[12/10 19:32:22     31s] 	HInsts : 25
+[12/10 19:32:22     31s] 	HTerms : 1789
+[12/10 19:32:22     31s] Building hierarchical netlist for Cell mcu_core_top ...
+[12/10 19:32:22     31s] ***** UseNewTieNetMode *****.
+[12/10 19:32:22     31s] *** Netlist is unique.
+[12/10 19:32:22     31s] ** info: there are 1036 modules.
+[12/10 19:32:22     31s] ** info: there are 7790 stdCell insts.
+[12/10 19:32:22     31s] ** info: there are 7790 stdCell insts with at least one signal pin.
+[12/10 19:32:22     31s] 
+[12/10 19:32:22     31s] *** Memory Usage v#1 (Current mem = 2283.328M, initial mem = 642.340M) ***
+[12/10 19:32:22     31s] Set Default Input Pin Transition as 0.1 ps.
+[12/10 19:32:22     31s] Set Shrink Factor to 0.90000
+[12/10 19:32:22     32s] Loading preference file /home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/gui.pref.tcl ...
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'DisplayBusGuideAsLine' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Solution.
+[12/10 19:32:22     32s] **WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+[12/10 19:32:22     32s] To increase the message display limit, refer to the product command reference manual.
+[12/10 19:32:22     32s] **WARN: (IMPSYC-6134):	Setting analysis mode to hold does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-early' option to report hold timing reports.
+[12/10 19:32:22     32s] **WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+[12/10 19:32:22     32s] #WARNING (NRIF-90) Option setNanoRouteMode -route_bottom_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[12/10 19:32:22     32s] #WARNING (NRIF-91) Option setNanoRouteMode -route_top_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[12/10 19:32:22     32s] **WARN: (IMPSP-504):	"set_place_mode" cannot be used in timer mode.
+[12/10 19:32:22     32s] addRing command will ignore shorts while creating rings.
+[12/10 19:32:22     32s] addRing command will disallow rings to go over rows.
+[12/10 19:32:22     32s] addRing command will consider rows while creating rings.
+[12/10 19:32:22     32s] The ring targets are set to core/block ring wires.
+[12/10 19:32:22     32s] **WARN: (IMPSP-5121):	Failed to run 'read_design' because cell 'TIELO' is not a standard cell. Cannot use as a filler. Check the filler cell type in the LEF. Filler cells need to be CLASS CORE.
+[12/10 19:32:22     32s] **WARN: (IMPSP-5121):	Failed to run 'read_design' because cell 'TIEHI' is not a standard cell. Cannot use as a filler. Check the filler cell type in the LEF. Filler cells need to be CLASS CORE.
+[12/10 19:32:22     32s] **ERROR: (IMPSP-5234):	No valid tie-cell name given in this string 'TIELO TIEHI'.
+
+[12/10 19:32:22     32s] Usage: set_tie_hi_lo_mode [-help] [-reset] [-cell {{tieCellList1} {tieCellList2} ...}] [-createHierPort {true|false}]
+[12/10 19:32:22     32s]                           [-honorDontTouch {true|false}] [-honorDontUse {true|false}] [-maxDistance <dist-in-microns>]
+[12/10 19:32:22     32s]                           [-maxFanout <nr-pins>] [-modulePrevention {true|false}] [-prefix <tie-prefix>] [-reportHierPort {true|false}]
+[12/10 19:32:22     32s] 
+[12/10 19:32:22     32s] **ERROR: (IMPTCM-10):	Failed to set value for option "-cell".
+addStripe will allow jog to connect padcore ring and block ring.
+[12/10 19:32:22     32s] 
+[12/10 19:32:22     32s] Stripes will not extend to closest target.
+[12/10 19:32:22     32s] When breaking rings, the power planner will consider the existence of blocks.
+[12/10 19:32:22     32s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[12/10 19:32:22     32s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[12/10 19:32:22     32s] Stripes will not be created over regions without power planning wires.
+[12/10 19:32:22     32s] Offset for stripe breaking is set to 0.
+[12/10 19:32:22     32s] Stripes will stop at the boundary of the specified area.
+[12/10 19:32:22     32s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[12/10 19:32:22     32s] **WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMaxRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -topRoutingLayer' instead.
+[12/10 19:32:22     32s] **WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMinRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -bottomRoutingLayer' instead.
+[12/10 19:32:22     32s] **ERROR: (IMPFP-10172):	Cannot find topCell's floorplan data.
+Extraction setup Delayed 
+[12/10 19:32:23     32s] Ending "SetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1881.9M, current mem=1602.2M)
+[12/10 19:32:23     32s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/10 19:32:23     32s] Summary for sequential cells identification: 
+[12/10 19:32:23     32s]   Identified SBFF number: 104
+[12/10 19:32:23     32s]   Identified MBFF number: 16
+[12/10 19:32:23     32s]   Identified SB Latch number: 0
+[12/10 19:32:23     32s]   Identified MB Latch number: 0
+[12/10 19:32:23     32s]   Not identified SBFF number: 16
+[12/10 19:32:23     32s]   Not identified MBFF number: 0
+[12/10 19:32:23     32s]   Not identified SB Latch number: 0
+[12/10 19:32:23     32s]   Not identified MB Latch number: 0
+[12/10 19:32:23     32s]   Number of sequential cells which are not FFs: 32
+[12/10 19:32:23     32s] Total number of combinational cells: 314
+[12/10 19:32:23     32s] Total number of sequential cells: 168
+[12/10 19:32:23     32s] Total number of tristate cells: 10
+[12/10 19:32:23     32s] Total number of level shifter cells: 0
+[12/10 19:32:23     32s] Total number of power gating cells: 0
+[12/10 19:32:23     32s] Total number of isolation cells: 0
+[12/10 19:32:23     32s] Total number of power switch cells: 0
+[12/10 19:32:23     32s] Total number of pulse generator cells: 0
+[12/10 19:32:23     32s] Total number of always on buffers: 0
+[12/10 19:32:23     32s] Total number of retention cells: 0
+[12/10 19:32:23     32s] Total number of physical cells: 0
+[12/10 19:32:23     32s] List of usable buffers: BUFX12 BUFX16 BUFX2 BUFX20 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX2 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/10 19:32:23     32s] Total number of usable buffers: 16
+[12/10 19:32:23     32s] List of unusable buffers:
+[12/10 19:32:23     32s] Total number of unusable buffers: 0
+[12/10 19:32:23     32s] List of usable inverters: CLKINVX1 CLKINVX12 CLKINVX16 CLKINVX2 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX12 INVX16 INVX2 INVX20 INVX3 INVX4 INVX6 INVXL INVX8
+[12/10 19:32:23     32s] Total number of usable inverters: 19
+[12/10 19:32:23     32s] List of unusable inverters:
+[12/10 19:32:23     32s] Total number of unusable inverters: 0
+[12/10 19:32:23     32s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X4 DLY4X1
+[12/10 19:32:23     32s] Total number of identified usable delay cells: 8
+[12/10 19:32:23     32s] List of identified unusable delay cells:
+[12/10 19:32:23     32s] Total number of identified unusable delay cells: 0
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Deleting Cell Server Begin ...
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Deleting Cell Server End ...
+[12/10 19:32:23     32s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1610.8M, current mem=1610.8M)
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/10 19:32:23     32s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/10 19:32:23     32s] Summary for sequential cells identification: 
+[12/10 19:32:23     32s]   Identified SBFF number: 104
+[12/10 19:32:23     32s]   Identified MBFF number: 16
+[12/10 19:32:23     32s]   Identified SB Latch number: 0
+[12/10 19:32:23     32s]   Identified MB Latch number: 0
+[12/10 19:32:23     32s]   Not identified SBFF number: 16
+[12/10 19:32:23     32s]   Not identified MBFF number: 0
+[12/10 19:32:23     32s]   Not identified SB Latch number: 0
+[12/10 19:32:23     32s]   Not identified MB Latch number: 0
+[12/10 19:32:23     32s]   Number of sequential cells which are not FFs: 32
+[12/10 19:32:23     32s]  Visiting view : FUNC_SS_WORST
+[12/10 19:32:23     32s]    : PowerDomain = none : Weighted F : unweighted  = 19.40 (1.000) with rcCorner = 0
+[12/10 19:32:23     32s]    : PowerDomain = none : Weighted F : unweighted  = 19.40 (1.000) with rcCorner = -1
+[12/10 19:32:23     32s]  Visiting view : FUNC_FF_BEST
+[12/10 19:32:23     32s]    : PowerDomain = none : Weighted F : unweighted  = 5.10 (1.000) with rcCorner = 1
+[12/10 19:32:23     32s]    : PowerDomain = none : Weighted F : unweighted  = 5.10 (1.000) with rcCorner = -1
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Deleting Cell Server Begin ...
+[12/10 19:32:23     32s] 
+[12/10 19:32:23     32s] TimeStamp Deleting Cell Server End ...
+[12/10 19:32:23     32s] #% Begin Load MMMC data post ... (date=12/10 19:32:23, mem=1611.7M)
+[12/10 19:32:23     32s] #% End Load MMMC data post ... (date=12/10 19:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1611.7M, current mem=1611.7M)
+[12/10 19:32:23     32s] #% Begin Load SymbolTable ... (date=12/10 19:32:23, mem=1611.7M)
+[12/10 19:32:23     32s] #% End Load SymbolTable ... (date=12/10 19:32:23, total cpu=0:00:00.1, real=0:00:00.0, peak res=1612.8M, current mem=1612.8M)
+[12/10 19:32:23     32s] Reading property file /home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.prop
+[12/10 19:32:23     32s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2231.5M) ***
+[12/10 19:32:23     32s] Set Default Input Pin Transition as 0.1 ps.
+[12/10 19:32:24     33s] eee: Design meta data file: /home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/extraction/extractionMetaData.gz doesn't exist
+[12/10 19:32:24     33s] Extraction setup Started 
+[12/10 19:32:24     33s] Summary of Active RC-Corners : 
+[12/10 19:32:24     33s]  
+[12/10 19:32:24     33s]  Analysis View: FUNC_SS_WORST
+[12/10 19:32:24     33s]     RC-Corner Name        : WORST
+[12/10 19:32:24     33s]     RC-Corner Index       : 0
+[12/10 19:32:24     33s]     RC-Corner Temperature : 125 Celsius
+[12/10 19:32:24     33s]     RC-Corner Cap Table   : ''
+[12/10 19:32:24     33s]     RC-Corner PostRoute Res Factor        : 1
+[12/10 19:32:24     33s]     RC-Corner PostRoute Cap Factor        : 1
+[12/10 19:32:24     33s]     RC-Corner PostRoute XCap Factor       : 1
+[12/10 19:32:24     33s]     RC-Corner Technology file: '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/libs/mmmc/BEST/gpdk045.tch'
+[12/10 19:32:24     33s]  
+[12/10 19:32:24     33s]  Analysis View: FUNC_FF_BEST
+[12/10 19:32:24     33s]     RC-Corner Name        : BEST
+[12/10 19:32:24     33s]     RC-Corner Index       : 1
+[12/10 19:32:24     33s]     RC-Corner Temperature : 0 Celsius
+[12/10 19:32:24     33s]     RC-Corner Cap Table   : ''
+[12/10 19:32:24     33s]     RC-Corner PostRoute Res Factor        : 1
+[12/10 19:32:24     33s]     RC-Corner PostRoute Cap Factor        : 1
+[12/10 19:32:24     33s]     RC-Corner PostRoute XCap Factor       : 1
+[12/10 19:32:24     33s]     RC-Corner Technology file: '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/libs/mmmc/BEST/gpdk045.tch'
+[12/10 19:32:24     33s] Technology file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/libs/mmmc/BEST/gpdk045.tch' associated with first view 'FUNC_SS_WORST' will be used as the primary corner for the multi-corner extraction.
+[12/10 19:32:24     33s] Restoring parasitic data from file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d' ...
+[12/10 19:32:24     33s] Opening parasitic data file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d' for reading (mem: 2231.469M)
+[12/10 19:32:24     33s] Opening parasitic data file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d' for content verification (mem: 2231.469M)
+[12/10 19:32:24     33s] Closing parasitic data file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d': 0 access done (mem: 2231.469M)
+[12/10 19:32:24     33s] Closing parasitic data file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d': 0 access done (mem: 2231.469M)
+[12/10 19:32:24     33s] **WARN: (IMPEXT-3298):	Parasitic database '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d' was created in 'postRoute' mode. The current mode of the tool is 'Quantus QRC'. Changing mode to make it similar to parasitic database.
+[12/10 19:32:24     33s] **WARN: (IMPEXT-7000):	The option '-effortLevel low' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Solution. To avoid this message, remove this option from your scripts.
+[12/10 19:32:24     33s] Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 2231.469M)
+[12/10 19:32:24     33s] Following multi-corner parasitics specified:
+[12/10 19:32:24     33s] 	/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d (rcdb)
+[12/10 19:32:24     33s] Opening parasitic data file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d' for reading (mem: 2231.469M)
+[12/10 19:32:24     33s] 		Cell mcu_core_top has rcdb /home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d specified
+[12/10 19:32:24     33s] Cell mcu_core_top, hinst 
+[12/10 19:32:24     33s] processing rcdb (/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d) for hinst (top) of cell (mcu_core_top);
+[12/10 19:32:24     33s] Closing parasitic data file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mcu_core_top.rcdb.d': 0 access done (mem: 2231.469M)
+[12/10 19:32:24     33s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=2231.469M)
+[12/10 19:32:24     33s] Opening parasitic data file '/tmp/ssv_tmpdir_171766_WnTcQl/mcu_core_top_171766_4gRFBI.rcdb.d/mcu_core_top.rcdb.d' for reading (mem: 2231.469M)
+[12/10 19:32:24     33s] Closing parasitic data file '/tmp/ssv_tmpdir_171766_WnTcQl/mcu_core_top_171766_4gRFBI.rcdb.d/mcu_core_top.rcdb.d': 0 access done (mem: 2239.469M)
+[12/10 19:32:24     33s] Lumped Parasitic Loading Completed (total cpu=0:00:00.1, real=0:00:00.0, current mem=2239.469M)
+[12/10 19:32:24     33s] Done read_parasitics... (cpu: 0:00:00.2 real: 0:00:00.0 mem: 2239.469M)
+[12/10 19:32:24     33s] #% Begin Loading timing constraints ... (date=12/10 19:32:24, mem=1628.4M)
+[12/10 19:32:24     33s] Reading timing constraints file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mmmc/modes/FUNC/FUNC.sdc' ...
+[12/10 19:32:24     33s] Current (total cpu=0:00:33.8, real=0:01:10, peak res=1991.7M, current mem=1991.7M)
+[12/10 19:32:24     33s] INFO (CTE): Constraints read successfully.
+[12/10 19:32:24     33s] Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2003.7M, current mem=2003.7M)
+[12/10 19:32:24     33s] Current (total cpu=0:00:33.9, real=0:01:10, peak res=2003.7M, current mem=2003.7M)
+[12/10 19:32:24     33s] Reading latency file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mmmc/views/FUNC_SS_WORST/latency.sdc' ...
+[12/10 19:32:24     33s] Reading latency file '/home/hah013/PROJ4/V6/TOP/5_PNR/RouteDesign.dat/mmmc/views/FUNC_FF_BEST/latency.sdc' ...
+[12/10 19:32:24     33s] #% End Loading timing constraints ... (date=12/10 19:32:24, total cpu=0:00:00.5, real=0:00:00.0, peak res=2021.0M, current mem=2021.0M)
+[12/10 19:32:24     33s] #% Begin Load power constraints ... (date=12/10 19:32:24, mem=2021.1M)
+[12/10 19:32:24     33s] #% End Load power constraints ... (date=12/10 19:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=2021.8M, current mem=2021.8M)
+[12/10 19:32:24     34s] #% Begin load AAE data ... (date=12/10 19:32:24, mem=2021.9M)
+[12/10 19:32:25     34s] AAE DB initialization (MEM=2710.57 CPU=0:00:00.0 REAL=0:00:00.0) 
+[12/10 19:32:25     34s] #% End load AAE data ... (date=12/10 19:32:25, total cpu=0:00:00.5, real=0:00:01.0, peak res=2028.3M, current mem=2028.3M)
+[12/10 19:32:25     34s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+[12/10 19:32:25     34s] timing_enable_separate_device_slew_effect_sensitivities
+[12/10 19:32:25     34s] Ending "read_design" (total cpu=0:00:06.1, real=0:00:06.0, peak res=2029.6M, current mem=1873.5M)
+[12/10 19:32:25     35s] Loading  (mcu_core_top)
+[12/10 19:32:25     35s] Traverse HInst (mcu_core_top)
+[12/10 19:33:11     43s] <CMD> check_timing 
+[12/10 19:33:12     43s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[12/10 19:33:12     43s] #################################################################################
+[12/10 19:33:12     43s] # Design Name: mcu_core_top
+[12/10 19:33:12     43s] # Design Mode: 65nm
+[12/10 19:33:12     43s] # Analysis Mode: MMMC Non-OCV 
+[12/10 19:33:12     43s] # Parasitics Mode: SPEF/RCDB 
+[12/10 19:33:12     43s] # Signoff Settings: SI Off 
+[12/10 19:33:12     43s] #################################################################################
+[12/10 19:33:12     43s] Topological Sorting (REAL = 0:00:00.0, MEM = 2330.3M, InitMEM = 2330.3M)
+[12/10 19:33:12     43s] Start delay calculation (fullDC) (1 T). (MEM=2339.85)
+[12/10 19:33:12     43s] *** Calculating scaling factor for FF_Min_1p10v_0c libraries using the default operating condition of each library.
+[12/10 19:33:12     43s] Start AAE Lib Loading. (MEM=2339.85)
+[12/10 19:33:12     43s] End AAE Lib Loading. (MEM=2567.93 CPU=0:00:00.0 Real=0:00:00.0)
+[12/10 19:33:12     43s] End AAE Lib Interpolated Model. (MEM=2567.93 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[12/10 19:33:12     43s] Opening parasitic data file '/tmp/ssv_tmpdir_171766_WnTcQl/mcu_core_top_171766_4gRFBI.rcdb.d/mcu_core_top.rcdb.d' for reading (mem: 2617.543M)
+[12/10 19:33:12     43s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 2619.5M)
+[12/10 19:33:12     44s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 2606.1M)
+[12/10 19:33:12     44s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 2615.6M)
+[12/10 19:33:14     45s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 2832.4M)
+[12/10 19:33:15     46s] End Timing Check Calculation. (CPU Time=0:00:00.1, Real Time=0:00:00.0)
+[12/10 19:33:15     46s] End Timing Check Calculation. (CPU Time=0:00:00.1, Real Time=0:00:00.0)
+[12/10 19:33:15     46s] End delay calculation. (MEM=2879.49 CPU=0:00:02.4 REAL=0:00:03.0)
+[12/10 19:33:15     46s] End delay calculation (fullDC). (MEM=2871.49 CPU=0:00:02.8 REAL=0:00:03.0)
+[12/10 19:33:15     47s] *** CDM Built up (cpu=0:00:03.8  real=0:00:03.0  mem= 2871.5M) ***
+[12/10 19:33:30     49s] <CMD> report_annotated_parasitics
+[12/10 19:33:30     49s] ####################################################################
+[12/10 19:33:30     49s] # report_annotated_parasitics: Thu Dec 10 19:33:30 2026
+[12/10 19:33:30     49s] #   view: FUNC_FF_BEST
+[12/10 19:33:30     49s] #   -list_not_annotated
+[12/10 19:33:30     49s] ####################################################################
+[12/10 19:33:30     49s] #
+[12/10 19:33:30     49s] # list syntax: type: net_name [nrCap Cap nrXCap XCap nrRes Res]
+[12/10 19:33:30     49s] # unit: pF, Ohm
+[12/10 19:33:31     49s] 
+[12/10 19:33:31     49s] # Summary of Annotated Parasitics:
+[12/10 19:33:31     49s] +------------------------------------------------------------------------------+
+[12/10 19:33:31     49s] |    Net Type         |    Count   |   Annotated (%)     | Not Annotated (%)   |
+[12/10 19:33:31     49s] +---------------------+------------+---------------------+---------------------+
+[12/10 19:33:31     49s] | total               |       8623 |       7927 91.93%   |        696  8.07%   |
+[12/10 19:33:31     49s] +---------------------+------------+---------------------+---------------------+
+[12/10 19:33:31     49s] | 0-term:floating (*) |        670 |          0  0.00%   |        670 100.00%   |
+[12/10 19:33:31     49s] | 1-term:no load      |         26 |          0  0.00%   |         26 100.00%   |
+[12/10 19:33:31     49s] | real net (complete) |       7927 |       7927 100.00%   |          0  0.00%   |
+[12/10 19:33:31     49s] | real net (broken)   |          0 |          0  0.00%   |          0  0.00%   |
+[12/10 19:33:31     49s] | zero capacitance net|          0 |          0  0.00%   |          0  0.00%   |
+[12/10 19:33:31     49s] +------------------------------------------------------------------------------+
+[12/10 19:33:31     49s] Note for Net Types marked "(*)":  Such nets are never timed, but reported here for informational purpose.
+[12/10 19:33:31     49s] 
+[12/10 19:33:31     49s] +-----------------------------------------------------------------+
+[12/10 19:33:31     49s] | Annotated |    Res (KOhm)   |    Cap (pF)     |    XCap (pF)    |
+[12/10 19:33:31     49s] +-----------+-----------------+-----------------+-----------------+
+[12/10 19:33:31     49s] | Count     |        149404   |        150340   |             0   |
+[12/10 19:33:31     49s] | Value     |      865.6633   |       14.2205   |        0.0000   |
+[12/10 19:33:31     49s] +-----------------------------------------------------------------+
+[12/10 19:34:31     60s] <CMD> report_analysis_coverage 
+[12/10 19:38:25    100s] <CMD> report_timing -late -max_paths 1
+[12/10 19:39:43    113s] <CMD> report_timing -late -max_paths 1 -to [get_pins -hier *u_icg/E]
+[12/10 19:40:26    120s] <CMD> report_timing -early -max_paths 1
+[12/10 19:41:44    134s] 
+[12/10 19:41:44    134s] Usage: get_pins [-help] [-filter <expr>] [-hierarchical] [-hsc <char>] [-leaf] [-nocase] [-quiet] [-regexp] [ <patterns> | -of_objects <object_list> ]
+[12/10 19:41:44    134s] 
+[12/10 19:41:44    134s] **ERROR: (IMPTCM-48):	"0_0/D" is not a legal option for command "get_pins". Either the current option or an option prior to it is not specified correctly.
+
+[12/10 19:42:13    138s] <CMD> report_timing -early -max_paths 1 -to [get_pins -hier *r_ram_reg_0_0/D] -path_type full_clock
+[12/10 19:42:32    142s] <CMD> write_sdf -view FUNC_SS_WORST mcu_core_top_post_wst.sdf
+[12/10 19:42:32    142s] *Info: outputing delay to SDF file "mcu_core_top_post_wst.sdf".
+[12/10 19:42:32    142s] **WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_delay_calc'. This setting is recommended for generating SDF for functional  simulation applications.
+[12/10 19:42:37    143s] <CMD> write_sdf -view FUNC_FF_BEST mcu_core_top_post_bst.sdf
+[12/10 19:42:37    143s] *Info: outputing delay to SDF file "mcu_core_top_post_bst.sdf".
+[12/10 19:42:37    143s] **WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_delay_calc'. This setting is recommended for generating SDF for functional  simulation applications.
+[12/10 19:43:18    150s] <CMD> exit
+[12/10 19:43:18    150s] 
+[12/10 19:43:18    150s] *** Memory Usage v#1 (Current mem = 2807.887M, initial mem = 642.340M) ***
+[12/10 19:43:18    150s] 
+[12/10 19:43:18    150s] *** Summary of all messages that are not suppressed in this session:
+[12/10 19:43:18    150s] Severity  ID               Count  Summary                                  
+[12/10 19:43:18    150s] ERROR     IMPFP-10172          1  Cannot find topCell's floorplan data.    
+[12/10 19:43:18    150s] WARNING   IMPEXT-3298          1  Parasitic database '%s' was created in '...
+[12/10 19:43:18    150s] WARNING   IMPEXT-7000          1  The option '%s %s' for setExtractRCMode ...
+[12/10 19:43:18    150s] WARNING   UI-638               2  The %s to the command '%s' %s ignored si...
+[12/10 19:43:18    150s] WARNING   UI-156             122  preference name '%s' is not supported in...
+[12/10 19:43:18    150s] WARNING   IMPSYC-6134          1  Setting analysis mode to %s does not hav...
+[12/10 19:43:18    150s] WARNING   IMPSP-5121           2  Failed to run '%s' because cell '%s' is ...
+[12/10 19:43:18    150s] ERROR     IMPSP-5234           1  No valid tie-cell name given in this str...
+[12/10 19:43:18    150s] WARNING   IMPSP-504            1  "%s" cannot be used in timer mode.       
+[12/10 19:43:18    150s] WARNING   NRIF-90              1  Option setNanoRouteMode -route_bottom_ro...
+[12/10 19:43:18    150s] WARNING   NRIF-91              1  Option setNanoRouteMode -route_top_routi...
+[12/10 19:43:18    150s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/10 19:43:18    150s] ERROR     IMPTCM-10            1  Failed to set value for option "%s".     
+[12/10 19:43:18    150s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[12/10 19:43:18    150s] ERROR     IMPTCM-48            1  "%s" is not a legal option for command "...
+[12/10 19:43:18    150s] WARNING   IMPPSP-1003          2  Found use of '%s'. This will continue to...
+[12/10 19:43:18    150s] WARNING   SDF-808              2  The software is currently operating in a...
+[12/10 19:43:18    150s] WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+[12/10 19:43:18    150s] *** Message Summary: 158 warning(s), 4 error(s)
+[12/10 19:43:18    150s] 
+[12/10 19:43:18    150s] --- Ending "Tempus Timing Solution" (totcpu=0:02:31, real=0:12:04, mem=2807.9M) ---

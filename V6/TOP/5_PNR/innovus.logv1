@@ -1,0 +1,564 @@
+[12/09 06:14:44      0s] 
+[12/09 06:14:44      0s] Cadence Innovus(TM) Implementation System.
+[12/09 06:14:44      0s] Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/09 06:14:44      0s] 
+[12/09 06:14:44      0s] Version:	v22.17-s086_1, built Tue Sep 24 10:51:50 PDT 2024
+[12/09 06:14:44      0s] Options:	
+[12/09 06:14:44      0s] Date:		Wed Dec  9 06:14:44 2026
+[12/09 06:14:44      0s] Host:		kopo-seongnam (x86_64 w/Linux 3.10.0-1160.el7.x86_64) (20cores*80cpus*Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz 28160KB)
+[12/09 06:14:44      0s] OS:		CentOS Linux 7 (Core)
+[12/09 06:14:44      0s] 
+[12/09 06:14:44      0s] License:
+[12/09 06:14:44      0s] 		[06:14:44.158617] Configured Lic search path (22.01-s003): 5280@localhost
+
+[12/09 06:14:44      0s] 		invs	Innovus Implementation System	22.1	Denied
+[12/09 06:14:44      0s] 		invsb	Innovus Implementation System Basic	22.1	checkout succeeded
+[12/09 06:14:44      0s] 		4 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[12/09 06:15:05     20s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v22.17-s086_1 (64bit) 09/24/2024 10:51 (Linux 3.10.0-693.el7.x86_64)
+[12/09 06:15:08     23s] @(#)CDS: NanoRoute 22.17-s086_1 NR240905-1647/22_17-UB (database version 18.20.629) {superthreading v2.20}
+[12/09 06:15:08     23s] @(#)CDS: AAE 22.17-s013 (64bit) 09/24/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/09 06:15:08     23s] @(#)CDS: CTE 22.17-s017_1 () Sep 12 2024 04:53:54 ( )
+[12/09 06:15:08     23s] @(#)CDS: SYNTECH 22.17-s006_1 () Aug 12 2024 03:52:27 ( )
+[12/09 06:15:08     23s] @(#)CDS: CPE v22.17-s051
+[12/09 06:15:08     23s] @(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+[12/09 06:15:08     23s] @(#)CDS: OA 22.60-p095 Wed Apr 17 03:30:14 2024
+[12/09 06:15:08     23s] @(#)CDS: SGN 22.20-d001 (02-Jan-2023) (64 bit executable, TkQt5.9.1)
+[12/09 06:15:08     23s] @(#)CDS: RCDB 11.15.0
+[12/09 06:15:08     23s] @(#)CDS: STYLUS 22.15-s003_1 (04/04/2024 05:58 PDT)
+[12/09 06:15:08     23s] @(#)CDS: IntegrityPlanner-22.17-15746 (22.17) (2024-07-03 11:16:10+0800)
+[12/09 06:15:08     23s] Create and set the environment variable TMPDIR to /home/hah013/PROJ4/V6/TOP/5_PNR/innovus_temp_310575_ade25111-1293-42af-afb5-7549b5a8df80_kopo-seongnam_hah013_3Dhfcf.
+
+[12/09 06:15:08     23s] Change the soft stacksize limit to 0.2%RAM (770 mbytes). Set global soft_stack_size_limit to change the value.
+[12/09 06:15:10     25s] 
+[12/09 06:15:10     25s] **INFO:  MMMC transition support version v31-84 
+[12/09 06:15:10     25s] 
+[12/09 06:15:10     25s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[12/09 06:15:10     25s] <CMD> suppressMessage ENCEXT-2799
+[12/09 06:15:10     25s] <CMD> win
+[12/09 06:15:11     25s] <CMD> set enc_check_rename_command_name 1
+[12/09 06:16:07     28s] <CMD> restoreDesign InitDesign.dat/
+[12/09 06:16:07     28s] #% Begin load design ... (date=12/09 06:16:07, mem=1276.7M)
+[12/09 06:16:07     28s] Set Default Input Pin Transition as 0.1 ps.
+[12/09 06:16:07     28s] Loading design 'mcu_core_top' saved by 'Innovus' '22.17-s086_1' on 'Wed Dec 9 04:54:58 2026'.
+[12/09 06:16:07     28s] % Begin Load MMMC data ... (date=12/09 06:16:07, mem=1278.4M)
+[12/09 06:16:07     28s] % End Load MMMC data ... (date=12/09 06:16:07, total cpu=0:00:00.0, real=0:00:00.0, peak res=1279.6M, current mem=1279.6M)
+[12/09 06:16:07     28s] 
+[12/09 06:16:07     28s] Loading LEF file /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/lef/gsclib045_tech.lef ...
+[12/09 06:16:07     28s] Set DBUPerIGU to M2 pitch 400.
+[12/09 06:16:07     28s] 
+[12/09 06:16:07     28s] Loading LEF file /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/lef/gsclib045_macro.lef ...
+[12/09 06:16:07     28s] 
+[12/09 06:16:07     28s] Loading LEF file /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/lef/gsclib045_multibitsDFF.lef ...
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF2RX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF2RX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF2X1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF2X2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF4RX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF4RX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF4X1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'DFF4X2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SDFF2RX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SDFF2RX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SDFF4RX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SDFF4RX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SPDFF2RX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SPDFF2RX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SPDFF4RX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-58):	MACRO 'SPDFF4RX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-58' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-61):	16 duplicated MACRO definitions have been found in the LEF file(s). Their content except DENSITY and PIN ANTENNA* data, and certain properties, have been ignored.
+[12/09 06:16:07     28s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[12/09 06:16:07     28s] Type 'man IMPLF-61' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-200):	Pin 'VDD' in macro 'SDFF4RX2' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/09 06:16:07     28s] Type 'man IMPLF-200' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-200):	Pin 'VSS' in macro 'SDFF4RX2' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/09 06:16:07     28s] Type 'man IMPLF-200' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-200):	Pin 'VDD' in macro 'SDFF4RX1' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/09 06:16:07     28s] Type 'man IMPLF-200' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-200):	Pin 'VSS' in macro 'SDFF4RX1' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/09 06:16:07     28s] Type 'man IMPLF-200' for more detail.
+[12/09 06:16:07     28s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/09 06:16:07     28s] Type 'man IMPLF-200' for more detail.
+[12/09 06:16:07     28s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[12/09 06:16:07     28s] Loading view definition file from /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/viewDefinition.tcl
+[12/09 06:16:07     28s] Reading SS_Max_0p90v_125c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[12/09 06:16:08     29s] Read 489 cells in library 'slow_vdd1v0' 
+[12/09 06:16:08     29s] Reading SS_Max_0p90v_125c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib' ...
+[12/09 06:16:08     29s] **WARN: (TECHLIB-459):	Appending library 'slow_vdd1v0' to the previously read library of the same name and nominal PVT. Cell definitions from the previously read library will not be overridden. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:08     29s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:09     30s] Read 16 cells in library 'slow_vdd1v0' 
+[12/09 06:16:09     30s] Reading FF_Min_1p10v_0c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+[12/09 06:16:09     30s] Message <TECHLIB-302> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+[12/09 06:16:09     30s] Read 489 cells in library 'fast_vdd1v0' 
+[12/09 06:16:09     30s] Reading FF_Min_1p10v_0c timing library '/GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_multibitsDFF.lib' ...
+[12/09 06:16:09     30s] **WARN: (TECHLIB-459):	Appending library 'fast_vdd1v0' to the previously read library of the same name and nominal PVT. Cell definitions from the previously read library will not be overridden. (File /GPDK045/digital/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_multibitsDFF.lib)
+[12/09 06:16:09     30s] Read 16 cells in library 'fast_vdd1v0' 
+[12/09 06:16:09     30s] Ending "PreSetAnalysisView" (total cpu=0:00:01.9, real=0:00:02.0, peak res=1351.0M, current mem=1299.2M)
+[12/09 06:16:09     30s] *** End library_loading (cpu=0.03min, real=0.03min, mem=18.5M, fe_cpu=0.51min, fe_real=1.42min, fe_mem=1632.5M) ***
+[12/09 06:16:09     30s] % Begin Load netlist data ... (date=12/09 06:16:09, mem=1299.2M)
+[12/09 06:16:09     30s] *** Begin netlist parsing (mem=1632.5M) ***
+[12/09 06:16:09     30s] Pin 'VDD' of cell 'SDFF4RX2' is declared as power/ground in timing library but as signal in LEF.  Treat it as power/ground.
+[12/09 06:16:09     30s] Pin 'VSS' of cell 'SDFF4RX2' is declared as power/ground in timing library but as signal in LEF.  Treat it as power/ground.
+[12/09 06:16:09     30s] Pin 'VDD' of cell 'SDFF4RX1' is declared as power/ground in timing library but as signal in LEF.  Treat it as power/ground.
+[12/09 06:16:09     30s] Pin 'VSS' of cell 'SDFF4RX1' is declared as power/ground in timing library but as signal in LEF.  Treat it as power/ground.
+[12/09 06:16:09     30s] Created 505 new cells from 2 timing libraries.
+[12/09 06:16:09     30s] Reading netlist ...
+[12/09 06:16:09     30s] Backslashed names will retain backslash and a trailing blank character.
+[12/09 06:16:09     30s] Reading verilogBinary netlist '/home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/mcu_core_top.v.bin'
+[12/09 06:16:09     30s] 
+[12/09 06:16:09     30s] *** Memory Usage v#1 (Current mem = 1640.496M, initial mem = 654.371M) ***
+[12/09 06:16:09     30s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1640.5M) ***
+[12/09 06:16:09     30s] % End Load netlist data ... (date=12/09 06:16:09, total cpu=0:00:00.0, real=0:00:00.0, peak res=1310.8M, current mem=1310.8M)
+[12/09 06:16:09     30s] Set top cell to mcu_core_top.
+[12/09 06:16:10     31s] Hooked 1010 DB cells to tlib cells.
+[12/09 06:16:10     31s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:01.0, peak res=1330.6M, current mem=1330.6M)
+[12/09 06:16:10     31s] Starting recursive module instantiation check.
+[12/09 06:16:10     31s] No recursion found.
+[12/09 06:16:10     31s] Building hierarchical netlist for Cell mcu_core_top ...
+[12/09 06:16:10     31s] ***** UseNewTieNetMode *****.
+[12/09 06:16:10     31s] *** Netlist is unique.
+[12/09 06:16:10     31s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
+[12/09 06:16:10     31s] ** info: there are 1114 modules.
+[12/09 06:16:10     31s] ** info: there are 6898 stdCell insts.
+[12/09 06:16:10     31s] ** info: there are 6898 stdCell insts with at least one signal pin.
+[12/09 06:16:10     31s] 
+[12/09 06:16:10     31s] *** Memory Usage v#1 (Current mem = 1697.922M, initial mem = 654.371M) ***
+[12/09 06:16:10     31s] *info: set bottom ioPad orient R0
+[12/09 06:16:10     31s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 06:16:10     31s] Type 'man IMPFP-3961' for more detail.
+[12/09 06:16:10     31s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 06:16:10     31s] Type 'man IMPFP-3961' for more detail.
+[12/09 06:16:10     31s] Start create_tracks
+[12/09 06:16:10     31s] Set Shrink Factor to 0.90000
+[12/09 06:16:10     31s] Loading preference file /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/gui.pref.tcl ...
+[12/09 06:16:10     31s] **WARN: (IMPOPT-3602):	The specified path group name reg2cgate is not defined.
+[12/09 06:16:10     31s] Type 'man IMPOPT-3602' for more detail.
+[12/09 06:16:10     31s] Effort level <high> specified for reg2cgate path_group
+[12/09 06:16:10     31s] Slack adjustment of -0 applied on reg2cgate path_group
+[12/09 06:16:10     31s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[12/09 06:16:10     31s] Type 'man IMPOPT-3602' for more detail.
+[12/09 06:16:10     31s] Effort level <high> specified for reg2reg path_group
+[12/09 06:16:10     31s] Slack adjustment of -0 applied on reg2reg path_group
+[12/09 06:16:10     31s] Slack adjustment of -0 applied on <default> path group
+[12/09 06:16:10     31s] Change floorplan default-technical-site to 'CoreSite'.
+[12/09 06:16:11     31s] Extraction setup Delayed 
+[12/09 06:16:11     31s] *Info: initialize multi-corner CTS.
+[12/09 06:16:11     32s] Ending "SetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1608.1M, current mem=1360.8M)
+[12/09 06:16:11     32s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/09 06:16:11     32s] Summary for sequential cells identification: 
+[12/09 06:16:11     32s]   Identified SBFF number: 104
+[12/09 06:16:11     32s]   Identified MBFF number: 16
+[12/09 06:16:11     32s]   Identified SB Latch number: 0
+[12/09 06:16:11     32s]   Identified MB Latch number: 0
+[12/09 06:16:11     32s]   Not identified SBFF number: 16
+[12/09 06:16:11     32s]   Not identified MBFF number: 0
+[12/09 06:16:11     32s]   Not identified SB Latch number: 0
+[12/09 06:16:11     32s]   Not identified MB Latch number: 0
+[12/09 06:16:11     32s]   Number of sequential cells which are not FFs: 32
+[12/09 06:16:11     32s] Total number of combinational cells: 318
+[12/09 06:16:11     32s] Total number of sequential cells: 168
+[12/09 06:16:11     32s] Total number of tristate cells: 10
+[12/09 06:16:11     32s] Total number of level shifter cells: 0
+[12/09 06:16:11     32s] Total number of power gating cells: 0
+[12/09 06:16:11     32s] Total number of isolation cells: 0
+[12/09 06:16:11     32s] Total number of power switch cells: 0
+[12/09 06:16:11     32s] Total number of pulse generator cells: 0
+[12/09 06:16:11     32s] Total number of always on buffers: 0
+[12/09 06:16:11     32s] Total number of retention cells: 0
+[12/09 06:16:11     32s] Total number of physical cells: 9
+[12/09 06:16:11     32s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/09 06:16:11     32s] Total number of usable buffers: 16
+[12/09 06:16:11     32s] List of unusable buffers:
+[12/09 06:16:11     32s] Total number of unusable buffers: 0
+[12/09 06:16:11     32s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[12/09 06:16:11     32s] Total number of usable inverters: 19
+[12/09 06:16:11     32s] List of unusable inverters:
+[12/09 06:16:11     32s] Total number of unusable inverters: 0
+[12/09 06:16:11     32s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[12/09 06:16:11     32s] Total number of identified usable delay cells: 8
+[12/09 06:16:11     32s] List of identified unusable delay cells:
+[12/09 06:16:11     32s] Total number of identified unusable delay cells: 0
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Deleting Cell Server Begin ...
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Deleting Cell Server End ...
+[12/09 06:16:11     32s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1620.4M, current mem=1620.4M)
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/09 06:16:11     32s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/09 06:16:11     32s] Summary for sequential cells identification: 
+[12/09 06:16:11     32s]   Identified SBFF number: 104
+[12/09 06:16:11     32s]   Identified MBFF number: 16
+[12/09 06:16:11     32s]   Identified SB Latch number: 0
+[12/09 06:16:11     32s]   Identified MB Latch number: 0
+[12/09 06:16:11     32s]   Not identified SBFF number: 16
+[12/09 06:16:11     32s]   Not identified MBFF number: 0
+[12/09 06:16:11     32s]   Not identified SB Latch number: 0
+[12/09 06:16:11     32s]   Not identified MB Latch number: 0
+[12/09 06:16:11     32s]   Number of sequential cells which are not FFs: 32
+[12/09 06:16:11     32s]  Visiting view : FUNC_SS_WORST
+[12/09 06:16:11     32s]    : PowerDomain = none : Weighted F : unweighted  = 37.60 (1.000) with rcCorner = 0
+[12/09 06:16:11     32s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[12/09 06:16:11     32s]  Visiting view : FUNC_FF_BEST
+[12/09 06:16:11     32s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 1
+[12/09 06:16:11     32s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Deleting Cell Server Begin ...
+[12/09 06:16:11     32s] 
+[12/09 06:16:11     32s] TimeStamp Deleting Cell Server End ...
+[12/09 06:16:11     32s] Reading floorplan file - /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/mcu_core_top.fp.gz (mem = 1954.4M).
+[12/09 06:16:11     32s] % Begin Load floorplan data ... (date=12/09 06:16:11, mem=1622.1M)
+[12/09 06:16:11     32s] *info: reset 7723 existing net BottomPreferredLayer and AvoidDetour
+[12/09 06:16:11     32s] Deleting old partition specification.
+[12/09 06:16:11     32s] Set FPlanBox to (0 0 518000 516800)
+[12/09 06:16:11     32s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 06:16:11     32s] Type 'man IMPFP-3961' for more detail.
+[12/09 06:16:11     32s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/09 06:16:11     32s] Type 'man IMPFP-3961' for more detail.
+[12/09 06:16:11     32s] Start create_tracks
+[12/09 06:16:11     32s]  ... processed partition successfully.
+[12/09 06:16:11     32s] Reading binary special route file /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/mcu_core_top.fp.spr.gz (Created by Innovus v22.17-s086_1 on Wed Dec  9 04:54:57 2026, version: 1)
+[12/09 06:16:11     32s] Convert 0 swires and 0 svias from compressed groups
+[12/09 06:16:11     32s] 0 swires and 0 svias were compressed
+[12/09 06:16:11     32s] 0 swires and 0 svias were decompressed from small or sparse groups
+[12/09 06:16:11     32s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1623.1M, current mem=1623.1M)
+[12/09 06:16:11     32s] Extracting standard cell pins and blockage ...... 
+[12/09 06:16:11     32s] Pin and blockage extraction finished
+[12/09 06:16:11     32s] % End Load floorplan data ... (date=12/09 06:16:11, total cpu=0:00:00.1, real=0:00:00.0, peak res=1623.9M, current mem=1623.9M)
+[12/09 06:16:11     32s] Reading congestion map file /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/mcu_core_top.route.congmap.gz ...
+[12/09 06:16:11     32s] % Begin Load SymbolTable ... (date=12/09 06:16:11, mem=1624.1M)
+[12/09 06:16:11     32s] % End Load SymbolTable ... (date=12/09 06:16:11, total cpu=0:00:00.1, real=0:00:00.0, peak res=1625.2M, current mem=1625.2M)
+[12/09 06:16:11     32s] Loading place ...
+[12/09 06:16:11     32s] % Begin Load placement data ... (date=12/09 06:16:11, mem=1625.2M)
+[12/09 06:16:11     32s] Reading placement file - /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/mcu_core_top.place.gz.
+[12/09 06:16:11     32s] ** Reading stdCellPlacement_binary (Created by Innovus v22.17-s086_1 on Wed Dec  9 04:54:58 2026, version# 2) ...
+[12/09 06:16:11     32s] Read Views for adaptive view pruning ...
+[12/09 06:16:11     32s] Read 0 views from Binary DB for adaptive view pruning
+[12/09 06:16:11     32s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1954.4M) ***
+[12/09 06:16:11     32s] Total net length = 7.046e+00 (3.523e+00 3.523e+00) (ext = 0.000e+00)
+[12/09 06:16:11     32s] % End Load placement data ... (date=12/09 06:16:11, total cpu=0:00:00.0, real=0:00:00.0, peak res=1625.3M, current mem=1625.3M)
+[12/09 06:16:11     32s] % Begin Load routing data ... (date=12/09 06:16:11, mem=1625.3M)
+[12/09 06:16:11     32s] Reading routing file - /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/mcu_core_top.route.gz.
+[12/09 06:16:11     32s] Reading Innovus routing data (Created by Innovus v22.17-s086_1 on Wed Dec  9 04:54:58 2026 Format: 20.1) ...
+[12/09 06:16:12     32s] *** Total 7063 nets are successfully restored.
+[12/09 06:16:12     32s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:01.0 mem=1952.4M) ***
+[12/09 06:16:12     32s] % End Load routing data ... (date=12/09 06:16:12, total cpu=0:00:00.1, real=0:00:01.0, peak res=1626.8M, current mem=1625.8M)
+[12/09 06:16:12     32s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[12/09 06:16:12     32s] Reading property file /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/mcu_core_top.prop
+[12/09 06:16:12     32s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1955.4M) ***
+[12/09 06:16:12     32s] Set Default Input Pin Transition as 0.1 ps.
+[12/09 06:16:12     33s] eee: Design meta data file: /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/extraction/extractionMetaData.gz doesn't exist
+[12/09 06:16:12     33s] Extraction setup Started 
+[12/09 06:16:12     33s] Initializing multi-corner RC extraction with 2 active RC Corners ...
+[12/09 06:16:12     33s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[12/09 06:16:12     33s] Type 'man IMPEXT-6202' for more detail.
+[12/09 06:16:12     33s] Reading Capacitance Table File /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/mmmc/cln28hpl_1p10m+alrdl_5x2yu2yz_typical.capTbl ...
+[12/09 06:16:12     33s] Cap table was created using Encounter 10.10-b056_1.
+[12/09 06:16:12     33s] Process name: cln28hpl_1p10m+alrdl_5x2yu2yz_typical.
+[12/09 06:16:12     33s] Set Shrink Factor to 0.90000
+[12/09 06:16:12     33s] Reading Capacitance Table File /home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/mmmc/cln28hpl_1p10m+alrdl_5x2yu2yz_typical.capTbl ...
+[12/09 06:16:12     33s] Cap table was created using Encounter 10.10-b056_1.
+[12/09 06:16:12     33s] Process name: cln28hpl_1p10m+alrdl_5x2yu2yz_typical.
+[12/09 06:16:12     33s] Set Shrink Factor to 0.90000
+[12/09 06:16:12     33s] Importing multi-corner RC tables ... 
+[12/09 06:16:12     33s] Summary of Active RC-Corners : 
+[12/09 06:16:12     33s]  
+[12/09 06:16:12     33s]  Analysis View: FUNC_SS_WORST
+[12/09 06:16:12     33s]     RC-Corner Name        : WORST
+[12/09 06:16:12     33s]     RC-Corner Index       : 0
+[12/09 06:16:12     33s]     RC-Corner Temperature : 125 Celsius
+[12/09 06:16:12     33s]     RC-Corner Cap Table   : '/home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/mmmc/cln28hpl_1p10m+alrdl_5x2yu2yz_typical.capTbl'
+[12/09 06:16:12     33s]     RC-Corner PreRoute Res Factor         : 1
+[12/09 06:16:12     33s]     RC-Corner PreRoute Cap Factor         : 1
+[12/09 06:16:12     33s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/09 06:16:12     33s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/09 06:16:12     33s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/09 06:16:12     33s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/09 06:16:12     33s]     RC-Corner Technology file: '/home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/mmmc/BEST/gpdk045.tch'
+[12/09 06:16:12     33s]  
+[12/09 06:16:12     33s]  Analysis View: FUNC_FF_BEST
+[12/09 06:16:12     33s]     RC-Corner Name        : BEST
+[12/09 06:16:12     33s]     RC-Corner Index       : 1
+[12/09 06:16:12     33s]     RC-Corner Temperature : 0 Celsius
+[12/09 06:16:12     33s]     RC-Corner Cap Table   : '/home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/mmmc/cln28hpl_1p10m+alrdl_5x2yu2yz_typical.capTbl'
+[12/09 06:16:12     33s]     RC-Corner PreRoute Res Factor         : 1
+[12/09 06:16:12     33s]     RC-Corner PreRoute Cap Factor         : 1
+[12/09 06:16:12     33s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/09 06:16:12     33s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/09 06:16:12     33s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/09 06:16:12     33s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/09 06:16:12     33s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/09 06:16:12     33s]     RC-Corner Technology file: '/home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/mmmc/BEST/gpdk045.tch'
+[12/09 06:16:12     33s] Technology file '/home/hah013/PROJ4/V6/TOP/5_PNR/InitDesign.dat/libs/mmmc/BEST/gpdk045.tch' associated with first view 'FUNC_SS_WORST' will be used as the primary corner for the multi-corner extraction.
+[12/09 06:16:12     33s] eee: RC Grid memory allocated = 38148 (17 X 17 X 11 X 12b)
+[12/09 06:16:12     33s] Updating RC Grid density data for preRoute extraction ...
+[12/09 06:16:12     33s] eee: pegSigSF=1.070000
+[12/09 06:16:12     33s] Initializing multi-corner capacitance tables ... 
+[12/09 06:16:12     33s] Initializing multi-corner resistance tables ...
+[12/09 06:16:12     33s] Creating RPSQ from WeeR and WRes ...
+[12/09 06:16:12     33s] Creating RPSQ from WeeR and WRes ...
+[12/09 06:16:12     33s] eee: Grid unit RC data computation started
+[12/09 06:16:12     33s] eee: Grid unit RC data computation completed
+[12/09 06:16:12     33s] eee: l=1 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=2 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=3 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=4 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=5 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=6 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=7 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=8 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=9 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=10 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] eee: l=11 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/09 06:16:12     33s] {RT WORST 0 11 11 {7 0} {10 0} 2}
+[12/09 06:16:12     33s] eee: LAM-FP: thresh=1 ; dimX=1363.157895 ; dimY=1360.000000 ; multX=1.000000 ; multY=1.000000 ; minP=380 ; fpMult=1.000000 ;
+[12/09 06:16:12     33s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 pModAss=50 wcR=0.772700 crit=0.000000 siPrev=0 newSi=0.000000 wHLS=1.931800 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[12/09 06:16:12     33s] eee: dbu = 2000, Design = [ll(0.000000, 0.000000) ur(259.000000, 258.400000)], Layers = [f(11) b(0)], Grid size = 17.100000 um, Grid Dim = (16 X 16)
+[12/09 06:16:12     33s] eee: Metal Layers Info:
+[12/09 06:16:12     33s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[12/09 06:16:12     33s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[12/09 06:16:12     33s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[12/09 06:16:12     33s] eee: |   Metal1 |   1 |   0.060 |   0.060 |   0.190 |  0.161 |   4.65 | H | 0 |  4 |
+[12/09 06:16:12     33s] eee: |   Metal2 |   2 |   0.080 |   0.070 |   0.200 |  0.161 |   4.53 | V | 0 |  4 |
+[12/09 06:16:12     33s] eee: |   Metal3 |   3 |   0.080 |   0.070 |   0.190 |  0.161 |   4.72 | H | 0 |  4 |
+[12/09 06:16:12     33s] eee: |   Metal4 |   4 |   0.080 |   0.070 |   0.200 |  0.159 |   4.53 | V | 0 |  4 |
+[12/09 06:16:12     33s] eee: |   Metal5 |   5 |   0.080 |   0.070 |   0.190 |  0.161 |   4.72 | H | 0 |  4 |
+[12/09 06:16:12     33s] eee: |   Metal6 |   6 |   0.080 |   0.070 |   0.200 |  0.158 |   4.53 | V | 0 |  4 |
+[12/09 06:16:12     33s] eee: |   Metal7 |   7 |   0.080 |   0.070 |   0.190 |  0.328 |   1.50 | H | 0 |  5 |
+[12/09 06:16:12     33s] eee: |   Metal8 |   8 |   0.080 |   0.070 |   0.200 |  0.351 |   1.36 | V | 0 |  5 |
+[12/09 06:16:12     33s] eee: |   Metal9 |   9 |   0.080 |   0.070 |   0.190 |  0.679 |   0.59 | H | 0 |  5 |
+[12/09 06:16:12     33s] eee: |  Metal10 |  10 |   0.220 |   0.200 |   0.500 |  0.370 |   0.21 | V | 0 |  4 |
+[12/09 06:16:12     33s] eee: |  Metal11 |  11 |   0.220 |   0.200 |   0.475 |  1.032 |   0.13 | H | 0 |  3 |
+[12/09 06:16:12     33s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[12/09 06:16:12     33s] eee: uC/uR for corner WORST, min-width/min-spacing, 30 perc over/under densities.
+[12/09 06:16:12     33s] eee: +-----------------------NDR Info-----------------------+
+[12/09 06:16:12     33s] eee: Number of NDR:: 2,  Number of Fake NDR:: 0
+[12/09 06:16:12     33s] eee: +----------------------------------------------------+
+[12/09 06:16:12     33s] eee: | NDR Name:: LEFSpecialRouteSpec  | Id:: 1  | isHard:: 0 
+[12/09 06:16:12     33s] eee: +----------------------------------------------------+
+[12/09 06:16:12     33s] eee: +----------------------------------------------------+
+[12/09 06:16:12     33s] eee: | NDR Name:: VLMDefaultSetup  | Id:: 2  | isHard:: 0 
+[12/09 06:16:12     33s] eee: +----------------------------------------------------+
+[12/09 06:16:12     33s] Start generating vias ..
+[12/09 06:16:12     33s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 inst_orient=1 via=610195162 routing_via=1 timing=1 sns=1 ppa_info=1
+[12/09 06:16:12     33s] #Skip building auto via since it is not turned on.
+[12/09 06:16:12     33s] Extracting standard cell pins and blockage ...... 
+[12/09 06:16:12     33s] Pin and blockage extraction finished
+[12/09 06:16:12     33s] Via generation completed.
+[12/09 06:16:12     33s] % Begin Load power constraints ... (date=12/09 06:16:12, mem=1642.8M)
+[12/09 06:16:12     33s] % End Load power constraints ... (date=12/09 06:16:12, total cpu=0:00:00.1, real=0:00:00.0, peak res=1642.9M, current mem=1642.9M)
+[12/09 06:16:12     33s] % Begin load AAE data ... (date=12/09 06:16:12, mem=1670.7M)
+[12/09 06:16:13     34s] AAE DB initialization (MEM=2035.92 CPU=0:00:00.0 REAL=0:00:00.0) 
+[12/09 06:16:13     34s] % End load AAE data ... (date=12/09 06:16:13, total cpu=0:00:00.6, real=0:00:01.0, peak res=1677.1M, current mem=1677.1M)
+[12/09 06:16:13     34s] 
+[12/09 06:16:13     34s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/09 06:16:13     34s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/09 06:16:13     34s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/09 06:16:13     34s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/09 06:16:13     34s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/09 06:16:13     34s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/09 06:16:13     34s] Summary for sequential cells identification: 
+[12/09 06:16:13     34s]   Identified SBFF number: 104
+[12/09 06:16:13     34s]   Identified MBFF number: 16
+[12/09 06:16:13     34s]   Identified SB Latch number: 0
+[12/09 06:16:13     34s]   Identified MB Latch number: 0
+[12/09 06:16:13     34s]   Not identified SBFF number: 16
+[12/09 06:16:13     34s]   Not identified MBFF number: 0
+[12/09 06:16:13     34s]   Not identified SB Latch number: 0
+[12/09 06:16:13     34s]   Not identified MB Latch number: 0
+[12/09 06:16:13     34s]   Number of sequential cells which are not FFs: 32
+[12/09 06:16:13     34s] Total number of combinational cells: 318
+[12/09 06:16:13     34s] Total number of sequential cells: 168
+[12/09 06:16:13     34s] Total number of tristate cells: 10
+[12/09 06:16:13     34s] Total number of level shifter cells: 0
+[12/09 06:16:13     34s] Total number of power gating cells: 0
+[12/09 06:16:13     34s] Total number of isolation cells: 0
+[12/09 06:16:13     34s] Total number of power switch cells: 0
+[12/09 06:16:13     34s] Total number of pulse generator cells: 0
+[12/09 06:16:13     34s] Total number of always on buffers: 0
+[12/09 06:16:13     34s] Total number of retention cells: 0
+[12/09 06:16:13     34s] Total number of physical cells: 9
+[12/09 06:16:13     34s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/09 06:16:13     34s] Total number of usable buffers: 16
+[12/09 06:16:13     34s] List of unusable buffers:
+[12/09 06:16:13     34s] Total number of unusable buffers: 0
+[12/09 06:16:13     34s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[12/09 06:16:13     34s] Total number of usable inverters: 19
+[12/09 06:16:13     34s] List of unusable inverters:
+[12/09 06:16:13     34s] Total number of unusable inverters: 0
+[12/09 06:16:13     34s] List of identified usable delay cells:
+[12/09 06:16:13     34s] Total number of identified usable delay cells: 0
+[12/09 06:16:13     34s] List of identified unusable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[12/09 06:16:13     34s] Total number of identified unusable delay cells: 8
+[12/09 06:16:13     34s] 
+[12/09 06:16:13     34s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[12/09 06:16:13     34s] All delay cells are dont_use. Buffers will be used to fix hold violations.
+[12/09 06:16:13     34s] 
+[12/09 06:16:13     34s] TimeStamp Deleting Cell Server Begin ...
+[12/09 06:16:13     34s] 
+[12/09 06:16:13     34s] TimeStamp Deleting Cell Server End ...
+[12/09 06:16:13     34s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+[12/09 06:16:13     34s] timing_enable_separate_device_slew_effect_sensitivities
+[12/09 06:16:13     34s] #% End load design ... (date=12/09 06:16:13, total cpu=0:00:06.2, real=0:00:06.0, peak res=1701.2M, current mem=1677.4M)
+[12/09 06:16:13     34s] 
+[12/09 06:16:13     34s] *** Summary of all messages that are not suppressed in this session:
+[12/09 06:16:13     34s] Severity  ID               Count  Summary                                  
+[12/09 06:16:13     34s] WARNING   IMPLF-58            16  MACRO '%s' has been found in the databas...
+[12/09 06:16:13     34s] WARNING   IMPLF-61             1  %d duplicated MACRO definitions have bee...
+[12/09 06:16:13     34s] WARNING   IMPLF-200            5  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/09 06:16:13     34s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[12/09 06:16:13     34s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[12/09 06:16:13     34s] WARNING   IMPOPT-3602          2  The specified path group name %s is not ...
+[12/09 06:16:13     34s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/09 06:16:13     34s] WARNING   TECHLIB-302         40  No function defined for cell '%s'. The c...
+[12/09 06:16:13     34s] WARNING   TECHLIB-459          2  Appending library '%s' to the previously...
+[12/09 06:16:13     34s] *** Message Summary: 72 warning(s), 0 error(s)
+[12/09 06:16:13     34s] 
+[12/09 06:26:38     61s] <CMD> restoreDesign PowerPlan.dat
+[12/09 06:26:38     61s] #% Begin load design ... (date=12/09 06:26:38, mem=1898.7M)
+[12/09 06:26:38     61s] 
+[12/09 06:26:38     61s] 
+[12/09 06:26:38     61s] ERROR: **ERROR: (IMPIMEX-7031):	#CUI#restoreDesign#read_db# more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the global restore_db_stop_at_design_in_memory to 0 and try again.
+[12/09 06:26:38     61s] 
+[12/09 06:26:38     61s] 
+[12/09 06:26:38     61s] **ERROR: (IMPIMEX-7031):	#CUI#restoreDesign#read_db# more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the global restore_db_stop_at_design_in_memory to 0 and try again.
+[12/09 06:26:38     61s] 
+[12/09 06:26:38     61s]     while executing
+[12/09 06:26:38     61s] "error $catchMsg"
+[12/09 06:26:38     61s]     (procedure "restoreDesign" line 33)
+[12/09 06:26:38     61s] 
+[12/09 06:26:38     61s] **ERROR: (IMPIMEX-7031):	#CUI#restoreDesign#read_db# more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the global restore_db_stop_at_design_in_memory to 0 and try again.
+
+[12/09 06:26:52     62s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Wed Dec  9 06:26:52 2026
+  Total CPU time:     0:01:03
+  Total real time:    0:12:09
+  Peak memory (main): 1903.91MB
+
+[12/09 06:26:52     62s] 
+[12/09 06:26:52     62s] *** Memory Usage v#1 (Current mem = 2710.352M, initial mem = 654.371M) ***
+[12/09 06:26:52     62s] 
+[12/09 06:26:52     62s] *** Summary of all messages that are not suppressed in this session:
+[12/09 06:26:52     62s] Severity  ID               Count  Summary                                  
+[12/09 06:26:52     62s] WARNING   IMPLF-58            16  MACRO '%s' has been found in the databas...
+[12/09 06:26:52     62s] WARNING   IMPLF-61             1  %d duplicated MACRO definitions have bee...
+[12/09 06:26:52     62s] WARNING   IMPLF-200            5  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/09 06:26:52     62s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[12/09 06:26:52     62s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[12/09 06:26:52     62s] WARNING   IMPOPT-3602          2  The specified path group name %s is not ...
+[12/09 06:26:52     62s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/09 06:26:52     62s] ERROR     IMPIMEX-7031         1  %s more than once in the same Innovus se...
+[12/09 06:26:52     62s] WARNING   TECHLIB-302         40  No function defined for cell '%s'. The c...
+[12/09 06:26:52     62s] WARNING   TECHLIB-459          2  Appending library '%s' to the previously...
+[12/09 06:26:52     62s] *** Message Summary: 72 warning(s), 1 error(s)
+[12/09 06:26:52     62s] 
+[12/09 06:26:52     62s] --- Ending "Innovus" (totcpu=0:01:03, real=0:12:08, mem=2710.4M) ---
