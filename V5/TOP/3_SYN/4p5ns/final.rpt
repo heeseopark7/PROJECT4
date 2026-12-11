@@ -1,0 +1,51 @@
+
+
+Working Directory = /home/hah013/PROJ4/V5/TOP/3_SYN
+QoS Summary for mcu_core_top
+================================================================================
+Metric                          syn_generic     syn_map         syn_opt        
+================================================================================
+Slack (ps):                        84              15               0
+  R2R (ps):                        84              15               0
+  I2R (ps):                     4,041           3,970           3,970
+  R2O (ps):                     3,520           2,996           2,914
+  I2O (ps):                  no_value        no_value        no_value
+  CG  (ps):                       510             125               1
+TNS (ps):                           0               0               0
+  R2R (ps):                         0               0               0
+  I2R (ps):                         0               0               0
+  R2O (ps):                         0               0               0
+  I2O (ps):                  no_value        no_value        no_value
+  CG  (ps):                         0               0               0
+Failing Paths:                      0               0               0
+Cell Area:                        175          23,891          22,587
+Total Cell Area:                  175          23,891          22,587
+Leaf Instances:                 9,300           6,724           6,187
+Total Instances:                9,300           6,724           6,187
+Utilization (%):                 0.00            0.00            0.00
+Tot. Net Length (um):        no_value        no_value        no_value
+Avg. Net Length (um):        no_value        no_value        no_value
+Route Overflow H (%):        no_value        no_value        no_value
+Route Overflow V (%):        no_value        no_value        no_value
+MBCI(%) (bits/gate) :            0.00            0.00            0.00
+Norm Cong Hotspot Area:
+  Max Cong:                  no_value        no_value        no_value
+  Tot Cong:                  no_value        no_value        no_value
+================================================================================
+CPU  Runtime (h:m:s):        00:02:27        00:01:25        00:00:31
+Real Runtime (h:m:s):        00:02:19        00:01:08        00:00:30
+CPU  Elapsed (h:m:s):        00:02:36        00:04:00        00:04:31
+Real Elapsed (h:m:s):        00:02:24        00:03:31        00:04:02
+Memory (MB):                  1880.64         1882.35         1883.17
+================================================================================
+================================================================================
+Flow Settings:
+================================================================================
+Total Runtime (h:m:s): 00:04:08
+Total Memory (MB):     1917.00
+Executable Version:    22.17-s071_1
+================================================================================
+Total Cell Area =  Cell Area + Physical Cell Area
+Total Instances =  Leaf Instances + Physical Instances
+
+
